@@ -17,6 +17,36 @@ fbq('track', 'PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=208911198828875&ev=PageView&noscript=1"/></noscript>
 <!-- End Meta Pixel -->
+<script>
+/* מקור ההקלקה (ref) - docs/modules/lead-source-ref.md (my-aios). נשמר 30 יום בדפדפן.
+   סדר: ?ref= בקישור (מיילים/מודעות) -> utm_source -> זיהוי אפליקציה (אינסטגרם/טיקטוק/פייסבוק) -> direct.
+   מעבר פנימי באותו אתר (בין דפי tools) לא דורס את המקור שנשמר. */
+(function(){
+  var K='rl_ref', DAYS=30, clean=function(v){return String(v||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,60);};
+  function detect(){
+    var ua=navigator.userAgent||'', r=document.referrer||'';
+    if(/Instagram/i.test(ua)) return 'instagram';
+    if(/musical_ly|BytedanceWebview|TikTok/i.test(ua)) return 'tiktok';
+    if(/FBAN|FBAV|FB_IAB/i.test(ua)) return 'facebook';
+    if(/instagram\.com/i.test(r)) return 'instagram';
+    if(/(^|\.|\/)(facebook\.com|fb\.)/i.test(r)) return 'facebook';
+    if(/tiktok\.com/i.test(r)) return 'tiktok';
+    if(/google\./i.test(r)) return 'google';
+    return '';
+  }
+  try{
+    var q=new URLSearchParams(location.search), v=clean(q.get('ref')||q.get('utm_source'));
+    var sameSite=document.referrer && document.referrer.indexOf(location.hostname)>-1;
+    if(!v && !sameSite) v=detect();
+    if(v){ localStorage.setItem(K, JSON.stringify({v:v,t:Date.now()})); }
+  }catch(e){}
+  window.rlRef=function(){
+    try{ var s=JSON.parse(localStorage.getItem(K)||'null');
+      if(s && s.v && (Date.now()-s.t) < DAYS*864e5) return s.v; }catch(e){}
+    try{ return clean(new URLSearchParams(location.search).get('ref')) || detect() || 'direct'; }catch(e){ return 'direct'; }
+  };
+})();
+</script>
 </head>
 <body>
 <style>
@@ -290,7 +320,8 @@ function captureLead(lead, answers, TYPE, route, score, pct){
     type: TYPE.name,
     route: route,
     score: String(score),
-    readiness_pct: pct + "%"
+    readiness_pct: pct + "%",
+    ref: window.rlRef ? rlRef() : ""          // מקור ההקלקה
   };
   QS.forEach(function(Q){ payload[Q.key] = (answers[Q.key] && answers[Q.key].label) ? answers[Q.key].label : ""; });
   payload.fears_open = answers.fears_open || "";

@@ -1,0 +1,638 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>רגע לפני השיחה | RichLife</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌱</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+<style>
+  :root{
+    --ink:#1e2b25; --muted:#51625a; --line:#d3e0df;
+    --paper:#e9f1f2; --card:#ffffff;
+    --green:#3e5448; --green-soft:#e7efe9; --pine:#5f7d6a; --pine-dark:#4d6857; --sage:#bcd3bf;
+    --red:#c1553f;
+    --shadow:0 10px 40px rgba(62,84,72,.16);
+  }
+  html,body{margin:0;padding:0}
+  body{
+    direction:rtl;
+    font-family:"Heebo","Assistant","Segoe UI",system-ui,Arial,sans-serif;
+    background:linear-gradient(180deg,#eef4ef 0%,#e9f1f2 100%);
+    color:var(--ink); line-height:1.6; min-height:100vh;
+    -webkit-font-smoothing:antialiased;
+  }
+  *{box-sizing:border-box}
+  .wrap{max-width:620px;margin:0 auto;padding:22px 16px 70px}
+  .brand{display:flex;align-items:center;justify-content:center;gap:8px;font-weight:700;
+    color:var(--green);letter-spacing:.5px;margin-bottom:14px;font-size:14px}
+  .brand .dot{width:8px;height:8px;border-radius:50%;background:var(--pine)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:22px;
+    box-shadow:var(--shadow);padding:30px 26px}
+  @media(max-width:480px){.card{padding:24px 18px;border-radius:18px}}
+  .progress{height:7px;background:#e3ebe6;border-radius:20px;overflow:hidden;margin-bottom:26px}
+  .progress > i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--green),var(--pine));
+    border-radius:20px;transition:width .35s ease}
+  h1{font-size:27px;line-height:1.25;margin:0 0 10px;color:var(--green)}
+  .lead{color:var(--muted);font-size:16px;margin:0 0 18px}
+  .kicker{font-size:13px;color:var(--pine-dark);font-weight:700;margin-bottom:8px}
+  .q{font-size:21px;font-weight:700;margin:0 0 6px;color:var(--ink);line-height:1.4}
+  .qhint{font-size:14px;color:var(--muted);margin:0 0 14px}
+  .opts{display:flex;flex-direction:column;gap:10px;margin-top:14px}
+  .opt{display:flex;align-items:center;gap:12px;padding:14px 16px;border:1.5px solid var(--line);
+    border-radius:14px;background:#fff;cursor:pointer;font-size:16px;font-family:inherit;color:var(--ink);
+    transition:border-color .15s,transform .15s,background .15s;text-align:right;width:100%}
+  .opt:hover{border-color:var(--pine);transform:translateY(-1px)}
+  .opt:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+  .opt .tick{width:20px;height:20px;border-radius:50%;border:2px solid var(--line);flex:0 0 auto;position:relative}
+  .opt.sel{border-color:var(--green);background:var(--green-soft)}
+  .opt.sel .tick{border-color:var(--green);background:var(--green);box-shadow:inset 0 0 0 3px var(--green-soft)}
+  .opt.multi .tick{border-radius:6px}
+  .opt.multi.sel .tick{box-shadow:none}
+  .opt.multi.sel .tick::after{content:"";position:absolute;left:6px;top:2px;width:5px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+  .nav{display:flex;justify-content:space-between;align-items:center;margin-top:24px}
+  .btn{border:none;border-radius:100px;padding:13px 30px;font-size:16px;font-weight:700;
+    cursor:pointer;font-family:inherit;transition:background .15s}
+  .btn:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+  .btn-primary{background:var(--green);color:#fff}
+  .btn-primary:hover{background:#2f4036}
+  .btn-primary:disabled{background:#b9c6c1;cursor:not-allowed}
+  .btn-ghost{background:none;color:var(--muted);padding:13px 6px}
+  .btn-ghost:hover{color:var(--ink)}
+  .btn-ghost[hidden]{display:none}
+  .field{margin-bottom:14px}
+  #tans{min-height:132px;font-size:16px;line-height:1.6}
+  .tcount{font-size:13px;color:var(--muted,#6b7a72);margin-top:6px}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .field label{display:block;font-weight:600;font-size:14px;margin-bottom:6px}
+  .field input,.field textarea{width:100%;padding:13px 15px;border:1.5px solid var(--line);border-radius:12px;
+    font-size:16px;font-family:inherit;background:#fff;color:var(--ink)}
+  .field textarea{resize:vertical;min-height:84px;line-height:1.55}
+  .field input:focus,.field textarea:focus{outline:none;border-color:var(--green)}
+  .field .opt-tag{font-weight:400;color:var(--muted);font-size:13px}
+  .ferr{display:none;color:var(--red);font-size:13px;font-weight:600;margin-top:5px}
+  .ferr.show{display:block}
+  .check{display:flex;gap:10px;align-items:flex-start;margin-top:12px;font-size:14px;color:var(--muted);cursor:pointer;line-height:1.55}
+  .check input{margin-top:2px;width:18px;height:18px;flex:0 0 auto;accent-color:var(--green);cursor:pointer}
+  .check a{color:var(--green);font-weight:700;text-decoration:underline}
+  .fineprint{font-size:12px;color:var(--muted);margin-top:12px;text-align:center}
+  .hidden{display:none}
+  .center{text-align:center}
+  .hero-photo{display:block;width:100%;max-width:260px;aspect-ratio:4/5;object-fit:cover;
+    object-position:center 26%;border-radius:16px;margin:4px auto 20px;box-shadow:var(--shadow)}
+  .intro-copy{font-size:16px;line-height:1.75;margin:0 0 4px}
+  .intro-copy p{margin:0 0 12px}
+  .intro-copy b{color:var(--green)}
+  .introlist{list-style:none;padding:0;margin:6px 0 24px;display:grid;gap:10px}
+  .introlist li{display:flex;align-items:center;gap:10px;background:var(--green-soft);
+    border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:15.5px;font-weight:600}
+  .introlist li span{font-size:18px}
+  .spinner{width:52px;height:52px;border:5px solid var(--green-soft);border-top-color:var(--green);border-radius:50%;margin:0 auto;animation:qspin .8s linear infinite}
+  @keyframes qspin{to{transform:rotate(360deg)}}
+  .res-badge{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:15px;
+    padding:8px 16px;border-radius:30px;margin-bottom:14px;background:var(--green-soft);color:var(--green)}
+  .res-text{font-size:16.5px;line-height:1.75;margin:0 0 18px}
+  .res-text p{margin:0 0 12px}
+  .res-text b{color:var(--green)}
+  .cta{background:var(--green);color:#fff;border-radius:18px;padding:24px 22px;text-align:center}
+  .cta h2{margin:0 0 8px;font-size:21px}
+  .cta p{margin:0 0 16px;color:#d6e6e0;font-size:15px}
+  .cta a.big{display:inline-block;background:#eef4ef;color:#243a30;text-decoration:none;
+    font-weight:800;padding:14px 32px;border-radius:100px;font-size:17px}
+  .cta a.big:hover{background:#fff}
+  .cta a.big:focus-visible{outline:3px solid #ffd479;outline-offset:3px}
+  .gift{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;
+    padding:14px 16px;text-decoration:none;color:var(--ink);margin-bottom:12px;transition:transform .15s,box-shadow .15s}
+  .gift:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+  .gift:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+  .gift .gi{font-size:30px;flex:0 0 auto}
+  .gift .gt{font-weight:800;font-size:16.5px;display:block}
+  .gift .gd{font-size:14px;color:var(--muted);display:block;line-height:1.5}
+  .gift .ga{margin-inline-start:auto;font-weight:800;color:var(--green);white-space:nowrap}
+  @media(max-width:520px){.gift{flex-wrap:wrap}.gift>span:nth-child(2){flex:1 1 0;min-width:0}.gift .ga{flex-basis:100%;text-align:left;margin:0;padding-top:2px}}
+  @media(max-width:880px){html body #a11y-btn{bottom:14px;width:44px;height:44px}html body #a11y-menu{bottom:66px}}
+  .wrap{padding-bottom:84px}
+  .foot{text-align:center;font-size:12.5px;color:var(--muted);margin-top:22px}
+  .foot a,.foot button{color:var(--muted)}
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{transition:none!important;animation-duration:1.6s!important}
+    .opt:hover,.gift:hover{transform:none}
+  }
+</style>
+
+<div class="wrap">
+  <div class="brand"><span class="dot"></span> RichLife · טלי בנימינוב</div>
+  <main class="card">
+    <div class="progress" id="progbar" aria-hidden="true"><i id="bar"></i></div>
+
+    <section id="intro">
+      <div class="kicker">כמה שאלות · בערך 5 דקות</div>
+      <h1>ספרי לי קצת עלייך</h1>
+      <p class="lead">יש לי 3 שיחות במתנה. אני קוראת כל תשובה בעצמי, ובוחרת את מי שהשיחה תעזור לה הכי הרבה.</p>
+      <img class="hero-photo" src="images/hero.jpg" alt="טלי בנימינוב, יועצת פיננסית">
+      <div class="intro-copy">
+        <p>מי שאבחר, בשיחה נבין יחד:</p>
+      </div>
+      <ul class="introlist">
+        <li><span aria-hidden="true">🔍</span> מה עוצר אותך עד עכשיו</li>
+        <li><span aria-hidden="true">🧭</span> ומה צריך לקרות כדי לעשות את הצעד הזה נכון</li>
+      </ul>
+      <div class="center"><button class="btn btn-primary" id="startbtn" type="button">מתחילים ←</button></div>
+    </section>
+
+    <section id="quiz" class="hidden" aria-live="polite">
+      <div class="kicker" id="qk"></div>
+      <p class="q" id="qtext"></p>
+      <p class="qhint hidden" id="qhint"></p>
+      <div class="opts" id="opts" role="group"></div>
+      <div class="field hidden" id="tbox"><label class="sr-only" for="tans" id="tlabel"></label><textarea id="tans" rows="5"></textarea><div class="tcount" id="tcount" aria-live="polite"></div></div>
+      <div class="nav">
+        <button class="btn btn-ghost" id="back" type="button">→ חזרה</button>
+        <button class="btn btn-primary" id="next" type="button" disabled>הבא ←</button>
+      </div>
+    </section>
+
+    <section id="form" class="hidden">
+      <div class="kicker">כמעט סיימנו</div>
+      <h1 style="font-size:23px">איך קוראים לך?</h1>
+      <p class="lead">ככה אוכל לחזור אלייך אם תיבחרי.</p>
+      <div class="field"><label for="f_name">שם מלא</label><input id="f_name" type="text" autocomplete="name"></div>
+      <div class="field"><label for="f_phone">טלפון</label><input id="f_phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="050-0000000"><div class="ferr" id="e_phone">מספר טלפון לא תקין (למשל 050-1234567)</div></div>
+      <div class="field"><label for="f_email">אימייל</label><input id="f_email" type="email" inputmode="email" autocomplete="email" placeholder="you@email.com"><div class="ferr" id="e_email">כתובת אימייל לא תקינה</div></div>
+      <label class="check"><input type="checkbox" id="f_terms"><span>קראתי ואני מסכימה ל<a href="https://first-invest.richlife.co.il/terms/" target="_blank" rel="noopener">תקנון</a> ול<a href="https://first-invest.richlife.co.il/privacy/" target="_blank" rel="noopener">מדיניות הפרטיות</a>.</span></label>
+      <label class="check"><input type="checkbox" id="f_consent"><span>אשמח לקבל מטלי תכנים ועדכונים במייל. (לא חובה)</span></label>
+      <div class="center" style="margin-top:20px">
+        <button class="btn btn-primary" id="sendbtn" type="button" disabled>שליחה ←</button>
+      </div>
+      <p class="fineprint">התשובות נשמרות אצל טלי בלבד.</p>
+    </section>
+
+    <section id="loading" class="hidden center" style="padding:54px 0" aria-live="polite">
+      <div class="spinner" aria-hidden="true"></div>
+      <div id="loadtext" style="margin-top:22px;font-size:17px;font-weight:700;color:var(--green)">עוברת על התשובות שלך...</div>
+    </section>
+
+    <section id="result" class="hidden" aria-live="polite"></section>
+  </main>
+  <div class="foot">
+    <a href="accessibility/">הצהרת נגישות</a>
+    · <button type="button" class="rl-consent-reopen" hidden>הגדרות עוגיות</button>
+  </div>
+</div>
+
+<script>
+/* ===== שאלון סינון לפני שיחה - RichLife (7.12.26) =====
+   עדכון 9.12: אין יומן. כולן שולחות, טלי קוראת ובוחרת 3. בסוף: תודה + מתנה לפי המסלול.
+   fitCheck לא חוסם כלום - רק תווית עזר בכרטיס של טלי.
+   איסוף (27.12): Worker sicha-capture -> גיליון sicha-fb -> automations/sicha-intake (בלי רב מסר, בלי Airtable). */
+var GUIDE_URL   = "https://richlife.ravpage.co.il/MovingHouse";        // מדריך יוצאים מהבית לשכירות
+var COURSE_URL  = "https://lida.richlife.co.il/muchanim-kalkalit";     // מוכנים כלכלית ללידה
+var IG_URL      = "https://instagram.com/tali_beniaminov_sharabi";
+var WORKER_URL  = "https://sicha-capture.tali-bi-finance.workers.dev";
+var REPLY_WHEN  = "תוך 3 ימים";      // טלי 9.12: כל מועמדת מקבלת תשובה בוואטסאפ תוך 3 ימים
+
+var QS = [
+  {key:'track', q:'מה הכי נכון לך עכשיו?', opts:[
+    {l:'אני רוצה לצאת מהבית', v:'bayit'},
+    {l:'אנחנו רוצים להרחיב את המשפחה', v:'mishpacha'},
+    {l:'משהו אחר', v:'other'}]},
+  {key:'when', q:'מתי זה אמור לקרות?', opts:[
+    {l:'בשלושת החודשים הקרובים', v:'3m'},
+    {l:'בעוד חצי שנה עד שנה', v:'1y'},
+    {l:'בעוד שנה-שנתיים', v:'2y'},
+    {l:'עוד לא יודעת', v:'na'}]},
+  {key:'home', q:'איפה את גרה היום?', opts:[
+    {l:'אצל ההורים', v:'parents'},
+    {l:'בשכירות', v:'rent'},
+    {l:'בדירה בבעלות', v:'own'}]},
+  {key:'about', text:true, min:15, q:'ספרי לי קצת על עצמך', hint:'מה את עושה, עם מי את גרה, מה קורה אצלך בחיים עכשיו. אם אתם זוג, ספרי על שניכם.'},
+  {key:'pain', multi:true, q:'מה מהדברים האלה מוכר לך?', hint:'אפשר לסמן כמה', opts:[
+    {l:'נכנס כסף יפה, ובסוף החודש אני על הקשקש', v:'escapes'},
+    {l:'הכסף נכנס ואין לי מושג לאן הוא הולך', v:'unknown'},
+    {l:'יש כסף שיושב בעו"ש ואני לא יודעת מה לעשות איתו', v:'sits'},
+    {l:'יש מינוס, הלוואות או תשלומים', v:'debt'},
+    {l:'אני יודעת מה צריך לעשות, ופשוט לא עושה', v:'stuck'},
+    {l:'אני לא יודעת מה צריך להכין לפני הצעד הזה', v:'prep'}]},
+  {key:'hard', text:true, min:15, q:'מה הכי קשה לך היום כשזה מגיע לכסף?', hint:'אין תשובה לא נכונה. כמה משפטים, במילים שלך.'},
+  {key:'whynow', text:true, min:5, q:'למה דווקא עכשיו?', hint:'מה גרם לך לענות לפוסט הזה?'},
+  {key:'tried', q:'מה ניסית עד היום?', opts:[
+    {l:'עוד כלום, זו הפעם הראשונה שאני עוצרת לזה', v:'none'},
+    {l:'ניסיתי לבד, עם אקסל או אפליקציה', v:'alone'},
+    {l:'עשיתי קורס או קראתי הרבה', v:'course'},
+    {l:'הייתי אצל יועץ', v:'advisor'}]},
+  {key:'income', q:'כמה נכנס לך בחודש, נטו?', hint:'אם אתם זוג, של שניכם יחד', opts:[
+    {l:'עד 7,000 ₪', v:1},
+    {l:'7,000-10,000 ₪', v:2},
+    {l:'10,000-15,000 ₪', v:3},
+    {l:'15,000-25,000 ₪', v:4},
+    {l:'מעל 25,000 ₪', v:5}]},
+  {key:'saved', q:'כמה כסף יש לך היום בצד?', hint:'עו"ש, פיקדונות וחסכונות. בלי פנסיה.', opts:[
+    {l:'כרגע אין', v:0},
+    {l:'עד 20,000 ₪', v:1},
+    {l:'20,000-100,000 ₪', v:2},
+    {l:'מעל 100,000 ₪', v:3}]},
+  {key:'work', q:'במה את עובדת?', opts:[
+    {l:'שכירה', v:'salaried'},
+    {l:'עצמאית או בעלת עסק', v:'business'},
+    {l:'סטודנטית', v:'student'},
+    {l:'אחר', v:'other'}]},
+  {key:'ready', q:'אם בשיחה יתברר שליווי אישי יכול לעזור לך בזה, זה משהו שמתאים לך להתחיל בו עכשיו?', opts:[
+    {l:'כן, אם זה מתאים אני רוצה להתחיל', v:'yes'},
+    {l:'אולי, תלוי מה אשמע', v:'maybe'},
+    {l:'כרגע אני מחפשת רק טיפים', v:'tips'}]}
+];
+
+/* כלל ההתאמה - לאישור של טלי (7.12.26):
+   לא מתאימה = מחפשת רק טיפים, או הכנסה עד 7,000 וגם אין כסף בצד.
+   עצמאית/בעלת עסק = מתאימה, ומסומנת לטלי. */
+function fitCheck(a){
+  var reasons = [];
+  if (a.ready && a.ready.v === 'tips') reasons.push('מחפשת רק טיפים');
+  if (a.income && a.income.v === 1 && a.saved && a.saved.v === 0) reasons.push('הכנסה עד 7,000 ואין כסף בצד');
+  var flags = [];
+  if (a.work && a.work.v === 'business') flags.push('עצמאית/בעלת עסק');
+  return {fit: reasons.length === 0, reasons: reasons, flags: flags};
+}
+
+var idx = 0, answers = {};
+function el(id){ return document.getElementById(id); }
+function setBar(p){ el('bar').style.width = p + '%'; }
+function show(id){ ['intro','quiz','form','loading','result'].forEach(function(s){ el(s).classList.toggle('hidden', s !== id); }); }
+
+function render(){
+  var Q = QS[idx];
+  el('qk').textContent = 'שאלה ' + (idx+1) + ' מתוך ' + QS.length;
+  el('qtext').textContent = Q.q;
+  var h = el('qhint');
+  if (Q.hint){ h.textContent = Q.hint; h.classList.remove('hidden'); } else { h.classList.add('hidden'); }
+  var box = el('opts'); box.innerHTML = '';
+  var tb = el('tbox');
+  if (Q.text){
+    box.classList.add('hidden'); tb.classList.remove('hidden');
+    el('tlabel').textContent = Q.q;
+    var ta = el('tans'); ta.value = answers[Q.key] ? answers[Q.key].l : '';
+    tcheck();
+    el('back').hidden = idx === 0;
+    setBar(Math.round(idx / (QS.length + 1) * 100));
+    setTimeout(function(){ ta.focus(); }, 50);
+    return;
+  }
+  box.classList.remove('hidden'); tb.classList.add('hidden');
+  box.setAttribute('aria-label', Q.q);
+  box.setAttribute('role', Q.multi ? 'group' : 'radiogroup');
+  Q.opts.forEach(function(o){
+    var b = document.createElement('button');
+    b.type = 'button';
+    var sel = Q.multi ? (answers[Q.key] && answers[Q.key].vs.indexOf(o.v) > -1) : (answers[Q.key] && answers[Q.key].v === o.v);
+    b.className = 'opt' + (Q.multi ? ' multi' : '') + (sel ? ' sel' : '');
+    b.setAttribute(Q.multi ? 'aria-pressed' : 'aria-checked', sel ? 'true' : 'false');
+    if (!Q.multi) b.setAttribute('role', 'radio');
+    b.innerHTML = '<span class="tick" aria-hidden="true"></span><span></span>';
+    b.lastChild.textContent = o.l;
+    b.addEventListener('click', function(){ pick(Q, o); });
+    box.appendChild(b);
+  });
+  el('back').hidden = idx === 0;
+  el('next').disabled = !answers[Q.key];
+  setBar(Math.round(idx / (QS.length + 1) * 100));
+}
+function pick(Q, o){
+  if (Q.multi){
+    var cur = answers[Q.key] ? answers[Q.key] : {vs:[], ls:[]};
+    var i = cur.vs.indexOf(o.v);
+    if (i > -1){ cur.vs.splice(i,1); cur.ls.splice(i,1); } else { cur.vs.push(o.v); cur.ls.push(o.l); }
+    if (cur.vs.length){ cur.l = cur.ls.join(' | '); answers[Q.key] = cur; } else { delete answers[Q.key]; }
+    render();
+  } else {
+    answers[Q.key] = {v:o.v, l:o.l};
+    render();
+    setTimeout(next, 220);
+  }
+}
+function tcheck(){
+  var Q = QS[idx]; if (!Q || !Q.text) return;
+  var v = el('tans').value.trim();
+  if (v.length >= Q.min){ answers[Q.key] = {v:v, l:v}; } else { delete answers[Q.key]; }
+  el('next').disabled = !answers[Q.key];
+  el('tcount').textContent = v.length >= Q.min ? '' : (v.length ? 'עוד קצת, כמה מילים' : '');
+}
+function next(){
+  if (!answers[QS[idx].key]) return;
+  if (idx < QS.length - 1){ idx++; render(); }
+  else { show('form'); setBar(92); el('f_name').focus(); }
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+function back(){ if (idx > 0){ idx--; render(); } }
+
+function validEmail(v){ return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); }
+function validPhone(v){ return /^0\d{8,9}$/.test(v.replace(/[-\s]/g,'')); }
+function checkForm(){
+  var nm = el('f_name').value.trim(), em = el('f_email').value.trim(), ph = el('f_phone').value.trim();
+  var okE = validEmail(em), okP = validPhone(ph);
+  el('e_email').classList.toggle('show', em.length > 0 && !okE);
+  el('e_phone').classList.toggle('show', ph.length > 0 && !okP);
+  el('sendbtn').disabled = !(nm.length > 1 && okE && okP && el('f_terms').checked);
+}
+
+function capture(lead, res){
+  if (!WORKER_URL) return;
+  var qp = new URLSearchParams(location.search);
+  if (qp.has('demo')) return;
+  var payload = {
+    name: lead.name, phone: lead.phone, email: lead.email,
+    consent: el('f_consent').checked ? 'כן' : 'לא',
+    hint: res.fit ? 'נראית מתאימה' : 'כנראה לא עכשיו',
+    reasons: res.reasons.join(', '), flags: res.flags.join(', '),
+    ref: qp.get('ref') || 'fb-groups',
+    company: ''
+  };
+  QS.forEach(function(Q){ payload[Q.key] = answers[Q.key] ? answers[Q.key].l : ''; });
+  try {
+    fetch(WORKER_URL, {method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify(payload), keepalive:true}).catch(function(){});
+  } catch(e){}
+}
+
+function firstName(n){ return (n || '').trim().split(/\s+/)[0] || ''; }
+function esc(s){ var d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+
+function resultHtml(name){
+  var t = answers.track ? answers.track.v : 'other';
+  var hi = name ? esc(firstName(name)) + ', ' : '';
+  var gift = '';
+  if (t === 'bayit'){
+    gift = '<a class="gift" href="' + GUIDE_URL + '" target="_blank" rel="noopener">' +
+      '<span class="gi" aria-hidden="true">🏠</span><span><span class="gt">המדריך "יוצאים מהבית לשכירות"</span>' +
+      '<span class="gd">כל מה שכדאי לדעת לפני שעוברים, במתנה.</span></span><span class="ga">למדריך ←</span></a>';
+  } else if (t === 'mishpacha'){
+    gift = '<a class="gift" href="' + COURSE_URL + '" target="_blank" rel="noopener">' +
+      '<span class="gi" aria-hidden="true">👶</span><span><span class="gt">הקורס "מוכנים כלכלית ללידה"</span>' +
+      '<span class="gd">מה להכין לפני ההריון ובחופשת הלידה.</span></span><span class="ga">לקורס ←</span></a>';
+  }
+  return '<span class="res-badge">💚 קיבלתי</span>' +
+    '<div class="res-text"><p>' + hi + 'תודה שסיפרת לי.</p>' +
+    '<p>אני קוראת כל תשובה בעצמי. <b>' + REPLY_WHEN + '</b> אחזור אלייך בוואטסאפ עם תשובה.</p>' +
+    (gift ? '<p>ובינתיים, משהו שיכול לעזור לך כבר עכשיו:</p>' : '') + '</div>' +
+    gift +
+    '<a class="gift" href="' + IG_URL + '" target="_blank" rel="noopener">' +
+      '<span class="gi" aria-hidden="true">📲</span><span><span class="gt">לעקוב אחריי באינסטגרם</span>' +
+      '<span class="gd">כל שבוע תכנים על כסף, מהחיים של הלקוחות שלי ושלי.</span></span><span class="ga">לאינסטגרם ←</span></a>';
+}
+
+function finish(){
+  var lead = {name: el('f_name').value.trim(), phone: el('f_phone').value.trim(),
+              email: el('f_email').value.trim()};
+  var res = fitCheck(answers);
+  show('loading'); setBar(96); window.scrollTo({top:0, behavior:'smooth'});
+  capture(lead, res);
+  setTimeout(function(){
+    el('result').innerHTML = resultHtml(lead.name);
+    show('result'); setBar(100);
+    if (!new URLSearchParams(location.search).has('demo') && typeof fbq === 'function'){
+      try { fbq('track', 'Lead', {content_name: 'sicha-' + (answers.track ? answers.track.v : '')}); } catch(e){}
+    }
+  }, 1400);
+}
+
+el('startbtn').addEventListener('click', function(){ show('quiz'); render(); });
+el('next').addEventListener('click', next);
+el('tans').addEventListener('input', tcheck);
+el('back').addEventListener('click', back);
+['f_name','f_email','f_phone'].forEach(function(id){ el(id).addEventListener('input', checkForm); });
+el('f_terms').addEventListener('change', checkForm);
+el('sendbtn').addEventListener('click', finish);
+
+/* מצב סקירה: ?demo=bayit | ?demo=mishpacha | ?demo=other קופץ לתוצאה, בלי לשלוח */
+(function(){
+  var d = new URLSearchParams(location.search).get('demo');
+  if (!d) return;
+  var P = {
+    bayit:     {track:'bayit', ready:'yes', income:3, saved:1},
+    mishpacha: {track:'mishpacha', ready:'yes', income:3, saved:1},
+    other:     {track:'other', ready:'maybe', income:3, saved:1}
+  }[d];
+  if (!P) return;
+  answers.track = {v:P.track, l:P.track}; answers.ready = {v:P.ready, l:P.ready};
+  answers.income = {v:P.income, l:''}; answers.saved = {v:P.saved, l:''};
+  el('result').innerHTML = '<div style="background:#fff7e0;border:1px solid #e0c98a;border-radius:12px;padding:10px 14px;margin-bottom:16px;font-size:13px">🔧 מצב סקירה: ' + d + '</div>' + resultHtml('נועה');
+  show('result'); setBar(100);
+})();
+</script>
+
+<!-- ═══ רכיב נגישות RichLife - עצמאי, בלי תלות חיצונית. ═══ -->
+<style>
+#a11y-btn { position: fixed; bottom: 20px; left: 16px; z-index: 998; width: 48px; height: 48px; border-radius: 50%; border: 2px solid #fff; background: #3e5448; color: #fff; font-size: 24px; line-height: 1; cursor: pointer; box-shadow: 0 6px 20px rgba(0,0,0,.3); display: flex; align-items: center; justify-content: center; }
+#a11y-btn:focus-visible { outline: 3px solid #c1553f; outline-offset: 2px; }
+#a11y-menu { position: fixed; bottom: 78px; left: 16px; z-index: 998; width: 250px; background: #fff; border: 1px solid #d3e0df; border-radius: 16px; box-shadow: 0 20px 50px rgba(0,0,0,.25); padding: 14px; display: none; font-family: 'Heebo', Arial, sans-serif; }
+#a11y-menu.open { display: block; }
+#a11y-menu h3 { font-size: 15px; font-weight: 800; color: #1e2b25; margin: 0 0 10px; text-align: right; }
+#a11y-menu button.a11y-opt { display: block; width: 100%; text-align: right; background: #eef4ef; border: 1px solid #d3e0df; border-radius: 10px; padding: 9px 12px; margin-bottom: 6px; font-family: inherit; font-size: 13.5px; font-weight: 600; color: #1e2b25; cursor: pointer; }
+#a11y-menu button.a11y-opt[aria-pressed="true"] { background: #3e5448; color: #fff; border-color: #3e5448; }
+#a11y-menu button.a11y-opt:focus-visible { outline: 3px solid #c1553f; }
+#a11y-menu .a11y-link { display: block; text-align: center; font-size: 12.5px; color: #3e5448; margin-top: 8px; }
+@media (max-width: 880px) { #a11y-btn { bottom: 96px; } #a11y-menu { bottom: 152px; } }
+html.a11y-bigtext body { zoom: 1.18; }
+html.a11y-bigtext2 body { zoom: 1.35; }
+html.a11y-contrast, html.a11y-contrast img { filter: invert(1) hue-rotate(180deg); }
+html.a11y-contrast img, html.a11y-contrast video { filter: invert(1) hue-rotate(180deg); }
+html.a11y-gray { filter: grayscale(1); }
+html.a11y-links a { text-decoration: underline !important; box-shadow: 0 0 0 2px #c1553f !important; }
+html.a11y-font body, html.a11y-font body * { font-family: Arial, Helvetica, sans-serif !important; }
+html.a11y-noanim *, html.a11y-noanim *::before, html.a11y-noanim *::after { animation: none !important; transition: none !important; }
+html.a11y-cursor, html.a11y-cursor * { cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"><path fill="black" stroke="white" stroke-width="1.2" d="M5 2l14 12h-8l-2 8z"/></svg>') 4 2, auto !important; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+<button id="a11y-btn" aria-label="תפריט נגישות" aria-expanded="false" title="נגישות">&#9855;</button>
+<div id="a11y-menu" role="dialog" aria-label="אפשרויות נגישות">
+ <h3>נגישות</h3>
+ <button class="a11y-opt" data-cls="a11y-bigtext" aria-pressed="false">הגדלת טקסט</button>
+ <button class="a11y-opt" data-cls="a11y-bigtext2" aria-pressed="false">הגדלת טקסט נוספת</button>
+ <button class="a11y-opt" data-cls="a11y-contrast" aria-pressed="false">ניגודיות כהה</button>
+ <button class="a11y-opt" data-cls="a11y-gray" aria-pressed="false">גווני אפור</button>
+ <button class="a11y-opt" data-cls="a11y-links" aria-pressed="false">הדגשת קישורים</button>
+ <button class="a11y-opt" data-cls="a11y-font" aria-pressed="false">פונט קריא</button>
+ <button class="a11y-opt" data-cls="a11y-noanim" aria-pressed="false">עצירת אנימציות</button>
+ <button class="a11y-opt" data-cls="a11y-cursor" aria-pressed="false">סמן גדול</button>
+ <button class="a11y-opt" id="a11y-reset">איפוס נגישות</button>
+ <a class="a11y-link" href="accessibility/">הצהרת נגישות</a>
+</div>
+<script>
+(function(){
+ var KEY = 'richlife-a11y';
+ var root = document.documentElement;
+ var btn = document.getElementById('a11y-btn');
+ var menu = document.getElementById('a11y-menu');
+ var opts = menu.querySelectorAll('.a11y-opt[data-cls]');
+ function load(){ try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch(e){ return []; } }
+ function save(list){ try { localStorage.setItem(KEY, JSON.stringify(list)); } catch(e){} }
+ function apply(){
+  var on = load();
+  opts.forEach(function(o){
+   var c = o.getAttribute('data-cls'), active = on.indexOf(c) > -1;
+   root.classList.toggle(c, active);
+   o.setAttribute('aria-pressed', active ? 'true' : 'false');
+  });
+ }
+ btn.addEventListener('click', function(){
+  var open = menu.classList.toggle('open');
+  btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  if (open) menu.querySelector('.a11y-opt').focus();
+ });
+ document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && menu.classList.contains('open')) { menu.classList.remove('open'); btn.setAttribute('aria-expanded','false'); btn.focus(); } });
+ opts.forEach(function(o){
+  o.addEventListener('click', function(){
+   var c = o.getAttribute('data-cls'), on = load(), i = on.indexOf(c);
+   if (i > -1) on.splice(i, 1); else on.push(c);
+   if (c === 'a11y-bigtext') { var j = on.indexOf('a11y-bigtext2'); if (j > -1 && i === -1) on.splice(j, 1); }
+   if (c === 'a11y-bigtext2') { var k = on.indexOf('a11y-bigtext'); if (k > -1 && i === -1) on.splice(k, 1); }
+   save(on); apply();
+  });
+ });
+ document.getElementById('a11y-reset').addEventListener('click', function(){ save([]); apply(); });
+ apply();
+})();
+</script>
+<!-- ═══ סוף רכיב נגישות ═══ -->
+
+<!-- ===== באנר הסכמת עוגיות - RichLife (תקן נעול 7.10.26) =====
+     להדביק כמו שהוא לפני </body> בכל דף שטוען פיקסל מטא או GA4.
+     הפיקסל נטען רק מכאן, אחרי "אישור" (תיקון 13 לחוק הגנת הפרטיות), אז לא שמים בדף סניפט פיקסל נפרד.
+     קריאות fbq(...) בקוד הדף עצמו (Lead וכו) נשמרות בתור ונשלחות אחרי אישור.
+     בפוטר: <button type="button" class="rl-consent-reopen" hidden>הגדרות עוגיות</button>
+     נייד: 102px גובה, טקסט 12px, כפתורים 32px באותו משקל חזותי. לא להגדיל בלי בקשה של טלי. -->
+<style id="rl-consent-css">
+/* ===== באנר הסכמת עוגיות - RichLife ===== */
+#rl-consent{position:fixed;inset-inline:0;bottom:0;z-index:2147482000;
+  background:#2f4036;color:#eef4ef;font-family:inherit;direction:rtl;
+  box-shadow:0 -6px 28px rgba(0,0,0,.28);padding:18px 20px calc(18px + env(safe-area-inset-bottom));
+  display:none}
+#rl-consent[data-open="1"]{display:block}
+#rl-consent .rl-in{max-width:960px;margin:0 auto;display:flex;flex-wrap:wrap;
+  gap:14px 22px;align-items:center;justify-content:space-between}
+#rl-consent p{margin:0;font-size:15px;line-height:1.65;flex:1 1 420px;min-width:0}
+#rl-consent a{color:#cfe3d5;text-decoration:underline;text-underline-offset:2px}
+#rl-consent a:hover{color:#fff}
+#rl-consent .rl-btns{display:flex;gap:10px;flex-wrap:wrap}
+#rl-consent button{font:inherit;font-size:15px;font-weight:700;cursor:pointer;
+  border-radius:10px;padding:11px 22px;border:1.5px solid #eef4ef;
+  min-height:44px;transition:background .15s,color .15s}
+/* אישור וסירוב באותו משקל חזותי: הסכמה חייבת להיות חופשית */
+#rl-consent .rl-yes{background:#eef4ef;color:#1e2b25}
+#rl-consent .rl-no{background:transparent;color:#eef4ef}
+#rl-consent .rl-yes:hover{background:#fff}
+#rl-consent .rl-no:hover{background:rgba(238,244,239,.14)}
+#rl-consent button:focus-visible,#rl-consent a:focus-visible{
+  outline:3px solid #ffd479;outline-offset:2px}
+@media (max-width:560px){
+  #rl-consent .rl-in{flex-direction:column;align-items:stretch}
+  #rl-consent{padding:7px 12px calc(7px + env(safe-area-inset-bottom))}
+  #rl-consent .rl-in{gap:6px}
+  #rl-consent p{flex:0 0 auto;font-size:12px;line-height:1.4}  /* בעמודה, בסיס 420px הפך לגובה 420px */
+  #rl-consent button{font-size:13px;padding:4px 12px;min-height:32px}  /* 32px: עדיין מעל מינימום WCAG 2.2 (24px) */
+  #rl-consent .rl-btns{justify-content:stretch}
+  #rl-consent .rl-btns button{flex:1;white-space:nowrap}  /* בלי זה הגובה חושב לפי 2 שורות */
+}
+@media (prefers-reduced-motion:reduce){#rl-consent *{transition:none!important}}
+.rl-consent-reopen{background:none;border:0;padding:0;font:inherit;
+  color:inherit;text-decoration:underline;cursor:pointer}
+</style>
+
+<div id="rl-consent" role="dialog" aria-modal="false"
+     aria-labelledby="rl-consent-t" aria-describedby="rl-consent-d">
+  <div class="rl-in">
+    <p id="rl-consent-d"><strong id="rl-consent-t">רגע לפני שנמשיך.</strong>
+      אנחנו רוצים להשתמש בעוגיות של גוגל ומטא כדי להבין איך הגעתם לכאן ומה עניין אתכם.
+      זה לא הכרחי כדי לגלוש, אז זו בחירה שלכם.
+      אפשר לקרוא ב<a href="https://first-invest.richlife.co.il/privacy/">מדיניות הפרטיות</a> מה בדיוק נאסף.</p>
+    <div class="rl-btns">
+      <button type="button" class="rl-yes" data-rl="grant">אישור</button>
+      <button type="button" class="rl-no" data-rl="deny">בלי עוגיות מעקב</button>
+    </div>
+  </div>
+</div>
+
+<script id="rl-consent-js">
+/* ===== הסכמת עוגיות - RichLife =====
+   חוסם את GA4 ואת פיקסל מטא עד לאישור מפורש.
+   תיקון 13 לחוק הגנת הפרטיות: הסכמה מדעת לפני איסוף, לא אחריו. */
+(function () {
+  var KEY = 'rl-consent-v1';
+  var GA = '', PX = '208911198828875';
+  var loaded = false, replay = [];
+
+  function read() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function write(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+
+  /* בולם: קריאות מעקב שקיימות כבר בדף לא יזרקו שגיאה לפני ההסכמה,
+     ואם תינתן הסכמה בהמשך הן יישלחו. */
+  window.dataLayer = window.dataLayer || [];
+  if (!window.gtag) window.gtag = function () { window.dataLayer.push(arguments); };
+  if (!window.fbq) {
+    window.fbq = function () { replay.push(Array.prototype.slice.call(arguments)); };
+    window.fbq.queue = [];
+  }
+
+  function loadTrackers() {
+    if (loaded) return;
+    loaded = true;
+    if (GA) {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA;
+      document.head.appendChild(s);
+      window.gtag('js', new Date());
+      window.gtag('config', GA);
+    }
+    if (PX) {
+      var pending = replay.slice();
+      window.fbq = null;
+      !function (f, b, e, v, n, t, s) {
+        if (f.fbq) return; n = f.fbq = function () {
+          n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+        };
+        if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+        n.queue = []; t = b.createElement(e); t.async = !0; t.src = v;
+        s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s)
+      }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+      window.fbq('init', PX);
+      window.fbq('track', 'PageView');
+      pending.forEach(function (a) { try { window.fbq.apply(null, a); } catch (e) {} });
+    }
+  }
+
+  function box() { return document.getElementById('rl-consent'); }
+  function open() { var b = box(); if (b) { b.setAttribute('data-open', '1');
+    var y = b.querySelector('.rl-yes'); if (y) y.focus(); } }
+  function close() { var b = box(); if (b) b.removeAttribute('data-open'); }
+
+  function decide(v) { write(v); close(); if (v === 'grant') loadTrackers(); }
+
+  function start() {
+    var b = box();
+    if (b) b.addEventListener('click', function (e) {
+      var t = e.target.closest('[data-rl]');
+      if (t) decide(t.getAttribute('data-rl'));
+    });
+    /* קישור קבוע לשינוי הבחירה - הזכות לחזור בה חייבת להיות מעשית */
+    document.querySelectorAll('.rl-consent-reopen').forEach(function (el) {
+      el.hidden = false;          /* מוצג רק בדף שבאמת יש בו מה לפתוח */
+      el.addEventListener('click', function (e) { e.preventDefault(); open(); });
+    });
+    var v = read();
+    if (v === 'grant') loadTrackers();
+    else if (v !== 'deny') open();
+  }
+
+  if (document.readyState === 'loading')
+    document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
+</script>
+
+</body>
+</html>

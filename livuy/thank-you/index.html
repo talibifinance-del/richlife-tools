@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<!-- RichLife · דף תודה אחרי השארת פרטים לליווי SWITCH.
+     הדף הראשי שולח את הטופס לרב מסר ברקע ואז מעביר לכאן. כאן הליד קובע מיד את שיחת ההיכרות ביומן.
+     פיקסל: PageView בלבד (Lead כבר נשלח בדף הראשי). noindex. -->
+<html lang="he" dir="rtl">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WEKSN0J1BF"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-WEKSN0J1BF');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#e9f1f2">
+<title>קיבלתי! עכשיו קובעים שיחה · SWITCH · RichLife</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💚</text></svg>">
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '208911198828875');
+fbq('track', 'PageView');
+</script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800;900&display=swap');
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+  --font: 'Heebo', system-ui, sans-serif;
+  --paper: #e9f1f2; --sage-tint: #eef4ef; --white: #fff;
+  --ink: #1e2b25; --ink-soft: #51625a; --line: #d3e0df;
+  --pine: #5f7d6a; --pine-rgb: 95,125,106; --pine-deep: #3e5448; --pine-darker: #2f4036;
+  --sage: #bcd3bf; --sage-rgb: 188,211,191;
+  --red: #c1553f; --red-rgb: 193,85,63;
+}
+html { scroll-behavior: smooth; }
+body { font-family: var(--font); background: var(--paper); color: var(--ink); overflow-x: hidden; -webkit-font-smoothing: antialiased; min-height: 100vh; }
+
+.wrap { position: relative; z-index: 1; max-width: 760px; margin: 0 auto; padding: 48px 20px 70px; text-align: center; }
+.byline { font-weight: 900; font-size: 15px; color: var(--pine-deep); margin-bottom: 30px; }
+.byline span { font-weight: 500; font-size: 13px; color: var(--ink-soft); }
+.confetti { font-size: 44px; margin-bottom: 8px; animation: pop-in .7s cubic-bezier(.22,.68,0,1.3) both; }
+@keyframes pop-in { from { opacity: 0; transform: scale(.4); } to { opacity: 1; transform: scale(1); } }
+h1 { font-weight: 900; font-size: clamp(30px,5.5vw,44px); line-height: 1.2; color: var(--ink); margin-bottom: 10px; }
+.lead { font-size: clamp(18px,2.6vw,22px); font-weight: 500; color: var(--ink-soft); line-height: 1.6; margin-bottom: 26px; }
+.lead strong { color: var(--pine-deep); font-weight: 800; }
+.steps { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin-bottom: 26px; }
+.steps span { font-size: 14px; font-weight: 700; padding: 7px 14px; border-radius: 100px; background: #fff; border: 1px solid var(--line); color: var(--ink-soft); }
+.steps span.done { color: var(--pine-deep); border-color: rgba(var(--pine-rgb),.4); }
+.steps span.now { background: var(--pine-deep); color: #fff; border-color: var(--pine-deep); }
+.cal-card { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 22px 14px 14px; box-shadow: 0 14px 40px rgba(30,43,37,.08); }
+.cal-card h2 { font-weight: 800; font-size: clamp(19px,2.8vw,24px); color: var(--ink); margin-bottom: 4px; }
+.cal-card .cal-sub { font-size: 15.5px; color: var(--ink-soft); margin-bottom: 14px; }
+.cal-frame { width: 100%; height: 680px; border: 0; border-radius: 14px; background: #f7faf9; }
+.cal-fallback { display: inline-block; margin-top: 12px; font-size: 15px; font-weight: 700; color: var(--pine-deep); }
+.what { text-align: right; max-width: 560px; margin: 30px auto 0; }
+.what h3 { font-weight: 800; font-size: 18px; color: var(--ink); margin-bottom: 10px; text-align: center; }
+.what li { list-style: none; position: relative; padding-inline-start: 26px; font-size: 16.5px; line-height: 1.7; color: var(--ink-soft); margin-bottom: 8px; }
+.what li::before { content: "✓"; position: absolute; inset-inline-start: 0; top: 0; font-weight: 900; color: var(--pine); }
+.footer { margin-top: 44px; font-size: 12.5px; color: var(--ink-soft); }
+.footer a { color: var(--ink-soft); }
+.fadeup { opacity: 0; transform: translateY(20px); animation: fadeup .6s cubic-bezier(.22,.68,0,1.2) both; }
+@keyframes fadeup { to { opacity: 1; transform: translateY(0); } }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+@media (max-width: 600px) { .cal-frame { height: 760px; } .cal-card { padding: 18px 6px 10px; border-radius: 18px; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .fadeup { opacity: 1; transform: none; } #party { display: none; } }
+</style>
+</head>
+<body>
+<main class="wrap">
+ <div class="byline">RichLife <span>· טלי בנימינוב</span></div>
+ <div class="confetti" aria-hidden="true">🎉</div>
+ <h1 class="fadeup" id="ty-h1">קיבלתי את הפרטים!</h1>
+ <p class="lead fadeup" style="animation-delay:.1s">נשאר צעד אחד קטן:<br><strong>לבחור זמן לשיחת ההיכרות.</strong></p>
+
+ <div class="steps fadeup" style="animation-delay:.18s" aria-label="איפה אתם בתהליך">
+  <span class="done">✓ השארתם פרטים</span>
+  <span class="now">2. בוחרים זמן לשיחה</span>
+  <span>3. נפגשים</span>
+ </div>
+
+ <section class="cal-card fadeup" style="animation-delay:.26s" aria-labelledby="cal-h">
+  <h2 id="cal-h">📅 בחרו זמן שנוח לכם</h2>
+  <p class="cal-sub">שיחה ללא עלות, כדי לבדוק יחד אם SWITCH מתאים לכם.</p>
+  <iframe class="cal-frame" src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0HCL7sGS2CDe9WniYKOjep4LTCCsJpRCTmMA60sJRXbv63cubWdH9BsH-xlz6-udnJjSrvdszj?gv=true" title="יומן לקביעת שיחת היכרות עם טלי" loading="eager"></iframe>
+  <a class="cal-fallback" href="https://calendar.app.google/6YeWfsc6nfo25yhK7" target="_blank" rel="noopener">היומן לא נפתח? לפתוח אותו בחלון חדש ←</a>
+ </section>
+
+ <div class="what fadeup" style="animation-delay:.34s">
+  <h3>מה קורה בשיחה?</h3>
+  <ul>
+   <li>מכירים, ומבינים איפה אתם עומדים היום ומה המטרות שלכם.</li>
+   <li>בודקים יחד אם SWITCH מתאים לכם.</li>
+   <li>אם כן, אני מסבירה בדיוק איך התהליך נראה.</li>
+  </ul>
+ </div>
+
+ <div class="footer">טלי בנימינוב · RichLife · כל הזכויות שמורות · <a href="../accessibility/">הצהרת נגישות</a></div>
+</main>
+
+<script>
+(function(){
+ try {
+  var n = sessionStorage.getItem('rl_lead_first');
+  if (n) { document.getElementById('ty-h1').textContent = 'קיבלתי, ' + n + '!'; document.title = 'קיבלתי, ' + n + '! · SWITCH · RichLife'; }
+ } catch (e) {}
+})();
+</script>
+<!-- ===== קונפטי מסיבה + מחיאות כפיים ===== -->
+<canvas id="party" style="position:fixed;inset:0;pointer-events:none;z-index:50;"></canvas>
+<script>
+/* קונפטי - ללא ספריות */
+(function(){
+ const cv = document.getElementById('party'), ctx = cv.getContext('2d');
+ let W, H, parts = [], running = false;
+ function size(){ W = cv.width = innerWidth; H = cv.height = innerHeight; }
+ size(); addEventListener('resize', size);
+ const COLORS = ['#5f7d6a','#bcd3bf','#3e5448','#c1553f','#f2c94c','#ffffff','#8fb89b','#e8a87c'];
+ function burst(x, y, n, spread, power){
+  for (let i = 0; i < n; i++) {
+   const a = (Math.random() - .5) * spread - Math.PI / 2;
+   const v = power * (0.5 + Math.random());
+   parts.push({
+    x: x, y: y,
+    vx: Math.cos(a) * v, vy: Math.sin(a) * v,
+    w: 6 + Math.random() * 7, h: 8 + Math.random() * 9,
+    c: COLORS[(Math.random() * COLORS.length) | 0],
+    rot: Math.random() * Math.PI * 2, vr: (Math.random() - .5) * .3,
+    shape: Math.random() < .3 ? 'circle' : 'rect',
+    life: 1, decay: .004 + Math.random() * .005
+   });
+  }
+  if (!running) { running = true; requestAnimationFrame(tick); }
+ }
+ function tick(){
+  ctx.clearRect(0, 0, W, H);
+  parts = parts.filter(p => p.life > 0 && p.y < H + 40);
+  for (const p of parts) {
+   p.vy += .16; p.vx *= .992; p.vy *= .992;
+   p.x += p.vx; p.y += p.vy; p.rot += p.vr; p.life -= p.decay;
+   ctx.save(); ctx.globalAlpha = Math.max(p.life, 0);
+   ctx.translate(p.x, p.y); ctx.rotate(p.rot); ctx.fillStyle = p.c;
+   if (p.shape === 'circle') { ctx.beginPath(); ctx.arc(0, 0, p.w / 2, 0, 7); ctx.fill(); }
+   else ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+   ctx.restore();
+  }
+  if (parts.length) requestAnimationFrame(tick); else { running = false; ctx.clearRect(0, 0, W, H); }
+ }
+ function celebration(){
+  burst(W / 2, H * .4, 90, 2.4, 12);                       /* פיצוץ מרכזי */
+  setTimeout(() => burst(0, H * .7, 70, 1.1, 15), 250);       /* תותח שמאל */
+  setTimeout(() => burst(W, H * .7, 70, 1.1, 15), 450);       /* תותח ימין */
+  
+ }
+ window.__celebrate = celebration;
+ addEventListener('load', () => setTimeout(celebration, 350));
+})();
+
+</script>
+
+<!-- ═══ רכיב נגישות RichLife - מוטמע בשני הדפים (מכר + תודה). עצמאי, בלי תלות חיצונית. ═══ -->
+<style>
+/* כפתור + תפריט נגישות */
+#a11y-btn { position: fixed; bottom: 20px; left: 16px; z-index: 998; width: 48px; height: 48px; border-radius: 50%; border: 2px solid #fff; background: #3e5448; color: #fff; font-size: 24px; line-height: 1; cursor: pointer; box-shadow: 0 6px 20px rgba(0,0,0,.3); display: flex; align-items: center; justify-content: center; }
+#a11y-btn:focus-visible { outline: 3px solid #c1553f; outline-offset: 2px; }
+#a11y-menu { position: fixed; bottom: 78px; left: 16px; z-index: 998; width: 250px; background: #fff; border: 1px solid #d3e0df; border-radius: 16px; box-shadow: 0 20px 50px rgba(0,0,0,.25); padding: 14px; display: none; font-family: 'Heebo', Arial, sans-serif; }
+#a11y-menu.open { display: block; }
+#a11y-menu h3 { font-size: 15px; font-weight: 800; color: #1e2b25; margin: 0 0 10px; text-align: right; }
+#a11y-menu button.a11y-opt { display: block; width: 100%; text-align: right; background: #eef4ef; border: 1px solid #d3e0df; border-radius: 10px; padding: 9px 12px; margin-bottom: 6px; font-family: inherit; font-size: 13.5px; font-weight: 600; color: #1e2b25; cursor: pointer; }
+#a11y-menu button.a11y-opt[aria-pressed="true"] { background: #3e5448; color: #fff; border-color: #3e5448; }
+#a11y-menu button.a11y-opt:focus-visible { outline: 3px solid #c1553f; }
+#a11y-menu .a11y-link { display: block; text-align: center; font-size: 12.5px; color: #3e5448; margin-top: 8px; }
+@media (max-width: 880px) { #a11y-btn { bottom: 96px; } #a11y-menu { bottom: 152px; } }
+/* מצבי נגישות */
+html.a11y-bigtext body { zoom: 1.18; }
+html.a11y-bigtext2 body { zoom: 1.35; }
+html.a11y-contrast, html.a11y-contrast img { filter: invert(1) hue-rotate(180deg); }
+html.a11y-contrast img, html.a11y-contrast video { filter: invert(1) hue-rotate(180deg); }
+html.a11y-gray { filter: grayscale(1); }
+html.a11y-links a { text-decoration: underline !important; box-shadow: 0 0 0 2px #c1553f !important; }
+html.a11y-font body, html.a11y-font body * { font-family: Arial, Helvetica, sans-serif !important; }
+html.a11y-noanim *, html.a11y-noanim *::before, html.a11y-noanim *::after { animation: none !important; transition: none !important; }
+html.a11y-cursor, html.a11y-cursor * { cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"><path fill="black" stroke="white" stroke-width="1.2" d="M5 2l14 12h-8l-2 8z"/></svg>') 4 2, auto !important; }
+/* כיבוד העדפת מערכת להפחתת תנועה */
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+<button id="a11y-btn" aria-label="תפריט נגישות" aria-expanded="false" title="נגישות">&#9855;</button>
+<div id="a11y-menu" role="dialog" aria-label="אפשרויות נגישות">
+ <h3>נגישות</h3>
+ <button class="a11y-opt" data-cls="a11y-bigtext" aria-pressed="false">הגדלת טקסט</button>
+ <button class="a11y-opt" data-cls="a11y-bigtext2" aria-pressed="false">הגדלת טקסט נוספת</button>
+ <button class="a11y-opt" data-cls="a11y-contrast" aria-pressed="false">ניגודיות כהה</button>
+ <button class="a11y-opt" data-cls="a11y-gray" aria-pressed="false">גווני אפור</button>
+ <button class="a11y-opt" data-cls="a11y-links" aria-pressed="false">הדגשת קישורים</button>
+ <button class="a11y-opt" data-cls="a11y-font" aria-pressed="false">פונט קריא</button>
+ <button class="a11y-opt" data-cls="a11y-noanim" aria-pressed="false">עצירת אנימציות</button>
+ <button class="a11y-opt" data-cls="a11y-cursor" aria-pressed="false">סמן גדול</button>
+ <button class="a11y-opt" id="a11y-reset">איפוס נגישות</button>
+ <a class="a11y-link" href="../accessibility/">הצהרת נגישות</a>
+</div>
+<script>
+(function(){
+ var KEY = 'richlife-a11y';
+ var root = document.documentElement;
+ var btn = document.getElementById('a11y-btn');
+ var menu = document.getElementById('a11y-menu');
+ var opts = menu.querySelectorAll('.a11y-opt[data-cls]');
+ function load(){ try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch(e){ return []; } }
+ function save(list){ try { localStorage.setItem(KEY, JSON.stringify(list)); } catch(e){} }
+ function apply(){
+  var on = load();
+  opts.forEach(function(o){
+   var c = o.getAttribute('data-cls'), active = on.indexOf(c) > -1;
+   root.classList.toggle(c, active);
+   o.setAttribute('aria-pressed', active ? 'true' : 'false');
+  });
+ }
+ btn.addEventListener('click', function(){
+  var open = menu.classList.toggle('open');
+  btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  if (open) menu.querySelector('.a11y-opt').focus();
+ });
+ document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && menu.classList.contains('open')) { menu.classList.remove('open'); btn.setAttribute('aria-expanded','false'); btn.focus(); } });
+ opts.forEach(function(o){
+  o.addEventListener('click', function(){
+   var c = o.getAttribute('data-cls'), on = load(), i = on.indexOf(c);
+   if (i > -1) on.splice(i, 1); else on.push(c);
+   if (c === 'a11y-bigtext') { var j = on.indexOf('a11y-bigtext2'); if (j > -1 && i === -1) on.splice(j, 1); }
+   if (c === 'a11y-bigtext2') { var k = on.indexOf('a11y-bigtext'); if (k > -1 && i === -1) on.splice(k, 1); }
+   save(on); apply();
+  });
+ });
+ document.getElementById('a11y-reset').addEventListener('click', function(){ save([]); apply(); });
+ apply();
+})();
+</script>
+<!-- ═══ סוף רכיב נגישות ═══ -->
+
+</body>
+</html>

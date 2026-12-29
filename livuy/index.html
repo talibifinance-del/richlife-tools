@@ -1,0 +1,2250 @@
+<!DOCTYPE html>
+<!-- ════════════════════════════════════════════════════════════════
+   RichLife · דף ההרשמה לליווי SWITCH (1:1) · נבנה 3.12.26
+   מחליף את richlife.ravpage.co.il/service1one1. התוכן = הטקסט של טלי מהדף הישן,
+   מותאם: בלי מספר פגישות, יועצת פנסיונית + יועץ מס "במידת הצורך", החישוב ב"למה עכשיו" תוקן (9%).
+   עיצוב = שפת העיצוב המאושרת (first-invest). המלצות = מהברושור (2.12).
+   ⚠️ חיווט הטופס זהה לדף ה-ravpage (form 211431, רשימה 24249) - אל תשנו names/hidden.
+═════════════════════════════════════════════════════════════════ -->
+<html lang="he" dir="rtl">
+<head>
+<!-- Google Analytics 4 (G-WEKSN0J1BF) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WEKSN0J1BF"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-WEKSN0J1BF');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#e9f1f2">
+<title>ליווי פיננסי אישי · תוכנית SWITCH · RichLife</title>
+<meta name="description" content="תוכנית SWITCH של טלי בנימינוב (RichLife): ליווי פיננסי אישי 1:1, שבו מתייעלים, חוסכים, בונים רשת ביטחון ומשקיעים, גם בלי לוותר על הנאות החיים.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ליווי פיננסי אישי · תוכנית SWITCH · טלי בנימינוב">
+<meta property="og:description" content="לשלוט בכסף, ולא שהוא ישלוט בכם. ליווי פיננסי אישי 1:1.">
+<meta property="og:locale" content="he_IL">
+<meta property="og:url" content="https://tools.richlife.co.il/livuy/">
+<meta property="og:image" content="https://tools.richlife.co.il/livuy/img/og-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="טלי בנימינוב, יועצת פיננסית">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://tools.richlife.co.il/livuy/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌱</text></svg>">
+<!-- Meta Pixel (RichLife 208911198828875) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '208911198828875');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=208911198828875&ev=PageView&noscript=1"/></noscript>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800;900&display=swap');
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* ===== טוקנים - הפלטה הבהירה של RichLife (בלי זהב; טרקוטה רק לשליליים) ===== */
+:root {
+  --font: 'Heebo', system-ui, sans-serif;
+  --paper: #e9f1f2;
+  --sage-tint: #eef4ef;
+  --white: #ffffff;
+  --ink: #1e2b25;
+  --ink-soft: #51625a;
+  --line: #d3e0df;
+  --pine: #5f7d6a;        --pine-rgb: 95,125,106;
+  --pine-deep: #3e5448;
+  --pine-darker: #2f4036;
+  --sage: #bcd3bf;        --sage-rgb: 188,211,191;
+  --red: #c1553f;         --red-rgb: 193,85,63;
+  --on-dark: #eef4ef;
+  --on-dark-soft: rgba(238,244,239,.75);
+}
+
+html { scroll-behavior: smooth; }
+body { font-family: var(--font); background: var(--paper); color: var(--ink); overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+
+/* ===== SCROLL PROGRESS BAR ===== */
+#scroll-progress { position: fixed; top: 0; left: 0; z-index: 999; height: 3px; width: 0%; background: linear-gradient(90deg, var(--pine-deep), var(--sage)); transition: width .05s linear; pointer-events: none; }
+
+/* ===== SCENE - רקע בהיר אוורירי ===== */
+.scene { position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
+.blob { position: absolute; border-radius: 50%; filter: blur(70px); }
+.blob-a { top: -12%; right: -14%; width: 760px; height: 760px; background: radial-gradient(ellipse at center, rgba(var(--sage-rgb),.55) 0%, rgba(var(--sage-rgb),.18) 45%, transparent 70%); animation: fl-a 14s ease-in-out infinite; }
+.blob-b { top: 30%; left: -16%; width: 700px; height: 700px; background: radial-gradient(ellipse at center, rgba(var(--pine-rgb),.2) 0%, rgba(var(--pine-rgb),.07) 45%, transparent 70%); animation: fl-b 18s ease-in-out infinite; }
+.blob-c { bottom: -14%; right: 20%; width: 620px; height: 620px; background: radial-gradient(ellipse at center, rgba(var(--sage-rgb),.35) 0%, rgba(var(--sage-rgb),.1) 50%, transparent 72%); animation: fl-c 22s ease-in-out infinite; }
+@keyframes fl-a { 0%,100%{transform:translate(0,0) scale(1)} 50%{transform:translate(-40px,50px) scale(1.07)} }
+@keyframes fl-b { 0%,100%{transform:translate(0,0) scale(1)} 50%{transform:translate(50px,30px) scale(1.08)} }
+@keyframes fl-c { 0%,100%{transform:translate(0,0)} 33%{transform:translate(-20px,-30px)} 66%{transform:translate(15px,10px)} }
+.scene-ring { position: absolute; top: 34%; left: 50%; width: 720px; height: 720px; transform: translate(-50%,-50%); border-radius: 50%; border: 1px solid rgba(var(--pine-rgb),.14); animation: spin-fwd 40s linear infinite; }
+.scene-ring::after { content: ''; position: absolute; top: -3px; left: 50%; width: 6px; height: 6px; border-radius: 50%; background: var(--pine); transform: translateX(-50%); box-shadow: 0 0 12px 4px rgba(var(--pine-rgb),.5); }
+@keyframes spin-fwd { from{transform:translate(-50%,-50%) rotate(0deg)} to{transform:translate(-50%,-50%) rotate(360deg)} }
+.scene-grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(var(--pine-rgb),.05) 1px, transparent 1px), linear-gradient(90deg, rgba(var(--pine-rgb),.05) 1px, transparent 1px); background-size: 56px 56px; mask-image: radial-gradient(ellipse 75% 55% at 50% 34%, black 0%, transparent 100%); }
+
+/* ===== NAV ===== */
+nav { position: fixed; top: 0; left: 0; right: 0; z-index: 90; height: 66px; padding: 0 52px; display: flex; align-items: center; justify-content: space-between; backdrop-filter: blur(22px) saturate(150%); background: rgba(238,244,239,.88); border-bottom: 1px solid var(--line); }
+.nav-left { display: flex; align-items: center; gap: 16px; }
+.brand-mark { font-weight: 900; font-size: 16px; letter-spacing: .05em; color: var(--pine-deep); }
+.brand-by { font-weight: 500; font-size: 12px; letter-spacing: .02em; color: var(--ink-soft); }
+.nav-divider { width: 1px; height: 22px; background: var(--line); }
+.nav-sub { font-size: 11px; font-weight: 400; letter-spacing: .12em; color: var(--ink-soft); }
+.nav-center { display: flex; align-items: center; gap: 8px; }
+.pill { padding: 6px 14px; border-radius: 100px; font-size: 11px; letter-spacing: .09em; font-weight: 500; border: 1px solid; display: flex; align-items: center; gap: 6px; }
+.pill-pine { border-color: rgba(var(--pine-rgb),.35); color: var(--pine-deep); background: rgba(var(--pine-rgb),.08); }
+.pill-plain { border-color: var(--line); color: var(--ink-soft); background: rgba(255,255,255,.5); }
+.live-dot { width:5px; height:5px; border-radius:50%; background:#3f9d63; animation:blink 2s ease infinite; }
+@keyframes blink { 0%,100%{opacity:1} 50%{opacity:.3} }
+.nav-cta { background: linear-gradient(120deg, var(--pine-deep) 0%, var(--pine) 100%); color: #fff; font-weight: 700; font-size: 14px; padding: 12px 28px; border-radius: 100px; text-decoration: none; letter-spacing: .03em; box-shadow: 0 4px 22px rgba(var(--pine-rgb),.35); transition: all .25s; }
+.nav-cta:hover { transform: translateY(-1px); box-shadow: 0 8px 32px rgba(var(--pine-rgb),.5); }
+
+/* ===== HERO ===== */
+.hero { position: relative; z-index: 1; padding: 58px 32px 40px; overflow: hidden; }
+.hero-grid { max-width: 880px; margin: 0 auto; position: relative; z-index: 3; }
+.hero-copy { text-align: center; }
+.hero-copy .cta-group { justify-content: center; }
+.pre-head { display: inline-flex; align-items: center; gap: 10px; background: rgba(var(--pine-rgb),.08); border: 1px solid rgba(var(--pine-rgb),.28); border-radius: 100px; padding: 10px 22px; font-size: 13px; font-weight: 500; letter-spacing: .02em; color: var(--pine-deep); margin-bottom: 30px; backdrop-filter: blur(8px); }
+.pre-dot { width:7px; height:7px; border-radius:50%; background:var(--pine); animation:blink 2s ease infinite; }
+h1.hero-h1 { font-weight: 900; font-size: clamp(27px, 3.2vw, 43px); line-height: 1.24; letter-spacing: -.018em; margin-bottom: 20px; text-wrap: balance; color: var(--ink); }
+.h1-warm { background: linear-gradient(120deg, var(--pine-deep) 0%, var(--pine) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; display: inline; }
+.bli-chips { display: flex; flex-direction: column; align-items: center; gap: 10px; margin: 10px 0 30px; }
+.bli-row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.bli-chip { display: inline-flex; align-items: center; gap: 8px; padding: 9px 18px; border-radius: 100px; background: #fff; border: 1px solid rgba(var(--pine-rgb),.3); font-weight: 700; font-size: clamp(13px, 1.35vw, 15px); color: var(--ink); box-shadow: 0 4px 14px rgba(30,43,37,.06); transition: all .25s; }
+.bli-chip:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(var(--pine-rgb),.16); border-color: rgba(var(--pine-rgb),.5); }
+.bli-chip-x { width: 16px; height: 16px; border-radius: 50%; background: var(--red); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 9px; font-weight: 900; flex-shrink: 0; }
+/* ===== ההוק הכהה בפתיח ===== */
+.hero-hook { max-width: 1180px; margin: 0 auto 28px; text-align: center; position: relative; z-index: 3; }
+.hero-hook-inner { display: inline-block; background: linear-gradient(150deg, var(--pine-darker) 0%, var(--pine-deep) 85%); color: var(--on-dark); border-radius: 100px; padding: 13px 30px; box-shadow: 0 14px 36px rgba(47,64,54,.3); font-size: clamp(13.5px,1.5vw,16.5px); line-height: 1.65; font-weight: 500; }
+.hero-hook-inner .hh-quote { font-weight: 900; font-size: 1.12em; color: #fff; }
+.hero-hook-inner .hh-tail { display: block; color: rgba(238,244,239,.8); }
+@media (max-width: 880px) { .hero-hook-inner { border-radius: 20px; padding: 14px 20px; } }
+.sub-promise { font-size: clamp(17.5px,2.1vw,22px); font-weight: 500; line-height: 1.78; color: var(--ink); margin-bottom: 14px; min-height: 2.2em; }
+.sub-promise strong { color: var(--ink); font-weight: 700; }
+.sub-promise .warm { color: #3f9d63; font-weight: 800; }
+.tw-cursor { display: inline-block; width: 2px; background: var(--pine); animation: tw-blink .7s step-end infinite; margin-right: 2px; vertical-align: text-bottom; }
+@keyframes tw-blink { 0%,100%{opacity:1} 50%{opacity:0} }
+.cta-group { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.cta-primary { background: linear-gradient(120deg, var(--pine-deep) 0%, var(--pine) 100%); color: #fff; font-weight: 800; font-size: 17px; padding: 20px 42px; border-radius: 14px; text-decoration: none; letter-spacing: .01em; box-shadow: 0 10px 34px rgba(var(--pine-rgb),.4); transition: all .28s; position: relative; overflow: hidden; display: inline-block; }
+.cta-primary::after { content: ''; position: absolute; top: 0; bottom: 0; left: -50%; width: 35%; background: linear-gradient(120deg, transparent 0%, rgba(255,255,255,.35) 50%, transparent 100%); transform: skewX(-22deg); animation: shimmer-sweep 3.6s ease-in-out infinite; }
+@keyframes shimmer-sweep { 0% { left: -50%; } 60%, 100% { left: 130%; } }
+.cta-primary:hover { transform: translateY(-3px) scale(1.015); box-shadow: 0 16px 44px rgba(var(--pine-rgb),.55); }
+.cta-secondary { color: var(--ink-soft); font-size: 15px; font-weight: 500; text-decoration: none; display: inline-flex; align-items: center; gap: 7px; padding: 20px 24px; border: 1px solid rgba(30,43,37,.14); border-radius: 14px; transition: all .25s; background: rgba(255,255,255,.55); }
+.cta-secondary:hover { border-color: rgba(var(--pine-rgb),.45); color: var(--pine-deep); }
+.hero-visual { position: relative; max-width: 560px; margin: 48px auto 0; }
+.hero-img-card { border-radius: 26px; overflow: hidden; box-shadow: 0 34px 80px rgba(62,84,72,.28), 0 6px 20px rgba(62,84,72,.12); border: 6px solid #fff; transform: rotate(-1.5deg); animation: hero-float 7s ease-in-out infinite; transition: transform .4s; }
+.hero-img-card:hover { transform: rotate(0deg) scale(1.02); }
+@keyframes hero-float { 0%,100%{translate:0 0} 50%{translate:0 -12px} }
+.hero-img-card img { display: block; width: 100%; height: auto; }
+.hero-badge { position: absolute; bottom: -18px; right: -10px; background: linear-gradient(120deg, var(--pine-deep), var(--pine)); color: #fff; font-weight: 800; font-size: 14.5px; padding: 12px 22px; border-radius: 100px; box-shadow: 0 10px 30px rgba(var(--pine-rgb),.4); animation: hero-float 7s ease-in-out infinite reverse; }
+
+/* ===== STORY / PROBLEM ===== */
+.story { position: relative; z-index: 1; max-width: 880px; margin: 0 auto; padding: 100px 48px 70px; }
+.section-label { font-size: 11px; letter-spacing: .2em; color: var(--pine); font-weight: 700; margin-bottom: 26px; }
+.story h2 { font-weight: 900; font-size: clamp(30px,3.9vw,50px); line-height: 1.12; letter-spacing: -.025em; color: var(--ink); margin-bottom: 40px; }
+.story h2 .gold { background: linear-gradient(120deg, var(--pine-deep), var(--pine)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.story p { font-size: clamp(17px,1.9vw,20px); font-weight: 400; line-height: 1.85; margin-bottom: 24px; color: var(--ink-soft); }
+.hl-word { color: rgba(30,43,37,.24); transition: color .25s ease; }
+.hl-word.lit { color: rgba(30,43,37,.92); }
+.story p strong { font-weight: 800; color: var(--ink); }
+.story p em { color: var(--pine-deep); font-style: normal; font-weight: 800; }
+.story p .neg { color: var(--red); font-style: normal; font-weight: 800; }
+.story-list { list-style: none; display: flex; flex-direction: column; gap: 10px; margin: 38px 0; }
+.story-list li { display: flex; align-items: center; gap: 16px; font-size: clamp(15.5px,1.8vw,19px); line-height: 1.6; color: var(--ink); padding: 18px 22px; background: #fff; border: 1px solid var(--line); border-radius: 14px; transition: all .3s; box-shadow: 0 4px 14px rgba(30,43,37,.04); }
+.story-list li:hover { border-color: rgba(var(--pine-rgb),.4); transform: translateX(-4px); box-shadow: 0 10px 26px rgba(var(--pine-rgb),.14); }
+.li-icon { width: 38px; height: 38px; border-radius: 11px; flex-shrink: 0; background: linear-gradient(135deg, rgba(var(--pine-rgb),.14), rgba(var(--sage-rgb),.3)); border: 1px solid rgba(var(--pine-rgb),.2); display: flex; align-items: center; justify-content: center; font-size: 17px; }
+.quote-block { margin-top: 48px; padding: 38px 44px; background: linear-gradient(135deg, rgba(var(--sage-rgb),.35) 0%, rgba(var(--sage-rgb),.15) 100%); border: 1px solid rgba(var(--pine-rgb),.22); border-radius: 20px; position: relative; overflow: hidden; }
+.quote-block::before { content: '"'; position: absolute; top: -14px; right: 20px; font-family: Georgia, serif; font-size: 130px; line-height: 1; color: rgba(var(--pine-rgb),.16); pointer-events: none; }
+.quote-text { font-size: clamp(18px,2vw,23px); font-weight: 700; line-height: 1.55; color: var(--ink); margin-bottom: 14px; font-style: italic; }
+.quote-attr { font-size: 13px; font-weight: 500; letter-spacing: .08em; color: var(--pine-deep); }
+
+/* ===== חץ הזמנה ===== */
+.scroll-invite { text-align: center; padding: 26px 20px 60px; position: relative; z-index: 1; }
+.scroll-invite .si-text { font-weight: 900; font-size: clamp(20px,2.5vw,29px); color: var(--pine-deep); margin-bottom: 10px; }
+.scroll-invite a { display: inline-flex; flex-direction: column; align-items: center; text-decoration: none; color: var(--pine); font-size: 34px; line-height: .7; animation: bounce-down 1.8s ease-in-out infinite; }
+@keyframes bounce-down { 0%,100%{transform:translateY(0);opacity:.9} 50%{transform:translateY(10px);opacity:.5} }
+
+/* ===== LIGHT SECTION wrapper ===== */
+.light-section { position: relative; z-index: 1; }
+.light-section.alt { background: linear-gradient(180deg, var(--sage-tint) 0%, var(--paper) 100%); }
+.light-section.white { background: #fff; }
+.light-wrap { max-width: 1180px; margin: 0 auto; padding: 104px 48px; }
+.light-wrap.narrow { max-width: 920px; }
+.light-eyebrow { font-size: 11px; letter-spacing: .22em; font-weight: 700; color: var(--pine); margin-bottom: 22px; }
+.light-h2 { font-weight: 900; font-size: clamp(30px,4vw,52px); line-height: 1.1; letter-spacing: -.025em; color: var(--ink); margin-bottom: 24px; }
+.light-h2 .orange { color: var(--pine); }
+.light-intro { font-size: clamp(16.5px,1.8vw,20px); font-weight: 400; line-height: 1.82; color: var(--ink-soft); max-width: 800px; margin-bottom: 52px; }
+.light-intro strong { color: var(--ink); font-weight: 700; }
+.light-intro .neg { color: var(--red); font-weight: 800; }
+.light-intro .pos { color: var(--pine-deep); font-weight: 800; }
+.solution-card { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 34px 38px; box-shadow: 0 18px 44px rgba(62,84,72,.1); max-width: 800px; margin-bottom: 26px; }
+.solution-card p { font-size: clamp(17px,1.95vw,21px); line-height: 1.85; color: var(--ink); margin-bottom: 14px; }
+.solution-card p:last-child { margin-bottom: 0; }
+.solution-card .neg { color: var(--red); font-weight: 800; }
+.solution-card .pos { color: var(--pine-deep); font-weight: 800; }
+.solution-tail { font-size: clamp(16px,1.8vw,19px); line-height: 1.8; color: var(--ink-soft); max-width: 800px; }
+.solution-tail strong { color: var(--ink); font-weight: 800; }
+
+/* ===== SHIFTS TABLE ===== */
+.shifts-table { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--line); border-radius: 22px; overflow: hidden; background: #fff; box-shadow: 0 26px 60px rgba(62,84,72,.1); }
+.sh-head { padding: 22px 30px; font-size: 12px; letter-spacing: .14em; font-weight: 700; }
+.sh-head.out { background: rgba(var(--red-rgb),.06); color: var(--red); border-left: 1px solid var(--line); }
+.sh-head.in { background: linear-gradient(135deg, rgba(var(--pine-rgb),.14), rgba(var(--sage-rgb),.2)); color: var(--pine-deep); }
+.sc-out { padding: 22px 40px 22px 26px; border-top: 1px solid var(--line); border-left: 1px solid var(--line); font-size: 17px; line-height: 1.5; color: rgba(30,43,37,.48); position: relative; }
+.sc-out::before { content: "−"; position: absolute; right: 16px; top: 50%; transform: translateY(-50%); color: rgba(var(--red-rgb),.6); font-size: 18px; font-weight: 700; }
+.sc-in { padding: 22px 40px 22px 26px; border-top: 1px solid var(--line); font-size: 17px; line-height: 1.5; color: var(--ink); font-weight: 700; position: relative; }
+.sc-in::before { content: "+"; position: absolute; right: 16px; top: 50%; transform: translateY(-50%); color: var(--pine); font-size: 18px; font-weight: 700; }
+.shifts-title { font-weight: 900; font-size: clamp(21px,2.4vw,28px); color: var(--ink); margin: 54px 0 20px; }
+
+/* ===== JOURNEY - מסע 5 השלבים ===== */
+.how { position: relative; z-index: 1; max-width: 900px; margin: 0 auto; padding: 104px 48px; }
+.how h2 { font-weight: 900; font-size: clamp(28px,3.7vw,48px); line-height: 1.14; letter-spacing: -.025em; color: var(--ink); margin-bottom: 16px; }
+.how h2 .gold { background: linear-gradient(120deg, var(--pine-deep), var(--pine)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.how-intro { font-size: clamp(16px,1.8vw,19px); line-height: 1.7; color: var(--ink-soft); max-width: 740px; margin-bottom: 52px; }
+.journey { position: relative; padding-right: 58px; }
+.journey-track { position: absolute; top: 8px; bottom: 8px; right: 21px; width: 3px; background: var(--line); border-radius: 3px; }
+.journey-fill { position: absolute; top: 0; right: 0; width: 100%; height: 0; background: linear-gradient(180deg, var(--pine-deep), var(--pine)); border-radius: 3px; transition: height .2s ease-out; }
+.j-step { position: relative; margin-bottom: 26px; }
+.j-step:last-child { margin-bottom: 0; }
+.j-node { position: absolute; top: 26px; right: -58px; width: 46px; height: 46px; border-radius: 50%; background: #fff; border: 3px solid var(--line); display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 15px; color: var(--ink-soft); transition: all .4s; z-index: 2; }
+.j-step.lit .j-node { background: linear-gradient(135deg, var(--pine-deep), var(--pine)); border-color: var(--pine); color: #fff; box-shadow: 0 6px 20px rgba(var(--pine-rgb),.45); transform: scale(1.06); }
+.j-card { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 32px 30px 28px; box-shadow: 0 6px 18px rgba(30,43,37,.05); transition: all .45s; opacity: .45; transform: translateX(14px); }
+.j-step.lit .j-card { opacity: 1; transform: translateX(0); border-color: rgba(var(--pine-rgb),.4); box-shadow: 0 20px 44px rgba(62,84,72,.13); }
+.j-emoji { display: inline-flex; align-items: center; justify-content: center; width: 50px; height: 50px; border-radius: 14px; background: linear-gradient(135deg, rgba(var(--pine-rgb),.13), rgba(var(--sage-rgb),.32)); border: 1px solid rgba(var(--pine-rgb),.22); font-size: 24px; margin-bottom: 14px; }
+.j-tag { display: inline-block; font-size: 10px; letter-spacing: .18em; font-weight: 700; color: var(--pine); margin-bottom: 8px; margin-right: 12px; }
+.j-h3 { font-weight: 800; font-size: clamp(19px,2vw,23px); color: var(--ink); margin-bottom: 10px; line-height: 1.3; }
+.j-text { font-size: clamp(14.5px,1.6vw,16.5px); line-height: 1.72; color: var(--ink-soft); }
+.j-points { margin: 10px 0 0; padding-right: 20px; }
+.j-points li { font-size: clamp(14.5px,1.6vw,16.5px); line-height: 1.7; color: var(--ink-soft); margin-bottom: 5px; }
+.j-points li::marker { color: var(--pine); }
+.j-goal { margin-top: 16px; background: rgba(var(--sage-rgb),.24); border: 1px solid rgba(var(--pine-rgb),.16); border-radius: 14px; padding: 15px 18px; }
+.j-goal .g-label { display: block; font-weight: 800; color: var(--pine-deep); font-size: 14.5px; margin-bottom: 6px; }
+.j-goal p { font-size: 15px; line-height: 1.68; color: var(--ink-soft); margin: 0; }
+.j-goal ul { margin: 0; padding-right: 20px; }
+.j-goal li { font-size: 15px; line-height: 1.68; color: var(--ink-soft); margin-bottom: 4px; }
+/* ===== סיפור: תת-כותרת + פער + "יש פחד" ===== */
+.story h3.sub { font-weight: 900; font-size: clamp(22px,2.7vw,31px); color: var(--ink); margin: 40px 0 18px; }
+.gap-block { display: flex; flex-direction: column; gap: 6px; align-items: center; text-align: center; margin: 34px 0; padding: 26px 24px; background: #fff; border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 8px 24px rgba(30,43,37,.05); font-size: clamp(16.5px,1.9vw,20px); line-height: 1.6; color: var(--ink-soft); }
+.gap-block strong { color: var(--ink); font-weight: 800; }
+.gap-vs { font-size: 12px; letter-spacing: .2em; font-weight: 700; color: var(--pine); }
+.gap-hero { font-size: clamp(19px,2.7vw,27px); font-weight: 900; color: var(--pine-deep); background: linear-gradient(120deg, rgba(var(--sage-rgb),.5), rgba(var(--sage-rgb),.22)); border: 1px solid rgba(var(--pine-rgb),.25); border-radius: 16px; padding: 14px 26px; line-height: 1.5; animation: gap-pulse 2.8s ease-in-out infinite; box-shadow: 0 8px 24px rgba(var(--pine-rgb),.14); }
+@keyframes gap-pulse { 0%,100%{transform:scale(1)} 50%{transform:scale(1.025)} }
+/* מ"אין לי מושג" ← ל"השקעתי" - ממורכז */
+.how .section-label, .how h2 { text-align: center; }
+.how .how-intro { text-align: center; margin-left: auto; margin-right: auto; }
+.steps-path { display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap; font-weight: 900; font-size: clamp(19px,2.5vw,30px); color: var(--ink); margin: 2px 0 18px; }
+.steps-chip { display: inline-block; padding: 4px 18px; border-radius: 100px; white-space: nowrap; }
+.chip-from { background: rgba(30,43,37,.08); color: var(--ink-soft); }
+.chip-to { background: linear-gradient(120deg, var(--pine-deep), var(--pine)); color: #fff; box-shadow: 0 8px 24px rgba(var(--pine-rgb),.4); }
+.arrow-anim { display: inline-block; color: var(--pine); font-weight: 900; animation: arrow-slide 1.4s ease-in-out infinite; }
+@keyframes arrow-slide { 0%,100%{transform:translateX(0);opacity:.45} 50%{transform:translateX(-9px);opacity:1} }
+@media (max-width: 880px) {
+ .steps-path { flex-direction: column; align-items: center; gap: 8px; font-size: 21px; }
+ .arrow-anim { animation-name: arrow-slide-down; }
+ @keyframes arrow-slide-down { 0%,100%{transform:rotate(-90deg) translateX(0);opacity:.45} 50%{transform:rotate(-90deg) translateX(-8px);opacity:1} }
+}
+.fear-lead { font-weight: 900; font-size: clamp(24px,3vw,34px); color: var(--red); margin: 38px 0 16px; }
+/* ===== פס 3 המספרים (מה כולל הקורס) ===== */
+.mini-stats { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; margin: 0 0 44px; }
+.ms-item { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 26px 14px; text-align: center; box-shadow: 0 6px 18px rgba(30,43,37,.05); transition: all .3s; }
+.ms-item:hover { border-color: rgba(var(--pine-rgb),.4); transform: translateY(-3px); }
+.ms-num { font-weight: 900; font-size: clamp(38px,4.8vw,54px); line-height: 1; color: var(--pine-deep); }
+.ms-suffix { font-size: .45em; font-weight: 500; color: var(--pine); vertical-align: super; }
+.ms-label { color: var(--ink-soft); font-size: 14px; margin-top: 8px; letter-spacing: .02em; }
+
+/* ===== OUTCOMES ===== */
+.does-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 16px; }
+.does-card { padding: 32px 28px; background: #fff; border: 1px solid var(--line); border-radius: 20px; transition: all .35s; box-shadow: 0 5px 18px rgba(30,43,37,.05); position: relative; overflow: hidden; }
+.does-card:hover { border-color: rgba(var(--pine-rgb),.4); transform: translateY(-4px); box-shadow: 0 22px 46px rgba(62,84,72,.13); }
+.does-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--pine-deep), var(--sage)); opacity: 0; transition: opacity .35s; }
+.does-card:hover::before { opacity: 1; }
+.does-emoji { display: inline-flex; align-items: center; justify-content: center; width: 50px; height: 50px; border-radius: 14px; background: linear-gradient(135deg, rgba(var(--pine-rgb),.13), rgba(var(--sage-rgb),.3)); border: 1px solid rgba(var(--pine-rgb),.2); font-size: 23px; margin-bottom: 16px; }
+.does-h3 { font-weight: 800; font-size: 18.5px; color: var(--ink); margin-bottom: 9px; }
+.does-text { font-size: clamp(14.5px,1.5vw,16px); line-height: 1.68; color: var(--ink-soft); }
+
+/* ===== SOCIAL PROOF ===== */
+.wa-proof { display: grid; grid-template-columns: .9fr 1.1fr; gap: 50px; align-items: center; }
+.wa-frame { background: #fff; border-radius: 26px; padding: 16px; box-shadow: 0 30px 70px rgba(62,84,72,.18); border: 1px solid var(--line); transform: rotate(1.2deg); transition: transform .4s; max-width: 420px; justify-self: center; }
+.wa-frame:hover { transform: rotate(0deg) scale(1.02); }
+.wa-frame img { display: block; width: 100%; height: auto; border-radius: 16px; }
+.wa-caption { font-size: 12.5px; color: var(--ink-soft); text-align: center; padding: 12px 6px 4px; letter-spacing: .04em; }
+.wa-side h2 { font-weight: 900; font-size: clamp(26px,3.4vw,44px); line-height: 1.15; color: var(--ink); margin-bottom: 18px; }
+.wa-side h2 .orange { color: var(--pine); }
+.wa-side p { font-size: clamp(16px,1.8vw,19px); line-height: 1.8; color: var(--ink-soft); margin-bottom: 16px; }
+.wa-side p strong { color: var(--ink); }
+
+/* ===== BONUSES - כהה ===== */
+.bonuses { position: relative; z-index: 2; background: linear-gradient(160deg, var(--pine-deep) 0%, var(--pine-darker) 80%); overflow: hidden; }
+.bonuses::before { content: ''; position: absolute; top: -180px; right: -120px; width: 640px; height: 640px; border-radius: 50%; background: radial-gradient(ellipse, rgba(var(--sage-rgb),.18), transparent 62%); filter: blur(55px); pointer-events: none; }
+.bonuses-wrap { max-width: 1200px; margin: 0 auto; padding: 104px 48px; position: relative; }
+.bonuses .section-label { color: var(--sage); }
+.bonuses h2 { font-weight: 900; font-size: clamp(28px,3.7vw,48px); line-height: 1.14; letter-spacing: -.025em; color: #fff; margin-bottom: 16px; }
+.bonuses h2 .gold { background: linear-gradient(120deg, var(--sage), #dcebde); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.bonuses .how-intro { color: var(--on-dark-soft); }
+.bonus-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
+.bonus-card { padding: 38px 28px 32px; background: rgba(255,255,255,.055); border: 1px solid rgba(255,255,255,.13); border-radius: 22px; position: relative; overflow: hidden; transition: all .35s; backdrop-filter: blur(8px); }
+.bonus-card:hover { border-color: rgba(var(--sage-rgb),.55); background: rgba(255,255,255,.09); transform: translateY(-5px); box-shadow: 0 26px 50px rgba(0,0,0,.28); }
+.bonus-card .b-tag { display: inline-block; font-size: 10px; letter-spacing: .18em; font-weight: 700; color: var(--sage); margin-bottom: 14px; }
+.bonus-card .b-h3 { font-weight: 800; font-size: 21px; color: #fff; margin-bottom: 11px; line-height: 1.3; }
+.bonus-card .b-text { font-size: 15px; line-height: 1.7; color: var(--on-dark-soft); }
+.bonus-card .stage-emoji { font-size: 30px; margin-bottom: 12px; display: block; }
+
+/* ===== INCLUDED + FIT ===== */
+.mockup-wrap { text-align: center; margin: 6px 0 44px; }
+.mockup-wrap img { max-width: min(760px, 100%); height: auto; filter: drop-shadow(0 30px 44px rgba(62,84,72,.22)); animation: hero-float 8s ease-in-out infinite; }
+.inc-list { list-style: none; display: grid; grid-template-columns: repeat(2,1fr); gap: 13px; margin: 6px 0 52px; }
+.inc-list li { display: flex; align-items: center; gap: 13px; font-size: clamp(15px,1.6vw,17px); font-weight: 600; color: var(--ink); padding: 17px 21px; background: #fff; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 4px 14px rgba(30,43,37,.04); transition: all .3s; }
+.inc-list li:hover { border-color: rgba(var(--pine-rgb),.4); transform: translateY(-2px); }
+.inc-check { flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; background: linear-gradient(135deg, var(--pine-deep), var(--pine)); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 13px; }
+.fit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 8px; }
+.fit-col { padding: 36px 34px 38px; border-radius: 22px; }
+.fit-col.yes { background: linear-gradient(135deg, rgba(var(--pine-rgb),.1), rgba(var(--sage-rgb),.2)); border: 1px solid rgba(var(--pine-rgb),.32); }
+.fit-col.no { background: rgba(var(--red-rgb),.05); border: 1px solid rgba(var(--red-rgb),.22); }
+.fit-h3 { font-weight: 900; font-size: 21px; margin-bottom: 20px; }
+.fit-h3.yes { color: var(--pine-deep); }
+.fit-h3.no { color: var(--red); }
+.fit-list { list-style: none; display: flex; flex-direction: column; gap: 13px; }
+.fit-list li { display: flex; align-items: flex-start; gap: 12px; font-size: 16px; line-height: 1.6; }
+.fit-list.yes li { color: var(--ink); }
+.fit-list.no li { color: rgba(30,43,37,.55); }
+.fit-icon { flex-shrink: 0; width: 22px; height: 22px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; margin-top: 2px; }
+.fit-icon.yes { background: var(--pine); color: #fff; }
+.fit-icon.no { background: rgba(var(--red-rgb),.14); color: var(--red); }
+
+/* ===== OBJECTION ===== */
+.objection { position: relative; z-index: 1; max-width: 780px; margin: 0 auto; padding: 96px 48px; text-align: center; }
+.objection h2 { font-weight: 900; font-size: clamp(23px,2.9vw,36px); line-height: 1.3; color: var(--ink); margin-bottom: 30px; font-style: italic; }
+.obj-line { font-size: clamp(16.5px,1.85vw,19.5px); line-height: 1.7; color: var(--ink-soft); margin-bottom: 14px; }
+.obj-line strong { color: var(--ink); font-weight: 800; }
+.obj-big { font-size: clamp(21px,2.5vw,28px); font-weight: 900; color: var(--ink); line-height: 1.45; margin: 22px 0; }
+.obj-big .neg { color: var(--red); }
+.obj-big .pos { color: var(--pine-deep); }
+
+/* ===== OFFER + FORM ===== */
+.offer { position: relative; z-index: 2; background: linear-gradient(165deg, var(--pine-deep) 0%, var(--pine-darker) 70%); padding: 110px 32px; overflow: hidden; }
+.offer::before { content: ''; position: absolute; top: -140px; left: 50%; transform: translateX(-50%); width: 800px; height: 500px; background: radial-gradient(ellipse, rgba(var(--sage-rgb),.16), transparent 65%); filter: blur(55px); pointer-events: none; }
+.offer-inner { position: relative; max-width: 620px; margin: 0 auto; text-align: center; }
+.offer .section-label { color: var(--sage); }
+.offer h2 { font-weight: 900; font-size: clamp(28px,4vw,50px); line-height: 1.14; letter-spacing: -.025em; color: #fff; margin-bottom: 16px; }
+.offer h2 .gold { background: linear-gradient(120deg, var(--sage), #dcebde); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.offer-lead { font-size: clamp(16px,1.8vw,19px); color: var(--on-dark-soft); line-height: 1.72; margin-bottom: 36px; }
+.offer-lead strong { color: #fff; }
+.offer-card { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.16); border-radius: 26px; padding: 42px 38px; backdrop-filter: blur(16px); box-shadow: 0 34px 90px rgba(0,0,0,.35); text-align: right; }
+.price-row { text-align: center; margin-bottom: 6px; }
+.price-num { font-weight: 900; font-size: clamp(56px,7.6vw,82px); line-height: 1; letter-spacing: -.04em; color: #fff; }
+.price-note { text-align: center; font-size: 14px; color: var(--on-dark-soft); letter-spacing: .04em; margin-bottom: 28px; }
+.lead-form { display: flex; flex-direction: column; gap: 13px; }
+.lead-form input[type=text], .lead-form input[type=email], .lead-form input[type=tel] { width: 100%; font-family: var(--font); font-size: 16px; padding: 16px 18px; border-radius: 12px; background: #fff; border: 1px solid rgba(255,255,255,.4); color: var(--ink); transition: box-shadow .25s; }
+.lead-form input::placeholder { color: rgba(30,43,37,.42); }
+.lead-form input:focus { outline: none; box-shadow: 0 0 0 3px rgba(var(--sage-rgb),.6); }
+.consent { display: flex; align-items: flex-start; gap: 10px; font-size: 12.5px; line-height: 1.5; color: var(--on-dark-soft); margin-top: 4px; }
+.consent input { margin-top: 3px; width: 16px; height: 16px; accent-color: var(--sage); flex-shrink: 0; }
+.consent a { color: var(--sage); }
+.form-submit { margin-top: 10px; width: 100%; border: none; cursor: pointer; background: linear-gradient(120deg, #ffffff 0%, var(--sage-tint) 100%); color: var(--pine-darker); font-family: var(--font); font-weight: 900; font-size: 18px; padding: 20px; border-radius: 14px; letter-spacing: .01em; box-shadow: 0 12px 40px rgba(0,0,0,.3), inset 0 1px 0 rgba(255,255,255,.8); transition: transform .2s, box-shadow .25s; position: relative; overflow: hidden; }
+.form-submit::after { content: ''; position: absolute; top: 0; bottom: 0; left: -50%; width: 35%; background: linear-gradient(120deg, transparent 0%, rgba(var(--pine-rgb),.18) 50%, transparent 100%); transform: skewX(-22deg); animation: shimmer-sweep 3.6s ease-in-out infinite; }
+.form-submit:hover { transform: translateY(-2px); box-shadow: 0 18px 52px rgba(0,0,0,.4); }
+.offer-reassure { margin-top: 22px; font-size: 13.5px; color: var(--on-dark-soft); }
+
+/* ===== ABOUT / BIO ===== */
+.about-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 48px; align-items: start; margin-top: 8px; }
+.about-photo-card { border-radius: 24px; overflow: hidden; border: 6px solid #fff; box-shadow: 0 28px 64px rgba(62,84,72,.22); transform: rotate(1.5deg); transition: transform .4s; position: sticky; top: 96px; }
+.about-photo-card:hover { transform: rotate(0deg) scale(1.02); }
+.about-photo-card img { display: block; width: 100%; height: auto; }
+.about-text p { font-size: clamp(16px,1.7vw,18px); line-height: 1.8; color: var(--ink-soft); margin-bottom: 17px; }
+.about-text p strong { color: var(--ink); font-weight: 700; }
+.about-sign { font-weight: 900; font-size: 22px; color: var(--pine-deep); margin-top: 4px; }
+.about-collages { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 46px; }
+.collage-card { background: #fff; border-radius: 20px; padding: 12px 12px 6px; box-shadow: 0 18px 44px rgba(62,84,72,.14); border: 1px solid var(--line); transition: all .35s; }
+.collage-card:hover { transform: translateY(-5px) rotate(-.5deg); box-shadow: 0 30px 60px rgba(62,84,72,.22); }
+.collage-card img { display: block; width: 100%; height: auto; border-radius: 12px; }
+.collage-caption { font-size: 13.5px; font-weight: 600; color: var(--ink-soft); text-align: center; padding: 11px 6px; }
+
+/* ===== FAQ ===== */
+.faq-wrap { max-width: 860px; margin: 8px auto 0; display: flex; flex-direction: column; gap: 12px; }
+.faq-item { background: #fff; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; transition: border-color .3s, box-shadow .3s; }
+.faq-item[open] { border-color: rgba(var(--pine-rgb),.45); box-shadow: 0 14px 34px rgba(62,84,72,.1); }
+.faq-item summary { cursor: pointer; list-style: none; padding: 23px 27px; font-weight: 700; font-size: clamp(16px,1.7vw,18px); color: var(--ink); display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-q-icon { flex-shrink: 0; width: 26px; height: 26px; border-radius: 50%; background: rgba(var(--pine-rgb),.12); color: var(--pine-deep); display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 18px; transition: transform .3s; }
+.faq-item[open] .faq-q-icon { transform: rotate(45deg); }
+.faq-a { padding: 0 27px 25px; font-size: clamp(15px,1.6vw,17px); line-height: 1.75; color: var(--ink-soft); }
+
+/* ===== FOOTER ===== */
+.site-footer { position: relative; z-index: 2; background: var(--pine-darker); border-top: 1px solid rgba(255,255,255,.08); padding: 52px 48px; text-align: center; }
+.footer-mark { font-weight: 900; font-size: 22px; letter-spacing: .06em; color: #fff; margin-bottom: 10px; display: inline-block; }
+.footer-meta { font-size: 12px; letter-spacing: .1em; color: rgba(238,244,239,.55); font-weight: 300; line-height: 1.7; }
+
+/* ===== CURSOR GLOW ===== */
+#cursor-glow { position: fixed; pointer-events: none; z-index: 50; width: 300px; height: 300px; border-radius: 50%; background: radial-gradient(circle, rgba(var(--sage-rgb),.24) 0%, rgba(var(--pine-rgb),.1) 40%, transparent 70%); filter: blur(46px); transform: translate(-50%, -50%); opacity: 0; transition: opacity .45s ease; }
+#cursor-glow.visible { opacity: 1; }
+
+/* ===== FADEUP ===== */
+.fadeup-ready { opacity: 0; transform: translateY(28px); }
+.fadeup-ready.fadeup-done { animation: fadeup-in .6s cubic-bezier(.22,.68,0,1.2) both; }
+@keyframes fadeup-in { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: translateY(0); } }
+
+/* הכפתור הקבוע - צף למטה בכל המכשירים (הכפתור היחיד עד סקשן המחיר) */
+.sticky-cta { position: fixed; bottom: 16px; left: 0; right: 0; z-index: 95; padding: 0 16px; text-align: center; pointer-events: none; }
+.sticky-cta a { pointer-events: auto; display: inline-block; width: min(420px, 100%); text-align: center; background: linear-gradient(120deg, var(--pine-deep), var(--pine)); color: #fff; font-weight: 800; font-size: 16.5px; padding: 17px 24px; border-radius: 100px; text-decoration: none; box-shadow: 0 14px 40px rgba(47,64,54,.45), inset 0 1px 0 rgba(255,255,255,.2); position: relative; overflow: hidden; transition: transform .2s, box-shadow .25s; }
+.sticky-cta a::after { content: ''; position: absolute; top: 0; bottom: 0; left: -50%; width: 35%; background: linear-gradient(120deg, transparent 0%, rgba(255,255,255,.3) 50%, transparent 100%); transform: skewX(-22deg); animation: shimmer-sweep 3.6s ease-in-out infinite; }
+.sticky-cta a:hover { transform: translateY(-2px); box-shadow: 0 18px 50px rgba(47,64,54,.55); }
+body { padding-bottom: 92px; }
+
+/* ===== מובייל ===== */
+@media (max-width: 880px) {
+ .hero { padding-top: 42px; }
+ .hero-visual { max-width: 400px; margin-top: 36px; width: 100%; }
+ .bli-chips { gap: 7px; }
+ .bli-row { gap: 7px; }
+ .bli-chip { font-size: 12px; padding: 7px 13px; gap: 6px; }
+ .bli-chip-x { width: 14px; height: 14px; font-size: 8px; }
+ .does-grid, .inc-list, .fit-grid, .bonus-grid { grid-template-columns: 1fr; }
+ .wa-proof { grid-template-columns: 1fr; gap: 32px; }
+ .about-grid { grid-template-columns: 1fr; gap: 28px; }
+ .about-photo-card { max-width: 320px; margin: 0 auto; position: static; }
+ .about-collages { grid-template-columns: 1fr; }
+ .light-wrap, .story, .how, .bonuses-wrap, .objection { padding-left: 22px; padding-right: 22px; }
+ .journey { padding-right: 48px; }
+ .journey-track { right: 16px; }
+ .j-node { right: -48px; width: 38px; height: 38px; font-size: 13px; }
+ .offer-card { padding: 32px 22px; }
+ .sc-out, .sc-in { padding: 16px 30px 16px 18px; font-size: 14px; }
+ .sticky-cta { bottom: calc(10px + env(safe-area-inset-bottom)); }
+}
+
+/* ===== תוספות לדף SWITCH (3.12.26) ===== */
+:root { --wash: #e4ede6; --muted: var(--ink-soft); }
+.bli-chip-v { width: 18px; height: 18px; border-radius: 50%; background: var(--pine); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 10px; font-weight: 900; flex-shrink: 0; }
+.hero-copy .cta-group { margin-top: 4px; }
+.hero-visual.portrait { max-width: 380px; }
+.hero-visual { max-width: 380px; }
+.ask-lead { font-weight: 900; font-size: clamp(24px,3vw,34px); color: var(--pine-deep); margin: 40px 0 0; text-align: center; }
+.light-intro.tight { margin-bottom: 0; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+
+/* journey tags */
+.j-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.j-tags span { font-size: 13px; font-weight: 600; color: var(--pine-deep); background: rgba(var(--pine-rgb),.08); border: 1px solid rgba(var(--pine-rgb),.22); border-radius: 100px; padding: 5px 12px; }
+
+/* bonuses: 5 cards, centered 3+2 */
+.bonus-grid.five { display: flex; flex-wrap: wrap; justify-content: center; }
+.bonus-grid.five .bonus-card { flex: 1 1 300px; max-width: 370px; }
+
+/* ===== 3.12: fit note + bio layout ===== */
+
+/* fit note (single column) */
+.fit-note { margin-top: 40px; background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 26px 28px; }
+.fit-note .fit-h3 { margin-bottom: 14px; }
+.fit-yes { margin-top: 16px; padding-top: 14px; border-top: 1px dashed var(--line); font-size: 16.5px; color: var(--ink-soft); }
+.fit-yes strong { color: var(--pine-deep); }
+
+/* bio: readable layout */
+.about-intro p { font-size: clamp(16.5px,1.8vw,18.5px); line-height: 1.85; color: var(--ink-soft); margin-bottom: 16px; }
+.about-intro .about-lead { font-size: clamp(19px,2.2vw,23px); line-height: 1.6; color: var(--ink); }
+.about-intro .about-lead strong { font-weight: 800; }
+.about-creds { display: flex; flex-direction: column; gap: 6px; background: rgba(var(--pine-rgb),.07); border-radius: 14px; padding: 14px 18px; margin-bottom: 18px; font-weight: 700; color: var(--pine-deep); font-size: 16.5px; }
+.about-creds .cred-ic { margin-inline-end: 6px; }
+.about-creds .cred-note { font-weight: 400; font-size: 15px; color: var(--ink-soft); }
+.about-intro .about-pull { font-size: clamp(18px,2vw,21px); font-weight: 700; color: var(--ink); line-height: 1.6; border-inline-start: 4px solid var(--pine); padding-inline-start: 16px; margin-top: 22px; }
+.bio-tl-title { font-weight: 900; font-size: clamp(22px,2.6vw,30px); color: var(--ink); margin: 64px 0 26px; }
+.bio-tl { list-style: none; margin: 0; padding: 0; position: relative; max-width: 760px; }
+.bio-tl::before { content: ''; position: absolute; top: 8px; bottom: 8px; inset-inline-start: 7px; width: 2px; background: rgba(var(--pine-rgb),.25); }
+.bio-tl li { position: relative; padding-inline-start: 38px; margin-bottom: 30px; }
+.bio-tl li::before { content: ''; position: absolute; inset-inline-start: 0; top: 6px; width: 16px; height: 16px; border-radius: 50%; background: var(--paper); border: 3px solid var(--pine); }
+.tl-when { font-weight: 800; font-size: 15px; color: var(--pine-deep); margin-bottom: 6px; }
+.bio-tl li p { font-size: clamp(16.5px,1.8vw,18px); line-height: 1.85; color: var(--ink-soft); margin: 0; }
+.bio-tl li p strong { color: var(--ink); }
+.bio-tl .tl-aside { margin-top: 12px; font-size: 15.5px; line-height: 1.75; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+.bio-tl .tl-now { background: #fff; border: 1px solid rgba(var(--pine-rgb),.3); border-radius: 18px; padding: 22px 22px 22px 22px; padding-inline-start: 38px; box-shadow: 0 10px 30px rgba(30,43,37,.06); }
+.bio-tl .tl-now::before { background: var(--pine); top: 26px; inset-inline-start: -1px; }
+.now-stats { display: grid; grid-template-columns: repeat(4,1fr); gap: 10px; margin: 8px 0 14px; }
+.ns { background: rgba(var(--pine-rgb),.06); border-radius: 12px; padding: 12px 8px; text-align: center; }
+.ns b { display: block; font-size: clamp(20px,2.4vw,26px); font-weight: 900; color: var(--pine-deep); line-height: 1.2; }
+.ns .ns-pre { margin: 0 0 2px; font-weight: 700; }
+.ns span { display: block; font-size: 13px; color: var(--ink-soft); line-height: 1.4; margin-top: 4px; }
+.about-close { max-width: 760px; font-size: clamp(18px,2vw,21px); font-weight: 600; color: var(--ink); line-height: 1.75; margin: 10px 0 12px; }
+@media (max-width: 700px) { .now-stats { grid-template-columns: repeat(2,1fr); } .bio-tl .tl-now { padding-inline-start: 34px; } .fit-note { padding: 22px 18px; } }
+
+/* proof photos inside the bio timeline */
+.tl-photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); gap: 8px; margin-top: 14px; max-width: 560px; }
+.tl-photos figure { margin: 0; border-radius: 12px; overflow: hidden; aspect-ratio: 4 / 5; background: #dfe8e6; box-shadow: 0 6px 16px rgba(30,43,37,.10); }
+.tl-photos img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tl-photos:has(figure:only-child) { max-width: 260px; }
+.tl-photos:has(figure:only-child) figure { aspect-ratio: 4 / 3; }
+.tl-cap { font-size: 13.5px; color: var(--ink-soft); margin-top: 6px; }
+/* hero hook: a sentence, not a button */
+.hero-hook-inner { background: none !important; box-shadow: none !important; border-radius: 0 !important; padding: 0 0 14px !important; color: var(--ink) !important; position: relative; }
+.hero-hook-inner::after { content: ''; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: 56px; height: 3px; border-radius: 3px; background: var(--pine); }
+.hero-hook-inner .hh-quote { color: var(--pine-deep) !important; font-size: clamp(17px,2.2vw,21px) !important; }
+.hero-hook-inner .hh-tail { color: var(--ink-soft) !important; font-size: clamp(15.5px,1.9vw,18px); }
+
+/* folded extras (journey details, date story) */
+.j-more, .tl-more { margin-top: 10px; }
+.j-more > summary, .tl-more > summary { cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: 6px; font-size: 14.5px; font-weight: 700; color: var(--pine-deep); padding: 6px 0; }
+.j-more > summary::-webkit-details-marker, .tl-more > summary::-webkit-details-marker { display: none; }
+.j-more > summary::after, .tl-more > summary::after { content: '⌄'; font-size: 16px; line-height: 1; transition: transform .25s; transform: translateY(-3px); }
+.j-more[open] > summary::after, .tl-more[open] > summary::after { transform: rotate(180deg) translateY(-2px); }
+.j-more[open] > summary { margin-bottom: 6px; }
+.tl-more .tl-aside { margin-top: 6px; }
+
+/* 6.12: included list merged into the dark bonuses section */
+.inc-list.dark { margin: 0 auto 64px; max-width: 900px; }
+.inc-list.dark li { background: rgba(255,255,255,.07); border-color: rgba(255,255,255,.14); color: #fff; box-shadow: none; }
+.inc-list.dark li:hover { border-color: rgba(var(--sage-rgb),.55); }
+.inc-list.dark .inc-check { background: var(--sage); color: var(--pine-darker); }
+.bonus-sub { text-align: center; font-weight: 800; font-size: clamp(20px,2.4vw,26px); color: #fff; margin: 0 auto 30px; max-width: 760px; line-height: 1.4; }
+.bonus-sub span { display: block; font-weight: 400; font-size: clamp(15px,1.7vw,17px); color: var(--on-dark-soft); margin-top: 6px; }
+#fit .fit-note { margin-top: 0; }
+
+/* 6.12: age-25 bar + trips strip */
+.gc-bar.m { background: linear-gradient(120deg, var(--pine-deep), var(--sage)); }
+.tl-photos.trips { display: flex; gap: 10px; max-width: none; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; scrollbar-width: thin; -webkit-overflow-scrolling: touch; }
+.tl-photos.trips figure { position: relative; flex: 0 0 clamp(150px, 26%, 190px); scroll-snap-align: start; }
+.tl-photos.trips figcaption { position: absolute; bottom: 8px; inset-inline-start: 8px; background: rgba(255,255,255,.92); color: var(--pine-deep); font-size: 12.5px; font-weight: 800; padding: 3px 9px; border-radius: 100px; }
+
+.inc-list.dark .inc-emoji { flex-shrink: 0; width: 40px; height: 40px; border-radius: 12px; background: rgba(255,255,255,.1); display: flex; align-items: center; justify-content: center; font-size: 21px; line-height: 1; }
+
+/* 6.12b: included = process items with a value line; courses hold the lessons (no double listing) */
+.inc-list.dark.rich li { align-items: flex-start; }
+.inc-list.dark.rich li b { display: block; font-weight: 800; color: #fff; line-height: 1.4; }
+.inc-list.dark.rich .inc-sub { display: block; font-weight: 400; font-size: 14.5px; line-height: 1.6; color: var(--on-dark-soft); margin-top: 4px; }
+.bonus-grid.duo .bonus-card { flex: 1 1 320px; max-width: 470px; }
+.bonus-sub.second { margin-top: 46px; }
+.course-mods { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.course-mods li { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 15.5px; color: #fff; background: rgba(255,255,255,.06); border-radius: 10px; padding: 8px 12px; }
+.course-mods li span { font-size: 18px; }
+/* outcome cards: short lines + feeling pill */
+.does-list { list-style: none; margin: 4px 0 18px; padding: 0; display: grid; gap: 10px; }
+.does-list li { position: relative; padding-inline-start: 26px; font-size: 16px; line-height: 1.55; color: var(--ink); }
+.does-list li::before { content: "✓"; position: absolute; inset-inline-start: 0; top: 0; font-weight: 800; color: var(--pine); }
+.does-pill { display: inline-block; background: rgba(var(--pine-rgb),.08); border: 1px solid rgba(var(--pine-rgb),.2); color: var(--pine-deep); font-weight: 700; font-size: 15px; line-height: 1.5; border-radius: 14px; padding: 10px 14px; }
+/* mini-stats emoji tile */
+.ms-num.ms-emoji { font-size: clamp(34px,4.4vw,48px); }
+
+/* first real-estate deal proof */
+.wa-proof.deal { margin-top: 64px; }
+.wa-stack { display: grid; gap: 34px; justify-self: center; max-width: 440px; width: 100%; }
+.wa-item { display: grid; justify-items: center; gap: 10px; }
+.wa-item .wa-frame { max-width: 420px; width: 100%; }
+.wa-item.second .wa-frame { transform: rotate(-1.4deg); }
+.wa-item.second .wa-frame:hover { transform: rotate(0deg) scale(1.02); }
+.wa-who { font-size: 14px; font-weight: 800; color: var(--pine-deep); background: #fff; border: 1px solid rgba(var(--pine-rgb),.28); border-radius: 100px; padding: 6px 16px; box-shadow: 0 6px 16px rgba(30,43,37,.06); }
+.wa-stack .wa-caption { margin-top: -18px; }
+.wa-frame.wish { max-width: 460px; margin: 26px auto 0; }
+
+/* why now - comparison bars */
+.grow-compare { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 28px 26px 22px; box-shadow: 0 18px 44px rgba(62,84,72,.1); margin: 10px 0 26px; text-align: right; }
+.gc-title { font-weight: 900; font-size: 18px; color: var(--ink); margin-bottom: 18px; text-align: center; }
+.gc-row { display: grid; grid-template-columns: 130px 1fr; gap: 6px 14px; align-items: center; margin-bottom: 16px; }
+.gc-label { font-weight: 800; font-size: 15px; color: var(--ink); }
+.gc-track { background: var(--sage-tint); border-radius: 12px; height: 46px; overflow: hidden; }
+.gc-bar { height: 100%; width: 0; border-radius: 12px; display: flex; align-items: center; padding: 0 14px; transition: width 1.4s cubic-bezier(.22,.68,0,1); white-space: nowrap; }
+.gc-bar span { font-weight: 900; font-size: 15.5px; color: #fff; }
+.gc-bar.a { background: linear-gradient(120deg, var(--pine-deep), var(--pine)); }
+.gc-bar.b { background: linear-gradient(120deg, var(--pine), var(--sage)); }
+.gc-bar.b span { color: var(--pine-darker); }
+.grow-compare.fadeup-done .gc-bar { width: var(--w); }
+.gc-dep { grid-column: 2; font-size: 13.5px; color: var(--ink-soft); }
+.calc-note { font-size: 13px; line-height: 1.6; color: var(--ink-soft); margin: -4px auto 34px; max-width: 560px; }
+
+/* form select */
+.lead-form select { width: 100%; font-family: var(--font); font-size: 16px; padding: 16px 18px; border-radius: 12px; background: #fff; border: 1px solid rgba(255,255,255,.4); color: var(--ink); appearance: auto; }
+
+.sticky-cta { transition: opacity .3s, transform .3s; }
+.sticky-cta.away { opacity: 0; transform: translateY(24px); }
+.sticky-cta.away a { pointer-events: none; }
+
+/* about CTA */
+.about-cta { text-align: center; margin-top: 48px; }
+
+/* footer links */
+.footer-links { margin-top: 14px; font-size: 13px; }
+.footer-links a { color: var(--sage); }
+
+/* testimonials (from the brochure, approved 2.12.26) */
+.tst-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px}
+.tst-nav{display:flex;gap:8px;flex:none}
+.tst-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--pine);font:900 20px/1 Heebo,sans-serif;cursor:pointer;box-shadow:0 2px 8px rgba(30,43,37,.06)}
+.tst-nav button:hover{border-color:var(--pine)}
+.tst-nav button:disabled{opacity:.35;cursor:default}
+.tst{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 22px;padding:8px 22px 20px;margin:26px -22px 0;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tst::-webkit-scrollbar{display:none}
+.vid{flex:none;width:clamp(148px,40vw,186px);scroll-snap-align:start;text-decoration:none;color:inherit;background:none;border:0;padding:0;font:inherit;text-align:right;cursor:pointer}
+.vid .th{position:relative;display:block;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:var(--wash);box-shadow:0 6px 20px rgba(30,43,37,.13);transition:transform .2s ease,box-shadow .2s ease}
+.vid:hover .th,.vid:focus-visible .th{transform:translateY(-3px);box-shadow:0 12px 28px rgba(30,43,37,.18)}
+.vid img{width:100%;height:100%;object-fit:cover;display:block}
+.vid .th::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 58%,rgba(18,28,23,.55))}
+.vid .pl{position:absolute;inset:0;margin:auto;width:54px;height:54px;border-radius:50%;z-index:1;background:rgba(255,255,255,.93);display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.22)}
+.vid .pl::before{content:"";border-style:solid;border-width:10px 0 10px 16px;border-color:transparent transparent transparent var(--pine);margin-left:4px}
+.vid .dur{position:absolute;bottom:10px;left:10px;z-index:1;color:#fff;font-size:12.5px;font-weight:700;background:rgba(0,0,0,.42);border-radius:999px;padding:1px 9px}
+.vid .nm{display:block;margin-top:10px;font-size:15.5px;font-weight:700}
+.tst-hint{font-size:13.5px;color:var(--muted);margin-top:2px}
+.tst-sub{font-size:clamp(15px,1.7vw,17px);color:var(--muted);line-height:1.7}
+.vmodal{position:fixed;inset:0;z-index:2000;background:rgba(14,21,17,.86);display:grid;place-items:center;padding:16px}
+.vmodal[hidden]{display:none}
+.vbox{height:min(86vh,calc((100vw - 32px) * 16 / 9));aspect-ratio:9/16;max-width:calc(100vw - 32px);border-radius:18px;overflow:hidden;background:#000;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.vbox iframe{width:100%;height:100%;border:0;display:block}
+.vclose{position:fixed;top:calc(env(safe-area-inset-top, 0px) + 14px);left:14px;width:46px;height:46px;border-radius:50%;border:0;background:#fff;color:var(--ink);font:900 24px/1 Heebo,sans-serif;cursor:pointer;z-index:2001}
+.wr-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-top:46px}
+.wr-head h3{font-size:clamp(21px,3.4vw,26px);font-weight:900;margin:0 0 6px;color:var(--ink)}
+.wcard{flex:none;width:clamp(170px,46vw,224px);scroll-snap-align:start;border:0;padding:0;background:none;cursor:zoom-in;text-align:right}
+.wcard .th{display:block;aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 6px 20px rgba(30,43,37,.12);transition:transform .2s ease,box-shadow .2s ease}
+.wcard:hover .th,.wcard:focus-visible .th{transform:translateY(-3px);box-shadow:0 12px 28px rgba(30,43,37,.18)}
+.wcard img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
+.wcard.tall img{object-position:center}
+.imodal{position:fixed;inset:0;z-index:2000;background:rgba(14,21,17,.9);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:calc(env(safe-area-inset-top, 0px) + 16px) 16px calc(env(safe-area-inset-bottom, 0px) + 16px)}
+.imodal[hidden]{display:none}
+.imodal img{max-width:min(600px,100%);max-height:calc(100% - 70px);object-fit:contain;border-radius:14px;background:#fff;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.ibar{display:flex;gap:12px;align-items:center}
+.ibar button{width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:var(--ink);font:900 22px/1 Heebo,sans-serif;cursor:pointer}
+.ibar span{color:#fff;font-weight:700;font-size:15px;min-width:64px;text-align:center}
+
+@media (max-width: 880px) {
+ .tst-nav { display: none; }
+ .gc-row { grid-template-columns: 1fr; }
+ .gc-dep { grid-column: 1; }
+ .cta-primary { width: 100%; text-align: center; padding: 19px 22px; font-size: 16px; }
+ .cta-secondary { width: 100%; justify-content: center; padding: 15px 20px; }
+}
+
+.q-fold { margin: 26px auto 30px; max-width: 760px; }
+.q-sum { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px; width: fit-content; margin: 0 auto; padding: 11px 20px; border-radius: 99px; background: #fff; border: 1px solid #cfe0d5; color: var(--pine-deep); font-weight: 800; font-size: 16px; box-shadow: 0 6px 18px rgba(30,43,37,.08); text-align: center; }
+.q-sum::-webkit-details-marker { display: none; }
+.q-sum::after { content: "⌄"; font-size: 20px; line-height: 1; transform: translateY(-3px); transition: transform .2s; }
+.q-fold[open] .q-sum::after { transform: rotate(180deg) translateY(-2px); }
+.q-sum:focus-visible { outline: 3px solid var(--pine); outline-offset: 3px; }
+.q-fold[open] .q-grid { margin-top: 16px; }
+.j-more .j-proof { margin-top: 14px; }
+.goals-block { margin: 34px 0 10px; }
+.goals-after { max-width: 720px; margin: 0 auto; }
+.goals-after figure { max-width: 360px; width: 100%; margin: 0 auto; }
+@media (min-width: 760px) { .goals-after { grid-template-columns: 1fr 1fr; align-items: start; } }
+/* ===== questionnaire proofs + goal proofs + zoom (10.12.26) ===== */
+.q-block { margin: 34px 0 30px; }
+.q-head { font-weight: 900; font-size: clamp(19px,2.3vw,24px); color: var(--ink); text-align: center; margin-bottom: 16px; text-wrap: balance; }
+.q-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+@media (min-width: 760px) { .q-grid { grid-template-columns: 1fr 1fr; align-items: start; } }
+.q-block figure, .j-proof figure { margin: 0; background: #fff; border: 1px solid #dfe7e1; border-radius: 16px; padding: 8px; box-shadow: 0 10px 26px rgba(30,43,37,.10); }
+.q-block img, .j-proof img { display: block; width: 100%; height: auto; border-radius: 10px; }
+.q-strip { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 14px; }
+.q-strip figure { flex: 0 0 min(440px, 86%); scroll-snap-align: start; align-self: flex-start; }
+.q-note { text-align: center; font-size: 14px; color: #56655d; margin-top: 8px; }
+.zoom { all: unset; display: block; cursor: zoom-in; border-radius: 10px; }
+.zoom:focus-visible { outline: 3px solid var(--pine); outline-offset: 3px; }
+.j-proof { display: grid; gap: 12px; margin: 16px 0 6px; }
+@media (min-width: 760px) { .j-proof { grid-template-columns: 1fr 1fr; align-items: start; } }
+.j-proof figcaption { font-weight: 800; font-size: 15px; color: var(--pine-deep); text-align: center; padding: 8px 4px 2px; }
+.lb { position: fixed; inset: 0; z-index: 2000; background: rgba(20,30,25,.88); display: grid; place-items: center; padding: 18px; }
+.lb[hidden] { display: none; }
+.lb img { max-width: min(1100px, 100%); max-height: 88vh; width: auto; height: auto; border-radius: 12px; background: #fff; box-shadow: 0 20px 60px rgba(0,0,0,.5); }
+.lb button { position: absolute; top: 14px; left: 14px; width: 46px; height: 46px; border-radius: 50%; border: 0; background: #fff; color: #1e2b25; font-size: 28px; line-height: 1; cursor: pointer; }
+.lb button:focus-visible { outline: 3px solid #7fd3a3; outline-offset: 2px; }
+</style>
+
+<style id="sw-css">
+/* ===== SWITCH 3D draft 24.12 ===== */
+/* --- the switch row --- */
+.sw-stage { display:flex; align-items:center; justify-content:center; gap:14px; max-width:380px; margin:4px auto 6px; position:relative; z-index:6; }
+.sw-lbl { font-size:15px; font-weight:800; line-height:1.25; flex:1; white-space:nowrap; transition:color .5s ease, opacity .5s ease; }
+.sw-lbl.l-off { text-align:left; color:var(--ink-soft); opacity:.55; text-decoration:line-through; text-decoration-thickness:1.5px; }
+.sw-lbl.l-on { text-align:right; color:var(--pine-deep, #3e5448); }
+.sw-dark .sw-lbl.l-off { color:#f2b8a8; opacity:1; text-decoration:none; }
+.sw-dark .sw-lbl.l-on { color:rgba(255,255,255,.45); }
+.sw { position:relative; width:92px; height:48px; flex:none; border:0; padding:0; background:none; cursor:pointer; perspective:420px; -webkit-tap-highlight-color:transparent; }
+.sw:focus-visible { outline:3px solid var(--sage, #9fc6a9); outline-offset:6px; border-radius:30px; }
+.sw-body { position:absolute; inset:0; transform-style:preserve-3d; transform:rotateX(24deg); transition:transform .5s cubic-bezier(.3,1.6,.5,1); }
+.sw:active .sw-body { transform:rotateX(30deg) scale(.97); }
+.sw-track { position:absolute; inset:0; border-radius:30px; background:linear-gradient(180deg, #7b8f84, #5d6f65);
+  box-shadow:0 7px 0 #3c4a42, 0 14px 22px rgba(30,43,37,.35), inset 0 3px 7px rgba(0,0,0,.35); transition:background .45s ease, box-shadow .45s ease; }
+.sw.on .sw-track { background:linear-gradient(180deg, #6fae86, #3f7d58); box-shadow:0 7px 0 #2c5a3f, 0 14px 26px rgba(63,125,88,.45), inset 0 3px 7px rgba(0,0,0,.25), 0 0 26px rgba(159,198,169,.55); }
+.sw-knob { position:absolute; top:4px; right:4px; width:40px; height:40px; border-radius:50%;
+  background:radial-gradient(circle at 35% 28%, #ffffff 0%, #eef3ef 45%, #c9d6cd 100%);
+  box-shadow:0 5px 0 #a9b9ae, 0 9px 14px rgba(0,0,0,.3); transform:translateZ(6px); transition:right .42s cubic-bezier(.5,1.7,.45,.85); }
+.sw.on .sw-knob { right:48px; }
+.sw-knob::after { content:""; position:absolute; inset:12px; border-radius:50%; border:2px solid rgba(95,125,106,.35); }
+.sw.on .sw-knob::after { border-color:rgba(63,125,88,.7); }
+.sw-stacks { position:relative; height:52px; width:180px; margin:0 auto 10px; }
+html.off-1 .sw-stage, html.off-1 .sw-stacks { display:none; }
+
+/* --- dim before the light comes on --- */
+.sw-dim { position:absolute; inset:0; z-index:2; pointer-events:none; background:radial-gradient(ellipse at 50% 35%, rgba(36,52,44,.78), rgba(24,34,29,.9)); opacity:0; transition:opacity .9s ease; }
+.sw-dark .sw-dim { opacity:1; transition:opacity .35s ease; }
+.hero .hero-hook, .hero .hero-h1, .hero .sub-promise, .hero .cta-group, .hero .hero-visual { transition:filter .8s ease var(--swd, 0s); }
+.sw-dark .hero-hook, .sw-dark .hero-h1, .sw-dark .sub-promise, .sw-dark .cta-group, .sw-dark .hero-visual { filter:grayscale(1) brightness(.5); transition:filter .3s ease; }
+.hero .hero-h1 { --swd:.05s; } .hero .hero-hook { --swd:.15s; } .hero .sub-promise { --swd:.2s; } .hero .cta-group { --swd:.3s; } .hero .hero-visual { --swd:.42s; }
+
+/* --- coins --- */
+.sw-coin { position:absolute; left:0; top:0; width:var(--cs); height:var(--cs); margin:calc(var(--cs) / -2) 0 0 calc(var(--cs) / -2); z-index:2; pointer-events:none;
+  transition:transform .95s cubic-bezier(.55,0,.25,1.15) var(--cd, 0s); will-change:transform; }
+.sw-coin .cf { position:absolute; inset:0; perspective:320px; }
+.sw-dark .sw-coin .cf, .sw-mess .sw-coin .cf { animation:swfloat var(--fs, 3s) ease-in-out infinite alternate; }
+@keyframes swfloat { from { transform:translate(0,0); } to { transform:translate(var(--fx,6px), var(--fy,-9px)); } }
+.sw-coin .sp { position:absolute; inset:0; transform-style:preserve-3d; transition:transform .95s cubic-bezier(.55,0,.25,1.15) var(--cd, 0s), filter .6s ease; }
+.sw-dark .sw-coin .sp, .sw-mess .sw-coin .sp { filter:grayscale(.9) brightness(.8); }
+.sw-coin .fc { position:absolute; inset:0; border-radius:50%; backface-visibility:hidden; display:grid; place-items:center;
+  font:900 calc(var(--cs) * .5)/1 Heebo, Arial, sans-serif; color:#fff;
+  background:radial-gradient(circle at 34% 28%, #8fc4a2 0%, #3f7d58 52%, #2c5a3f 100%);
+  box-shadow:inset 0 0 0 calc(var(--cs) * .07) #b9d8c2, inset 0 0 0 calc(var(--cs) * .1) #3f7d58; }
+.sw-coin .fc.f { transform:translateZ(2.5px); } .sw-coin .fc.b { transform:rotateY(180deg) translateZ(2.5px); }
+.sw-coin .ed { position:absolute; inset:0; border-radius:50%; background:#24503a; }
+html.off-1 .sw-coin, html.off-1 .sw-dim { display:none; }
+
+/* --- stations: the number flips over in 3D when it lights up; a coin rides the line --- */
+html.sw-fx:not(.off-2) .j-node { transition:transform .8s cubic-bezier(.4,1.4,.5,1), background .4s ease, border-color .4s ease, color .4s ease, box-shadow .4s ease; }
+html.sw-fx:not(.off-2) .j-step.lit .j-node { transform:perspective(300px) rotateY(360deg) scale(1.1); }
+.j-coin { display:none; position:absolute; right:50%; width:26px; height:26px; margin:-13px -13px 0 0; z-index:3; perspective:200px; pointer-events:none; }
+html.sw-fx:not(.off-2) .j-coin { display:block; }
+.j-coin .sp { position:absolute; inset:0; transform-style:preserve-3d; animation:jspin 2.4s linear infinite; }
+@keyframes jspin { to { transform:rotateY(360deg); } }
+.j-coin .fc { position:absolute; inset:0; border-radius:50%; backface-visibility:hidden; display:grid; place-items:center; font:900 13px/1 Heebo, Arial, sans-serif; color:#fff;
+  background:radial-gradient(circle at 34% 28%, #8fc4a2 0%, #3f7d58 55%, #2c5a3f 100%); box-shadow:inset 0 0 0 2px #b9d8c2, 0 0 12px rgba(159,198,169,.8); }
+.j-coin .fc.b { transform:rotateY(180deg); }
+
+/* --- lights on: values written per frame by the script --- */
+html.sw-fx:not(.off-3) .sw-rise { transition:none !important; will-change:transform, filter, opacity; transform-origin:50% 100%; }
+html.sw-fx:not(.off-3) .sw-st { perspective:900px; }
+
+/* --- the jar above the form --- */
+.fx-jar { display:none; width:118px; margin:0 auto 4px; }
+html:not(.off-4) .fx-jar { display:block; }
+.fx-jar svg { display:block; width:100%; height:auto; overflow:visible; }
+.fx-jar .jc { transform-box:fill-box; transform-origin:center; }
+html.sw-fx .fx-jar .jc { opacity:0; transform:translateY(-120px); }
+html.sw-fx .fx-jar.fill .jc { animation:fxdrop .55s cubic-bezier(.3,.0,.4,1.4) both; animation-delay:calc(var(--i) * .16s); }
+@keyframes fxdrop { from { opacity:1; transform:translateY(-120px); } to { opacity:1; transform:none; } }
+.fx-jar-t { text-align:center; font-size:13.5px; font-weight:700; color:var(--sage, #9fc6a9); margin:-2px 0 18px; }
+html.off-4 .fx-jar-t { display:none; }
+
+@media (max-width:640px){
+ .sw-lbl { font-size:13.5px; }
+ .sw { width:84px; height:44px; } .sw-knob { width:36px; height:36px; } .sw.on .sw-knob { right:44px; }
+ .sw-stage { gap:10px; }
+}
+</style>
+
+<style id="sw2-css">
+/* ===== round 2 ===== */
+/* --- 5. hero: Tali + Sapir + the live checklist --- */
+html:not(.off-5) .hero-visual { display:none; }
+html.off-5 .sw-proof { display:none; }
+.sw-proof { position:relative; max-width:470px; margin:42px auto 0; text-align:center; }
+.hero .sw-proof { transition:filter .8s ease .42s; }
+.sw-dark .sw-proof { filter:grayscale(1) brightness(.5); transition:filter .3s ease; }
+.swp-3d { position:relative; perspective:1100px; }
+.swp-stage, .swp-tilt { position:relative; transform-style:preserve-3d; }
+html.sw-fx .swp-stage { animation:swsway 7s ease-in-out infinite alternate; }
+@keyframes swsway { from { transform:rotateY(-5deg) rotateX(3deg); } to { transform:rotateY(5deg) rotateX(-2deg); } }
+.swp-tilt { transition:transform .5s cubic-bezier(.2,.8,.3,1); }
+.swp-card { position:relative; z-index:2; margin:-30px 12px 0; background:#fff; border:1px solid var(--line); border-radius:20px; padding:16px 18px 18px; text-align:right;
+  box-shadow:0 26px 54px rgba(30,43,37,.2), 0 4px 12px rgba(30,43,37,.08); transform:translateZ(46px); }
+.swp-h { display:flex; align-items:center; justify-content:space-between; gap:10px; font-weight:900; font-size:19px; color:var(--ink); margin-bottom:2px; }
+.swp-sub { font-size:14px; font-weight:700; color:var(--pine-deep); margin-bottom:11px; }
+.swp-stamp { position:absolute; top:9%; left:50%; width:78px; height:78px; margin-left:-39px; border-radius:50%; display:flex; flex-direction:column; align-items:center; justify-content:center; line-height:1.05;
+  background:radial-gradient(circle at 35% 30%, #6fae86, #3f7d58 70%); color:#fff; font:900 13px/1.05 Heebo, Arial, sans-serif; border:3px dashed rgba(255,255,255,.75); outline:4px solid #3f7d58;
+  box-shadow:0 12px 26px rgba(30,43,37,.38); transform:rotate(-12deg); z-index:2; }
+.swp-stamp i { font-style:normal; font-size:17px; margin-top:1px; }
+.sw-proof.run:not(.done) .swp-stamp { opacity:0; transform:scale(2.4) rotate(-40deg); }
+html.sw-fx .sw-proof.done .swp-stamp { animation:swstamp .6s cubic-bezier(.3,1.5,.5,1) .15s both; }
+@keyframes swstamp { 0% { opacity:0; transform:scale(2.4) rotate(-40deg); } 70% { opacity:1; transform:scale(.92) rotate(-10deg); } 100% { opacity:1; transform:scale(1) rotate(-12deg); } }
+.swp-c { font-size:12.5px; font-weight:800; color:var(--ink-soft); background:var(--sage-tint); border:1px solid var(--line); border-radius:100px; padding:3px 10px; direction:ltr; transition:background .4s, color .4s, border-color .4s, transform .4s; }
+.sw-proof.done .swp-c { direction:rtl; background:var(--pine); color:#fff; border-color:var(--pine); transform:scale(1.08); }
+.swp-list { list-style:none; display:flex; flex-direction:column; gap:7px; margin:0; padding:0; }
+.swp-list li { display:flex; align-items:flex-start; gap:10px; font-size:15px; line-height:1.45; font-weight:600; color:var(--ink); transition:opacity .35s ease, transform .35s ease; }
+.swp-n { color:var(--pine-deep); font-weight:900; }
+.swp-v { flex:none; width:22px; height:22px; margin-top:1px; border-radius:7px; border:2px solid var(--pine); background:var(--pine); display:grid; place-items:center; transition:background .3s, border-color .3s; }
+.swp-v svg { width:15px; height:15px; fill:none; stroke:#fff; stroke-width:3.2; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:24; stroke-dashoffset:0; }
+.sw-proof.run li:not(.on) { opacity:.3; transform:translateX(-6px); }
+.sw-proof.run li:not(.on) .swp-v { background:#fff; border-color:var(--sage); }
+.sw-proof.run li:not(.on) .swp-v svg { stroke-dashoffset:24; }
+.sw-proof.run li.on .swp-v { animation:swpop .55s cubic-bezier(.3,1.8,.5,1); }
+.sw-proof.run li.on .swp-v svg { transition:stroke-dashoffset .35s ease .12s; }
+@keyframes swpop { 0% { transform:scale(.4) rotateY(180deg); } 60% { transform:scale(1.28) rotateY(0); } 100% { transform:none; } }
+.swp-photo { position:relative; z-index:1; border-radius:22px; overflow:hidden; border:6px solid #fff; box-shadow:0 30px 70px rgba(62,84,72,.28), 0 6px 20px rgba(62,84,72,.12); transform:translateZ(0) rotate(-1.2deg); }
+.swp-photo img { display:block; width:100%; height:auto; }
+.swp-photo::after { content:""; position:absolute; top:0; bottom:0; left:-60%; width:40%; background:linear-gradient(110deg, transparent, rgba(255,255,255,.45), transparent); transform:skewX(-18deg); opacity:0; }
+html.sw-fx .sw-proof.done .swp-photo::after { animation:swsheen 1.1s ease .1s 1 both; }
+@keyframes swsheen { from { left:-60%; opacity:1; } to { left:130%; opacity:1; } }
+.swp-badge { display:inline-block; margin-top:13px; font-size:12.5px; font-weight:800; color:var(--ink-soft); background:var(--sage-tint); border:1px solid var(--line); border-radius:100px; padding:4px 12px; }
+.swp-play { display:inline-block; margin:34px auto 0; background:none; border:0; padding:6px 4px; color:var(--pine-deep); font:800 15.5px/1.4 Heebo, Arial, sans-serif; cursor:pointer; text-decoration:underline; text-underline-offset:5px; text-decoration-thickness:2px; }
+
+/* --- 6. the page line --- */
+#sw-line { display:none; position:absolute; top:0; left:0; width:100%; pointer-events:none; z-index:2; overflow:hidden; }
+html:not(.off-6) #sw-line { display:block; }
+#sw-line svg { display:block; width:100%; height:100%; overflow:visible; }
+.swl-base { fill:none; stroke:#b9c7bf; stroke-width:2.2; stroke-linecap:round; stroke-dasharray:.1 8; }
+.swl-halo { fill:none; stroke:rgba(255,255,255,.6); stroke-width:6.5; stroke-linecap:round; }
+.swl-line { fill:none; stroke:var(--pine); stroke-width:2.8; stroke-linecap:round; }
+.swl-coin { position:absolute; left:0; top:0; width:30px; height:30px; margin:-15px 0 0 -15px; perspective:240px; transition:opacity .25s; }
+.swl-stop { position:absolute; width:34px; height:34px; margin:-17px 0 0 -17px; border-radius:50%; background:#fff; border:2px solid #c9d6cd; display:grid; place-items:center; font-size:16px; line-height:1;
+  transform:perspective(200px) scale(.82); transition:transform .6s cubic-bezier(.3,1.6,.5,1), border-color .35s, box-shadow .35s; }
+.swl-stop.on { border-color:var(--pine); box-shadow:0 6px 16px rgba(47,93,70,.3); transform:perspective(200px) rotateY(360deg) scale(1.06); }
+.swl-end { position:absolute; width:42px; height:24px; margin:-12px 0 0 -21px; border-radius:20px; background:linear-gradient(180deg,#7b8f84,#5d6f65); box-shadow:0 4px 0 #3c4a42, 0 8px 14px rgba(0,0,0,.25); transition:background .4s, box-shadow .4s; }
+.swl-end i { position:absolute; top:3px; right:3px; width:18px; height:18px; border-radius:50%; background:radial-gradient(circle at 35% 28%,#fff,#dfe8e2 60%,#bccbc1); transition:right .45s cubic-bezier(.5,1.7,.45,.85); }
+.swl-end.on { background:linear-gradient(180deg,#6fae86,#3f7d58); box-shadow:0 4px 0 #2c5a3f, 0 0 18px rgba(159,198,169,.85); }
+.swl-end.on i { right:21px; }
+html:not(.off-6) .journey-track { opacity:0; }
+/* 27.12 Tali: the line goes BEHIND the station numbers, not over them (.how is transparent, so the line still shows in the gaps) */
+html:not(.off-6) .how { z-index:3; }
+html:not(.off-6) .j-coin { display:none !important; }
+@media (max-width:700px){
+ .swl-stop { width:14px; height:14px; margin:-7px 0 0 -7px; font-size:0; }
+ .swl-stop.on { background:var(--pine); }
+ .swl-coin { width:22px; height:22px; margin:-11px 0 0 -11px; }
+ .swl-end { width:34px; height:20px; margin:-10px 0 0 -30px; } .swl-end i { width:14px; height:14px; } .swl-end.on i { right:17px; }
+}
+
+/* shared 3D coin faces (line coin + background coins) */
+.swl-coin .sp, .sw-bgc .sp { position:absolute; inset:0; transform-style:preserve-3d; }
+.swl-coin .fc, .sw-bgc .fc { position:absolute; inset:0; border-radius:50%; backface-visibility:hidden; display:grid; place-items:center; font:900 calc(var(--cs) * .5)/1 Heebo, Arial, sans-serif; color:#fff;
+  background:radial-gradient(circle at 34% 28%, #8fc4a2 0%, #3f7d58 52%, #2c5a3f 100%); box-shadow:inset 0 0 0 calc(var(--cs) * .07) #b9d8c2, inset 0 0 0 calc(var(--cs) * .1) #3f7d58; }
+.swl-coin .fc.f, .sw-bgc .fc.f { transform:translateZ(2.5px); } .swl-coin .fc.b, .sw-bgc .fc.b { transform:rotateY(180deg) translateZ(2.5px); }
+.swl-coin .ed, .sw-bgc .ed { position:absolute; inset:0; border-radius:50%; background:#24503a; }
+.swl-coin { --cs:30px; } @media (max-width:700px){ .swl-coin { --cs:22px; } }
+
+/* --- 7. the needle --- */
+.sw-gauge { width:230px; max-width:72%; margin:4px auto 30px; perspective:700px; }
+html.off-7 .sw-gauge { display:none; }
+.sg-in { transform:rotateX(24deg); transform-origin:50% 85%; filter:drop-shadow(0 14px 12px rgba(30,43,37,.2)); transition:filter .5s ease; }
+.sg-in svg { display:block; width:100%; height:auto; overflow:visible; }
+.sw-gauge.ok .sg-in { filter:drop-shadow(0 14px 12px rgba(30,43,37,.2)) drop-shadow(0 0 16px rgba(111,174,134,.6)); }
+
+/* --- 8. flip-ins --- */
+html.sw-fx .li-icon, html.sw-fx .does-emoji, html.sw-fx .inc-emoji, html.sw-fx .stage-emoji { display:inline-flex; align-items:center; justify-content:center; }
+html.sw-fx .sw-fl, html.sw-fx .sw-fl * { transition:none !important; }
+html.sw-fx .sw-fl { will-change:transform, opacity; backface-visibility:hidden; }
+
+/* --- 12. 3D icon pairs (every emoji box) --- */
+.li-3d { display:none; }
+html:not(.off-12) .sw-ic { --bx:54px; position:relative; display:block; flex:none; width:var(--bx); height:var(--bx); border-radius:calc(var(--bx) * .28); font-size:0;
+  background:linear-gradient(145deg,#fff,#e6efe8); border:1px solid rgba(95,125,106,.22); box-shadow:0 8px 18px rgba(62,84,72,.14), inset 0 -3px 0 rgba(95,125,106,.1); overflow:visible; }
+html:not(.off-12) .j-emoji.sw-ic, html:not(.off-12) .does-emoji.sw-ic { --bx:66px; }
+html:not(.off-12) .stage-emoji.sw-ic { --bx:68px; margin-bottom:16px; }
+html:not(.off-12) .inc-emoji.sw-ic { --bx:50px; }
+html:not(.off-12) .inc-list.dark .inc-emoji.sw-ic { background:linear-gradient(145deg,rgba(255,255,255,.2),rgba(255,255,255,.06)); border-color:rgba(255,255,255,.22); box-shadow:0 8px 18px rgba(0,0,0,.22); }
+html:not(.off-12) .sw-ic .li-emo, html:not(.off-12) .sw-mod .li-emo { display:none; }
+html:not(.off-12) .sw-mod .li-3d.m { display:inline-block; width:26px; height:26px; vertical-align:middle; filter:drop-shadow(0 3px 3px rgba(0,0,0,.25)); }
+html:not(.off-12) .sw-ic .li-3d { display:block; position:absolute; pointer-events:none; filter:drop-shadow(0 5px 5px rgba(30,43,37,.22)); }
+html:not(.off-12) .sw-ic .li-3d.a { width:74%; height:74%; top:9%; right:9%; }
+html:not(.off-12) .sw-ic .li-3d.b { width:50%; height:50%; bottom:-14%; left:-16%; }
+html.sw-fx:not(.off-12) .sw-ic .li-3d.a { animation:swbobi 3.6s ease-in-out infinite; }
+html.sw-fx:not(.off-12) .sw-ic .li-3d.b { animation:swbobi 3.6s ease-in-out -1.8s infinite; }
+@keyframes swbobi { 0%,100% { transform:translateY(0) rotate(-4deg); } 50% { transform:translateY(-4px) rotate(4deg); } }
+@media (max-width:640px){ html:not(.off-12) .sw-ic { --bx:48px; } html:not(.off-12) .j-emoji.sw-ic, html:not(.off-12) .does-emoji.sw-ic, html:not(.off-12) .stage-emoji.sw-ic { --bx:58px; } html:not(.off-12) .inc-emoji.sw-ic { --bx:46px; } }
+
+/* --- 9. 3D carousel --- */
+html.sw-fx:not(.off-9) .tst.sw-flow { perspective:1000px; }
+html.sw-fx:not(.off-9) .tst.sw-flow .th { transition:transform .12s linear, box-shadow .2s ease; }
+
+/* --- 10. background coins --- */
+.sw-bgc { display:none; position:absolute; top:0; width:var(--cs); height:var(--cs); margin-left:calc(var(--cs) / -2); perspective:420px; pointer-events:none; will-change:transform; }
+html.sw-fx:not(.off-10) .sw-bgc { display:block; }
+
+/* --- 11. mini switch, marker, ask-lead, bars --- */
+.sw-mini { display:inline-block; vertical-align:.08em; position:relative; width:1.45em; height:.78em; margin-right:.28em; border-radius:1em; background:linear-gradient(180deg,#7b8f84,#5d6f65);
+  box-shadow:0 .1em 0 #3c4a42, inset 0 .05em .12em rgba(0,0,0,.35); transform:perspective(200px) rotateX(18deg); transition:background .4s, box-shadow .4s; }
+.sw-mini i { position:absolute; top:.08em; right:.08em; width:.62em; height:.62em; border-radius:50%; background:radial-gradient(circle at 35% 28%,#fff,#dfe8e2 60%,#bccbc1); box-shadow:0 .06em 0 #a9b9ae; transition:right .45s cubic-bezier(.5,1.7,.45,.85); }
+.sw-mini.on { background:linear-gradient(180deg,#6fae86,#3f7d58); box-shadow:0 .1em 0 #2c5a3f, 0 0 .55em rgba(159,198,169,.8); }
+.sw-mini.on i { right:.75em; }
+html.off-11 .sw-mini { display:none; }
+html.sw-fx:not(.off-11) .solution-card .pos { background:linear-gradient(transparent 60%, rgba(188,211,191,.95) 60%) no-repeat 100% 0 / 0% 100%; transition:background-size .7s ease; }
+html.sw-fx:not(.off-11) .solution-card.sw-hl .pos { background-size:100% 100%; }
+.al-w { display:inline-block; }
+html.sw-fx:not(.off-11) .ask-lead::after { content:""; display:block; width:16px; height:16px; margin:16px auto 0; border-right:3px solid var(--pine); border-bottom:3px solid var(--pine); animation:swbob 1.4s ease-in-out infinite; }
+@keyframes swbob { 0%,100% { transform:translateY(0) rotate(45deg); } 50% { transform:translateY(9px) rotate(45deg); } }
+
+@media (max-width:640px){
+ .sw-proof { margin-top:34px; }
+ .swp-card { margin:-24px 6px 0; padding:14px 14px 16px; }
+ .swp-stamp { width:64px; height:64px; margin-left:-32px; font-size:11px; top:7%; }
+ .swp-stamp i { font-size:14px; }
+ .swp-h { font-size:16.5px; }
+ .swp-list li { font-size:14px; gap:9px; }
+ .swp-v { width:20px; height:20px; border-radius:6px; }
+}
+</style>
+
+<style id="sw-fx13">
+.sw-more { display:none; margin:14px auto 0; background:none; border:0; padding:8px 4px; cursor:pointer; font:800 15.5px/1.4 Heebo, Arial, sans-serif; color:var(--pine-deep); text-decoration:underline; text-underline-offset:5px; text-decoration-thickness:1.5px; }
+.sw-more::after { content:' ⌄'; text-decoration:none; display:inline-block; transform:translateY(-3px); }
+.sw-more[aria-expanded="true"]::after { transform:rotate(180deg) translateY(-2px); }
+.sw-more:focus-visible { outline:3px solid var(--pine); outline-offset:4px; border-radius:6px; }
+.sw-bio-more { display:none; text-align:center; }
+html:not(.off-13) .sw-bio-more { display:block; }
+html:not(.off-13) .sw-bio-more .sw-more { display:inline-block; }
+html:not(.off-13) .bio-tl:not(.sw-open) .tl-photos, html:not(.off-13) .bio-tl:not(.sw-open) .tl-cap, html:not(.off-13) .bio-tl:not(.sw-open) .tl-more { display:none !important; }
+html:not(.off-13) .bio-tl:not(.sw-open) > li:not(.tl-now) > p { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+html:not(.off-13) .q-after { display:none !important; }
+html:not(.off-13) .sw-mods-btn { display:inline-block; margin:2px 0 0; padding:4px 0; color:var(--on-dark, #fff); font-size:14.5px; }
+html:not(.off-13) .sw-mods-lbl { display:none; }
+html:not(.off-13) .sw-mods:not(.sw-open) .course-mods { display:none; }
+</style>
+</head>
+<body>
+
+<div id="cursor-glow"></div>
+<div id="scroll-progress"></div>
+
+<!-- ===== SCENE ===== -->
+<div class="scene">
+ <div class="blob blob-a"></div><div class="blob blob-b"></div><div class="blob blob-c"></div>
+ <div class="scene-ring"></div>
+ <div class="scene-grid"></div>
+</div>
+
+<!-- ===== HERO (בלי מחיר) ===== -->
+<section class="hero">
+ <div style="width:100%">
+ <div class="hero-hook">
+  <div class="hero-hook-inner">
+   <span class="hh-quote">אתם מרוויחים יפה, יש לכם פוטנציאל כלכלי אדיר.</span>
+   <span class="hh-tail">אתם רק לא בטוחים איך לממש אותו.</span>
+  </div>
+ </div>
+ <div class="hero-grid">
+  <div class="hero-copy">
+   <h1 class="hero-h1">
+    לשלוט בכסף, <span class="h1-warm">ולא שהוא ישלוט בכם.</span>
+   </h1>
+
+   <div class="sw-stage"><span class="sw-lbl l-off" aria-hidden="true">הכסף שולט בכם</span><button type="button" class="sw on" aria-pressed="true" aria-label="המתג של SWITCH: מהכסף שולט בכם, לאתם שולטים בכסף"><span class="sw-body"><span class="sw-track"></span><span class="sw-knob"></span></span></button><span class="sw-lbl l-on" aria-hidden="true">אתם שולטים בכסף</span></div><div class="sw-stacks" aria-hidden="true"></div><p class="sub-promise" id="sub-promise-el"></p>
+
+   <div class="cta-group">
+    <a class="cta-primary" href="#join">אני רוצה לשנות את המציאות הפיננסית שלי</a>
+    <a class="cta-secondary" href="#proof">▶ לשמוע ממי שכבר עברו את זה</a>
+   </div>
+
+   <div class="sw-proof" id="sw-proof"><div class="swp-3d"><div class="swp-stage"><div class="swp-tilt"><div class="swp-photo"><img src="img/tali-sapir.jpg" alt="טלי בנימינוב עם ספיר סולטן, לקוחה שסיימה תהליך ליווי" width="960" height="515"><span class="swp-stamp" aria-hidden="true"><b>הליווי</b><b>הושלם</b><i>✓</i></span></div><div class="swp-card"><div class="swp-h"><span class="swp-t">עוד תהליך ליווי שהסתיים</span><span class="swp-c" aria-hidden="true">7/7</span></div><div class="swp-sub">ספיר סולטן · מה יצא לה מהליווי:</div><ul class="swp-list"><li><i class="swp-v"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span>החזר מס בגובה של יותר מ-2 משכורות</span></li><li><i class="swp-v"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span>שיפור תנאי הלוואה שחסך לה <b class="swp-n" data-to="6000">6,000</b> ₪</span></li><li><i class="swp-v"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span>חיסכון חודשי של <b class="swp-n" data-to="5000">5,000</b>+ ₪ בחודש</span></li><li><i class="swp-v"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span>קופות שנפתחו לחופשה, בלת"מ והשקעה</span></li><li><i class="swp-v"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span>שיפור מסלול הפנסיה שעתיד להרוויח <bdi>₪<b class="swp-n" data-to="1.5" data-dec="1">1.5</b>M</bdi> יותר ממה שהיה לה</span></li><li><i class="swp-v"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span>יותר ביטחון להתעסק בכסף</span></li><li><i class="swp-v"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span>תוכנית השקעה שתוציא אותה עם <b class="swp-n" data-to="300000">300,000</b> ₪ עוד פחות מ-5 שנים</span></li></ul><div class="swp-badge">טלי בנימינוב · RichLife</div></div></div></div></div><button type="button" class="swp-play">▶ לשמוע את ספיר מספרת בעצמה</button></div><div class="hero-visual">
+    <div class="hero-img-card"><img src="img/tali-hero.jpg" alt="טלי בנימינוב, יועצת פיננסית, RichLife" width="820" height="1229"></div>
+    <div class="hero-badge">טלי בנימינוב · RichLife</div>
+   </div>
+  </div>
+ </div>
+ </div>
+</section>
+
+<!-- ===== STORY / PROBLEM ===== -->
+<section class="story" id="story-section">
+ <div class="section-label">// אולי זה מוכר לכם</div>
+ <h2>מה אם הייתם יודעים איך להפוך את המשכורת שלכם <span class="gold">למנוע שמייצר ביטחון, חופש והגשמה?</span></h2>
+
+ <p>מה אם כל חודש הייתם רואים את החיסכון שלכם גדל,<br>את ההשקעות שלכם מתחילות לעבוד בשבילכם,<br><em>ואת החלומות שלכם מתקרבים?</em></p>
+ <p>מה אם במקום לשאול את עצמכם בכל חודש<br><span class="neg">איך שוב סיימתם בלי שקל אקסטרה בחשבון,</span><br>במקום להיות <strong>בחרדה כלכלית</strong> כשאתם חושבים על בית, חתונה, ילדים,<br>תדעו שאתם יכולים:</p>
+
+ <ul class="story-list">
+  <li class="fadeup-ready" style="--delay:0s"><span class="li-icon sw-ic"><span class="li-emo">🏠</span><img class="li-3d a" src="img/ico/house.png" alt="" width="112" height="112" loading="lazy"><img class="li-3d b" src="img/ico/key.png" alt="" width="112" height="112" loading="lazy"></span><span>לעבור לדירה שאתם רוצים בלי להרגיש שזה "קפיצה מעל הפופיק"</span></li>
+  <li class="fadeup-ready" style="--delay:.08s"><span class="li-icon sw-ic"><span class="li-emo">💍</span><img class="li-3d a" src="img/ico/ring.png" alt="" width="112" height="112" loading="lazy"><img class="li-3d b" src="img/ico/bottle.png" alt="" width="112" height="112" loading="lazy"></span><span>לחסוך לחתונה או לילדים מתוך תחושת ביטחון ולא מתוך לחץ</span></li>
+  <li class="fadeup-ready" style="--delay:.16s"><span class="li-icon sw-ic"><span class="li-emo">🌴</span><img class="li-3d a" src="img/ico/beach.png" alt="" width="112" height="112" loading="lazy"><img class="li-3d b" src="img/ico/seedling.png" alt="" width="112" height="112" loading="lazy"></span><span>ליהנות מהכסף כאן ועכשיו, ועדיין לדעת שהעתיד שלכם מסודר</span></li>
+ </ul>
+
+ <h3 class="sub">הרי אתם רואים סביבכם אנשים בגיל שלכם ש... וואלה מצליחים!</h3>
+ <p>הם מבלים, נוסעים לחופשות, מתקדמים, חוסכים, משקיעים, בונים עתיד...<br><strong>ואתם?</strong></p>
+ <p>ואתם מסתכלים עליהם ואומרים:<br><em>"רגע... הם לא מרוויחים הרבה יותר ממני. אז מה אני עושה לא נכון?"</em><br>כאילו יש איזו נוסחה סודית ואתם היחידים שנרדמתם כשאלוהים חילק אותה.</p>
+ <p>ואולי אפילו ניסיתם. התייעצתם, ניסיתם להרגיע עם האשראי,<br>ביקשתם העלאה כדי להעלות את ההכנסה,<br><span class="neg">ועדיין המחט לא ממש זזה לכיוון החיובי.</span></p><div class="sw-gauge" aria-hidden="true"><div class="sg-in"><svg viewBox="0 0 220 132"><g transform="translate(0,7)"><path d="M24.0 110.2 A86 86 0 0 1 39.4 62.9" stroke="#2f4036" stroke-width="17" fill="none" opacity=".28"/><path d="M41.5 60.0 A86 86 0 0 1 81.7 30.8" stroke="#2f4036" stroke-width="17" fill="none" opacity=".28"/><path d="M85.1 29.7 A86 86 0 0 1 134.9 29.7" stroke="#2f4036" stroke-width="17" fill="none" opacity=".28"/><path d="M138.3 30.8 A86 86 0 0 1 178.5 60.0" stroke="#2f4036" stroke-width="17" fill="none" opacity=".28"/><path d="M180.6 62.9 A86 86 0 0 1 196.0 110.2" stroke="#2f4036" stroke-width="17" fill="none" opacity=".28"/></g><path d="M24.0 110.2 A86 86 0 0 1 39.4 62.9" stroke="#c1553f" stroke-width="17" fill="none"/><path d="M41.5 60.0 A86 86 0 0 1 81.7 30.8" stroke="#d99a83" stroke-width="17" fill="none"/><path d="M85.1 29.7 A86 86 0 0 1 134.9 29.7" stroke="#bcd3bf" stroke-width="17" fill="none"/><path d="M138.3 30.8 A86 86 0 0 1 178.5 60.0" stroke="#7fb08f" stroke-width="17" fill="none"/><path d="M180.6 62.9 A86 86 0 0 1 196.0 110.2" stroke="#3f7d58" stroke-width="17" fill="none"/><line x1="44.0" y1="112.0" x2="50.0" y2="112.0" stroke="#51625a" stroke-width="2.4" stroke-linecap="round" opacity=".55"/><line x1="47.2" y1="91.6" x2="41.5" y2="89.8" stroke="#51625a" stroke-width="1.4" stroke-linecap="round" opacity=".55"/><line x1="56.6" y1="73.2" x2="51.8" y2="69.7" stroke="#51625a" stroke-width="1.4" stroke-linecap="round" opacity=".55"/><line x1="71.2" y1="58.6" x2="67.7" y2="53.8" stroke="#51625a" stroke-width="1.4" stroke-linecap="round" opacity=".55"/><line x1="89.6" y1="49.2" x2="87.8" y2="43.5" stroke="#51625a" stroke-width="1.4" stroke-linecap="round" opacity=".55"/><line x1="110.0" y1="46.0" x2="110.0" y2="52.0" stroke="#51625a" stroke-width="2.4" stroke-linecap="round" opacity=".55"/><line x1="130.4" y1="49.2" x2="132.2" y2="43.5" stroke="#51625a" stroke-width="1.4" stroke-linecap="round" opacity=".55"/><line x1="148.8" y1="58.6" x2="152.3" y2="53.8" stroke="#51625a" stroke-width="1.4" stroke-linecap="round" opacity=".55"/><line x1="163.4" y1="73.2" x2="168.2" y2="69.7" stroke="#51625a" stroke-width="1.4" stroke-linecap="round" opacity=".55"/><line x1="172.8" y1="91.6" x2="178.5" y2="89.8" stroke="#51625a" stroke-width="1.4" stroke-linecap="round" opacity=".55"/><line x1="176.0" y1="112.0" x2="170.0" y2="112.0" stroke="#51625a" stroke-width="2.4" stroke-linecap="round" opacity=".55"/><text x="14" y="130" font-size="22" font-weight="900" fill="#c1553f" font-family="Heebo,Arial">−</text><text x="193" y="130" font-size="22" font-weight="900" fill="#3f7d58" font-family="Heebo,Arial">+</text><g class="sg-needle" transform="rotate(-66 110 112)"><path d="M110 32 L115.5 112 L104.5 112 Z" fill="#2f4036"/><path d="M110 32 L112 100 L108 100 Z" fill="#5f7d6a"/></g><circle cx="110" cy="112" r="10" fill="#2f4036"/><circle cx="110" cy="112" r="3.6" fill="#eef4ef"/></svg></div></div>
+
+ <details class="q-block q-fold">
+  <summary class="q-sum">📝 מה לקוחות כתבו בשאלון, רגע לפני שהתחלנו</summary>
+  <div class="q-grid"><figure><button type="button" class="zoom" aria-label="להגדלה: מהשאלון: כדי שאוכל להרגיש פחות לחוץ בחיים ויותר מאושר, אני רוצה לצאת מהמצב ההישרדותי שאני מרגיש שאני נמצא בו"><img src="img/q/noy-lama-hisardut.png" alt="מהשאלון: כדי שאוכל להרגיש פחות לחוץ בחיים ויותר מאושר, אני רוצה לצאת מהמצב ההישרדותי שאני מרגיש שאני נמצא בו" loading="lazy" width="2116" height="360"></button></figure><figure><button type="button" class="zoom" aria-label="להגדלה: מהשאלון, על השאלה מה הפריע לכם במצב הזה: תסכול, בעיקר שיש כסף והכסף פשוט נעלם"><img src="img/q/12-oshrat-sof-tiskul.png" alt="מהשאלון, על השאלה מה הפריע לכם במצב הזה: תסכול, בעיקר שיש כסף והכסף פשוט נעלם" loading="lazy" width="698" height="298"></button></figure><figure><button type="button" class="zoom" aria-label="להגדלה: מהשאלון: כיום יש לנו אתגרים בתקשורת בדברים שנוגעים למצב הכלכלי ולהוצאות היומיומיות"><img src="img/q/noy-lama-tikshoret.png" alt="מהשאלון: כיום יש לנו אתגרים בתקשורת בדברים שנוגעים למצב הכלכלי ולהוצאות היומיומיות" loading="lazy" width="2180" height="552"></button></figure><figure><button type="button" class="zoom" aria-label="להגדלה: מהשאלון, על השאלה מה הביא אתכם לפנות: המצב הכלכלי שלי היה טוב, רציתי להבין יותר איך להשקיע"><img src="img/q/11-renana-sof-lama.png" alt="מהשאלון, על השאלה מה הביא אתכם לפנות: המצב הכלכלי שלי היה טוב, רציתי להבין יותר איך להשקיע" loading="lazy" width="358" height="92"></button></figure></div>
+ </details>
+
+ <div class="gap-block">
+  <div>אז הנה משהו שחשוב שתדעו:</div>
+  <div class="gap-hero">אתם יכולים להיות בדיוק האנשים האלה 💚</div>
+  <div class="gap-vs">שיש להם</div>
+ </div>
+ <ul class="story-list">
+  <li class="fadeup-ready" style="--delay:0s"><span class="li-icon sw-ic"><span class="li-emo">🎯</span><img class="li-3d a" src="img/ico/hand.png" alt="" width="112" height="112" loading="lazy"><img class="li-3d b" src="img/ico/coin.png" alt="" width="112" height="112" loading="lazy"></span><span>שליטה מלאה על הכסף</span></li>
+  <li class="fadeup-ready" style="--delay:.08s"><span class="li-icon sw-ic"><span class="li-emo">🧭</span><img class="li-3d a" src="img/ico/ladder.png" alt="" width="112" height="112" loading="lazy"><img class="li-3d b" src="img/ico/flag.png" alt="" width="112" height="112" loading="lazy"></span><span>ידיעה איך להתקדם (אם זה לעבור דירה, להתחתן או ילדים)</span></li>
+  <li class="fadeup-ready" style="--delay:.16s"><span class="li-icon sw-ic"><span class="li-emo">🛟</span><img class="li-3d a" src="img/ico/umbrella.png" alt="" width="112" height="112" loading="lazy"><img class="li-3d b" src="img/ico/shield.png" alt="" width="112" height="112" loading="lazy"></span><span>רשת ביטחון כשמשהו לא צפוי קורה</span></li>
+ </ul>
+ <div class="ask-lead">אבל איך עושים את זה?</div>
+</section>
+
+<!-- ===== SOLUTION ===== -->
+<section class="light-section alt" id="solution">
+ <div class="light-wrap">
+  <div class="light-eyebrow">// הפתרון</div>
+  <h2 class="light-h2">תוכנית <span class="orange">SWITCH.</span><span class="sw-mini on" aria-hidden="true"><i></i></span></h2>
+
+  <div class="solution-card">
+   <p><span class="pos">תוכנית ליווי</span> שתעזור לכם <span class="pos">להתייעל כלכלית, לחסוך יותר,</span><br>לבנות <span class="pos">רשת ביטחון</span> עכשיו ולהשקיע לעתיד כלכלי שמתאים למטרות שלכם,<br>גם <span class="neg">בלי</span> לוותר על הנאות החיים.</p>
+  </div>
+
+  <p class="solution-tail"><strong>ליווי אישי, אחד על אחד.</strong><br>בקצב שנותן לכם זמן ליישם בין פגישה לפגישה, וזה בדיוק מה שגורם לשינוי להחזיק.</p>
+ </div>
+</section>
+
+<!-- ===== PROOF - המלצות (הועלו גבוה בדף) ===== -->
+<section class="light-section white" id="proof">
+ <div class="light-wrap">
+  <div class="light-eyebrow">// מה מספרות לקוחות שעבדו איתי</div>
+  <div class="tst-head">
+   <div>
+    <h2 class="light-h2">מה הם אומרים <span class="orange">אחרי התהליך.</span></h2>
+    <p class="light-intro tight">לקוחות שעברו את הליווי מספרים במילים שלהם איך זה היה לפני ומה השתנה.</p>
+   </div>
+   <div class="tst-nav" aria-hidden="true">
+    <button type="button" id="vid-prev" tabindex="-1">›</button>
+    <button type="button" id="vid-next" tabindex="-1">‹</button>
+   </div>
+  </div>
+  <div class="tst" id="tst">
+   <a class="vid" href="https://www.youtube.com/shorts/FwiwSrrbFm4" target="_blank" rel="noopener" data-id="FwiwSrrbFm4" aria-label="לצפות בהמלצה של ליעד (2:52 דקות)"><span class="th"><img src="https://i.ytimg.com/vi/FwiwSrrbFm4/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="pl"></span><span class="dur">2:52</span></span><span class="nm">ליעד</span></a>
+      <a class="vid" href="https://www.youtube.com/shorts/f0gErJ4lLsY" target="_blank" rel="noopener" data-id="f0gErJ4lLsY" aria-label="לצפות בהמלצה של אושרת (2:43 דקות)"><span class="th"><img src="https://i.ytimg.com/vi/f0gErJ4lLsY/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="pl"></span><span class="dur">2:43</span></span><span class="nm">אושרת</span></a>
+      <a class="vid" href="https://www.youtube.com/shorts/le5U0-2VewE" target="_blank" rel="noopener" data-id="le5U0-2VewE" aria-label="לצפות בהמלצה של ר׳ (2:11 דקות)"><span class="th"><img src="https://i.ytimg.com/vi/le5U0-2VewE/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="pl"></span><span class="dur">2:11</span></span><span class="nm">ר׳</span></a>
+      <a class="vid" href="https://www.youtube.com/shorts/8uI0ljFwMqc" target="_blank" rel="noopener" data-id="8uI0ljFwMqc" aria-label="לצפות בהמלצה של זהבה (2:34 דקות)"><span class="th"><img src="https://i.ytimg.com/vi/8uI0ljFwMqc/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="pl"></span><span class="dur">2:34</span></span><span class="nm">זהבה</span></a>
+      <a class="vid" href="https://www.youtube.com/shorts/RmsxYH6uxlw" target="_blank" rel="noopener" data-id="RmsxYH6uxlw" aria-label="לצפות בהמלצה של ספיר סולטן (1:50 דקות)"><span class="th"><img src="https://i.ytimg.com/vi/RmsxYH6uxlw/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="pl"></span><span class="dur">1:50</span></span><span class="nm">ספיר סולטן</span></a>
+      <a class="vid" href="https://www.youtube.com/shorts/S-4Ngc6gVGs" target="_blank" rel="noopener" data-id="S-4Ngc6gVGs" aria-label="לצפות בהמלצה של עדן בינדר (2:54 דקות)"><span class="th"><img src="https://i.ytimg.com/vi/S-4Ngc6gVGs/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="pl"></span><span class="dur">2:54</span></span><span class="nm">עדן בינדר</span></a>
+      <a class="vid" href="https://www.youtube.com/shorts/IeUfDlJkFwE" target="_blank" rel="noopener" data-id="IeUfDlJkFwE" aria-label="לצפות בהמלצה של נוי וצחי (2:25 דקות)"><span class="th"><img src="https://i.ytimg.com/vi/IeUfDlJkFwE/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="pl"></span><span class="dur">2:25</span></span><span class="nm">נוי וצחי</span></a>
+      <a class="vid" href="https://www.youtube.com/shorts/pMuU2DMy2aI" target="_blank" rel="noopener" data-id="pMuU2DMy2aI" aria-label="לצפות בהמלצה של ליעד (0:50 דקות)"><span class="th"><img src="https://i.ytimg.com/vi/pMuU2DMy2aI/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="pl"></span><span class="dur">0:50</span></span><span class="nm">ליעד</span></a>
+      <a class="vid" href="https://www.youtube.com/shorts/HH1ddzPR4nM" target="_blank" rel="noopener" data-id="HH1ddzPR4nM" aria-label="לצפות בהמלצה של עמית (2:01 דקות)"><span class="th"><img src="https://i.ytimg.com/vi/HH1ddzPR4nM/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="pl"></span><span class="dur">2:01</span></span><span class="nm">עמית</span></a>
+      <a class="vid" href="https://www.youtube.com/shorts/R-OwwqAO7s8" target="_blank" rel="noopener" data-id="R-OwwqAO7s8" aria-label="לצפות בהמלצה של מירי (0:57 דקות)"><span class="th"><img src="https://i.ytimg.com/vi/R-OwwqAO7s8/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="pl"></span><span class="dur">0:57</span></span><span class="nm">מירי</span></a>
+      <a class="vid" href="https://www.youtube.com/shorts/X7jQ2De2Tcs" target="_blank" rel="noopener" data-id="X7jQ2De2Tcs" aria-label="לצפות בהמלצה של שילת (0:38 דקות)"><span class="th"><img src="https://i.ytimg.com/vi/X7jQ2De2Tcs/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="pl"></span><span class="dur">0:38</span></span><span class="nm">שילת</span></a>
+      <a class="vid" href="https://www.youtube.com/shorts/HyKui2AGlEA" target="_blank" rel="noopener" data-id="HyKui2AGlEA" aria-label="לצפות בהמלצה של יובל לסרי (1:22 דקות)"><span class="th"><img src="https://i.ytimg.com/vi/HyKui2AGlEA/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="pl"></span><span class="dur">1:22</span></span><span class="nm">יובל לסרי</span></a>
+      <a class="vid" href="https://www.youtube.com/shorts/Tcw2buJrQ40" target="_blank" rel="noopener" data-id="Tcw2buJrQ40" aria-label="לצפות בהמלצה של ספיר סלאמי (1:35 דקות)"><span class="th"><img src="https://i.ytimg.com/vi/Tcw2buJrQ40/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="pl"></span><span class="dur">1:35</span></span><span class="nm">ספיר סלאמי</span></a>
+      <a class="vid" href="https://www.youtube.com/shorts/KfcTAgCKRGs" target="_blank" rel="noopener" data-id="KfcTAgCKRGs" aria-label="לצפות בהמלצה של נורית דידי (2:22 דקות)"><span class="th"><img src="https://i.ytimg.com/vi/KfcTAgCKRGs/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="pl"></span><span class="dur">2:22</span></span><span class="nm">נורית דידי</span></a>
+      <a class="vid" href="https://www.youtube.com/shorts/QoBhBqy0GdY" target="_blank" rel="noopener" data-id="QoBhBqy0GdY" aria-label="לצפות בהמלצה של מירי צ'יגירינסקי (1:19 דקות)"><span class="th"><img src="https://i.ytimg.com/vi/QoBhBqy0GdY/oar2.jpg" alt="" loading="lazy" width="270" height="480"><span class="pl"></span><span class="dur">1:19</span></span><span class="nm">מירי צ'יגירינסקי</span></a>
+  </div>
+
+  <div class="wr-head">
+   <div>
+    <h3>ומה הם כותבים לי בדרך</h3>
+   </div>
+   <div class="tst-nav" aria-hidden="true">
+    <button type="button" id="wr-prev" tabindex="-1">›</button>
+    <button type="button" id="wr-next" tabindex="-1">‹</button>
+   </div>
+  </div>
+  <div class="tst" id="wr">
+   <button type="button" class="wcard tall" data-i="0" aria-label="להגדיל: רשימת דברים שהשתנו אחרי תהליך: החזר מס, חיסכון חודשי, קופות, שיפור הפנסיה ותוכנית השקעה"><span class="th"><img src="img/proof/w01.jpg" alt="רשימת דברים שהשתנו אחרי תהליך: החזר מס, חיסכון חודשי, קופות, שיפור הפנסיה ותוכנית השקעה" loading="lazy" width="640" height="1136"></span></button>
+   <button type="button" class="wcard" data-i="1" aria-label="להגדיל: הודעה מלקוחה: לפני הליווי פחדתי להסתכל באפליקציה של הבנק, והיום אני עוקבת ומשקיעה כל חודש"><span class="th"><img src="img/proof/w02.jpg" alt="הודעה מלקוחה: לפני הליווי פחדתי להסתכל באפליקציה של הבנק, והיום אני עוקבת ומשקיעה כל חודש" loading="lazy" width="760" height="950"></span></button>
+   <button type="button" class="wcard" data-i="2" aria-label="להגדיל: הודעות וואטסאפ מלקוח על ההלוואה, החיסכון והכסף שנכנס כל חודש לקופה"><span class="th"><img src="img/proof/w03.jpg" alt="הודעות וואטסאפ מלקוח על ההלוואה, החיסכון והכסף שנכנס כל חודש לקופה" loading="lazy" width="760" height="950"></span></button>
+   <button type="button" class="wcard" data-i="3" aria-label="להגדיל: משוב ארוך מלקוחה, מבחינה רגשית, התנהגותית ובמספרים"><span class="th"><img src="img/proof/w04.jpg" alt="משוב ארוך מלקוחה, מבחינה רגשית, התנהגותית ובמספרים" loading="lazy" width="760" height="950"></span></button>
+   <button type="button" class="wcard tall" data-i="4" aria-label="להגדיל: סיכום תהליך של לקוחה: מעבר ממינוס קבוע לפלוס, חיסכון ותוכנית לעתיד"><span class="th"><img src="img/proof/w05.jpg" alt="סיכום תהליך של לקוחה: מעבר ממינוס קבוע לפלוס, חיסכון ותוכנית לעתיד" loading="lazy" width="720" height="1280"></span></button>
+   <button type="button" class="wcard" data-i="5" aria-label="להגדיל: הודעה מלקוחה: אני כבר חוסכת ורוצה להגדיל"><span class="th"><img src="img/proof/w06.jpg" alt="הודעה מלקוחה: אני כבר חוסכת ורוצה להגדיל" loading="lazy" width="760" height="950"></span></button>
+   <button type="button" class="wcard tall" data-i="6" aria-label="להגדיל: סיכום חצי שנה עם לקוחה: מה השתנה בתזרים, בחיסכון ובהשקעות"><span class="th"><img src="img/proof/w07.jpg" alt="סיכום חצי שנה עם לקוחה: מה השתנה בתזרים, בחיסכון ובהשקעות" loading="lazy" width="640" height="1136"></span></button>
+   <button type="button" class="wcard" data-i="7" aria-label="להגדיל: הודעה מלקוחה: לא ידעתי כמה כסף יש לי, והיום אני יכולה לקנות דירה מההון שבניתי"><span class="th"><img src="img/proof/w08.jpg" alt="הודעה מלקוחה: לא ידעתי כמה כסף יש לי, והיום אני יכולה לקנות דירה מההון שבניתי" loading="lazy" width="760" height="950"></span></button>
+   <button type="button" class="wcard tall" data-i="8" aria-label="להגדיל: סיפור לקוחה: כשהגיעה התזרים היה 500 ש״ח, והיום יש לה הון של כ-80,000 ש״ח"><span class="th"><img src="img/proof/w09.jpg" alt="סיפור לקוחה: כשהגיעה התזרים היה 500 ש״ח, והיום יש לה הון של כ-80,000 ש״ח" loading="lazy" width="760" height="1351"></span></button>
+   <button type="button" class="wcard" data-i="9" aria-label="להגדיל: הודעה מלקוחה: 4,600 ש״ח בחשבון ו-2,000 ש״ח נשארים בסוף החודש"><span class="th"><img src="img/proof/w10.jpg" alt="הודעה מלקוחה: 4,600 ש״ח בחשבון ו-2,000 ש״ח נשארים בסוף החודש" loading="lazy" width="760" height="950"></span></button>
+   <button type="button" class="wcard tall" data-i="10" aria-label="להגדיל: רשימת דברים שהשתנו לזוג: תזרים יציב, חיסכון חודשי, קרן חירום ותוכנית השקעה"><span class="th"><img src="img/proof/w11.jpg" alt="רשימת דברים שהשתנו לזוג: תזרים יציב, חיסכון חודשי, קרן חירום ותוכנית השקעה" loading="lazy" width="640" height="1136"></span></button>
+   <button type="button" class="wcard" data-i="11" aria-label="להגדיל: הודעה מלקוחה: סגרתי את מסגרת האשראי ואני כבר לא בתזרים שלילי"><span class="th"><img src="img/proof/w12.jpg" alt="הודעה מלקוחה: סגרתי את מסגרת האשראי ואני כבר לא בתזרים שלילי" loading="lazy" width="760" height="950"></span></button>
+   <button type="button" class="wcard" data-i="12" aria-label="להגדיל: הודעות מלקוחה על ההקלה, הביטחון והחיסכון שנבנה"><span class="th"><img src="img/proof/w13.jpg" alt="הודעות מלקוחה על ההקלה, הביטחון והחיסכון שנבנה" loading="lazy" width="760" height="950"></span></button>
+   <button type="button" class="wcard" data-i="13" aria-label="להגדיל: הודעה מלקוחה: נתת לי את הביטחון לעשות את זה בעצמי"><span class="th"><img src="img/proof/w14.jpg" alt="הודעה מלקוחה: נתת לי את הביטחון לעשות את זה בעצמי" loading="lazy" width="760" height="950"></span></button>
+   <button type="button" class="wcard tall" data-i="14" aria-label="להגדיל: מפגישה עם לקוחה: התחלנו בתזרים שלילי של 6,700 ש״ח, ואחרי חודשיים כבר בחיסכון של 1,185 ש״ח"><span class="th"><img src="img/proof/w15.jpg" alt="מפגישה עם לקוחה: התחלנו בתזרים שלילי של 6,700 ש״ח, ואחרי חודשיים כבר בחיסכון של 1,185 ש״ח" loading="lazy" width="640" height="1136"></span></button>
+   <button type="button" class="wcard" data-i="15" aria-label="להגדיל: הודעה מלקוחה: סוף החודש כבר לא מפחיד אותי"><span class="th"><img src="img/proof/w16.jpg" alt="הודעה מלקוחה: סוף החודש כבר לא מפחיד אותי" loading="lazy" width="760" height="950"></span></button>
+   <button type="button" class="wcard" data-i="16" aria-label="להגדיל: תשובה של לקוחה בשאלון באמצע התהליך: איך את מרגישה עכשיו"><span class="th"><img src="img/proof/w17.jpg" alt="תשובה של לקוחה בשאלון באמצע התהליך: איך את מרגישה עכשיו" loading="lazy" width="760" height="950"></span></button>
+   <button type="button" class="wcard" data-i="17" aria-label="להגדיל: הודעה מלקוחה: בזכותך אני יודעת דברים שאמא שלי לא ידעה"><span class="th"><img src="img/proof/w18.jpg" alt="הודעה מלקוחה: בזכותך אני יודעת דברים שאמא שלי לא ידעה" loading="lazy" width="760" height="566"></span></button>
+   <button type="button" class="wcard tall" data-i="18" aria-label="להגדיל: שלושה משובים של לקוחות על השינוי שעברו"><span class="th"><img src="img/proof/w19.jpg" alt="שלושה משובים של לקוחות על השינוי שעברו" loading="lazy" width="760" height="1351"></span></button>
+   <button type="button" class="wcard" data-i="19" aria-label="להגדיל: הודעה מלקוחה: לבד לא הייתי עושה את זה"><span class="th"><img src="img/proof/w20.jpg" alt="הודעה מלקוחה: לבד לא הייתי עושה את זה" loading="lazy" width="760" height="950"></span></button>
+  </div>
+ </div>
+</section>
+
+<!-- ===== JOURNEY ===== -->
+<section class="how" id="how">
+ <div class="section-label">// איך זה הולך לעבוד?</div>
+ <h2>שש תחנות, <span class="gold">מבלגן לשליטה.</span></h2>
+ <div class="steps-path">
+  <span class="sp-item">מ<span class="steps-chip chip-from">"לאן הכסף הולך?"</span></span>
+  <span class="arrow-anim">←</span>
+  <span class="sp-item">ל<span class="steps-chip chip-to">"שליטה מלאה על הכסף"</span></span>
+ </div>
+ <p class="how-intro">לא קופצים ישר להשקעות. בונים לפי הסדר, ככה שכל שלב מחזיק את הבא אחריו. ככל שגוללים, המסע נפתח.</p>
+
+ <div class="journey" id="journey">
+  <div class="journey-track" id="journey-track"><div class="journey-fill" id="journey-fill"></div></div>
+
+  <div class="j-step">
+   <div class="j-node">1</div>
+   <div class="j-card">
+    <span class="j-emoji sw-ic"><span class="li-emo">🧭</span><img class="li-3d a" src="img/ico/bullseye.png" alt="" width="112" height="112" loading="lazy"><img class="li-3d b" src="img/ico/map.png" alt="" width="112" height="112" loading="lazy"></span><span class="j-tag">שלב 1 · מטרות</span>
+    <div class="j-h3">לאן נוסעים? מגדירים את המטרות הפיננסיות שלכם ומתחילים להגשים</div>
+    <div class="j-text">אנחנו עושים ביחד סדר: מבינים כמה באמת נכנס, כמה יוצא, מה המטרות שלכם בחיים ומה הפער ביניהם.</div>
+    <details class="j-more"><summary>עוד על השלב</summary>
+    <div class="j-goal"><span class="g-label">בסוף השלב הזה:</span>
+     <p>אתם יוצאים עם תמונה ברורה וכיוון מדויק: איפה אתם עומדים, לאן אתם רוצים להגיע ומה צריך לקרות כדי להגיע לשם.</p>
+    </div>
+    </details>
+   </div>
+  </div>
+
+  <div class="j-step">
+   <div class="j-node">2</div>
+   <div class="j-card">
+    <span class="j-emoji sw-ic"><span class="li-emo">💸</span><img class="li-3d a" src="img/ico/purse.png" alt="" width="112" height="112" loading="lazy"><img class="li-3d b" src="img/ico/coin.png" alt="" width="112" height="112" loading="lazy"></span><span class="j-tag">שלב 2 · תקציב</span>
+    <div class="j-h3">גם חוסכים וגם נהנים: איך נמקסם את ההכנסות שלכם כדי שיישאר לכם יותר כסף</div>
+    <div class="j-text">בונים תקציב שמתאים למציאות שלכם. מוצאים איפה הכסף נוזל בלי שתשימו לב, ויוצרים מערכת שעוזרת לכם להישאר עם יותר כסף כל חודש.</div>
+    <details class="j-more"><summary>עוד על השלב</summary>
+    <div class="j-goal"><span class="g-label">המטרה:</span>
+     <p>לא לוותר על מה שחשוב לכם, אלא ללמוד להתנהל חכם, להשקיע במה שחשוב לכם ועדיין לחסוך.</p>
+    </div>
+    </details>
+   </div>
+  </div>
+
+  <div class="j-step">
+   <div class="j-node">3</div>
+   <div class="j-card">
+    <span class="j-emoji sw-ic"><span class="li-emo">🛟</span><img class="li-3d a" src="img/ico/umbrella.png" alt="" width="112" height="112" loading="lazy"><img class="li-3d b" src="img/ico/party.png" alt="" width="112" height="112" loading="lazy"></span><span class="j-tag">שלב 3 · רשת ביטחון</span>
+    <div class="j-h3">כסף לכיף, כסף לחירום</div>
+    <div class="j-text">אחרי שנשאר לכם כסף, אנחנו נחלק אותו בצורה נכונה:</div>
+    <ul class="j-points">
+     <li><strong>כסף להנאות:</strong> בילויים, חופשות, מה שעושה לכם טוב</li>
+     <li><strong>כסף ל"יום שחור":</strong> תקלות, טיפולי שיניים, תיקון לרכב, דברים שאף אחד לא מתכנן ועדיין נופלים עלינו</li>
+    </ul>
+     <details class="j-more"><summary>עוד על השלב</summary>
+    <div class="j-goal"><span class="g-label">המטרה:</span>
+     <p>כשאתם יודעים שיש לכם כסף ששמור לכם למקרה של בלת"ם, תרגישו ביטחון, כי בניתם לעצמכם גב!</p>
+    </div>
+    </details>
+   </div>
+  </div>
+
+  <div class="j-step">
+   <div class="j-node">4</div>
+   <div class="j-card">
+    <span class="j-emoji sw-ic"><span class="li-emo">🛡️</span><img class="li-3d a" src="img/ico/shield.png" alt="" width="112" height="112" loading="lazy"><img class="li-3d b" src="img/ico/stethoscope.png" alt="" width="112" height="112" loading="lazy"></span><span class="j-tag">שלב 4 · הגנה</span>
+    <div class="j-h3">הגנה מסיכונים גדולים</div>
+    <div class="j-text">אנחנו עושים סדר במה שאף אחד לא אוהב לחשוב עליו...<br>מה יקרה אם יפטרו אותנו, נחלה במחלה, נקלע לתאונת דרכים?</div>
+    <details class="j-more"><summary>עוד על השלב</summary>
+    <ul class="j-points">
+     <li>עוברים על הפנסיה, קרן ההשתלמות והביטוחים</li>
+     <li>מתקנים מסלולים ומורידים דמי ניהול מיותרים</li>
+    </ul>
+    <div class="j-goal"><span class="g-label">המטרה:</span>
+     <p>לוודא שגם כשיש משבר רפואי, הוא לא יפגע בכם כלכלית.</p>
+    </div>
+    </details>
+   </div>
+  </div>
+
+  <div class="j-step">
+   <div class="j-node">5</div>
+   <div class="j-card">
+    <span class="j-emoji sw-ic"><span class="li-emo">📈</span><img class="li-3d a" src="img/ico/chart.png" alt="" width="112" height="112" loading="lazy"><img class="li-3d b" src="img/ico/seedling.png" alt="" width="112" height="112" loading="lazy"></span><span class="j-tag">שלב 5 · צמיחה כלכלית</span>
+    <div class="j-h3">מתחילים להשקיע חכם</div>
+    <div class="j-text">כאן מבינים בפשטות מה זה השקעות, ומה מתאים לכם לפי מטרות החיים שלכם ולפי החיסכון שיש לכם.</div>
+    <details class="j-more"><summary>עוד על השלב</summary>
+    <div class="j-goal"><span class="g-label">המטרה:</span>
+     <p>ללמוד איך בונים תיק השקעות ברור, פשוט, כזה שאפשר להבין ולהתמיד בו. כאן תגלו איך כסף יכול לעבוד בשבילכם ולייצר לכם עוד הכנסה.</p>
+    </div>
+    </details>
+   </div>
+  </div>
+
+  <div class="j-step">
+   <div class="j-node">6</div>
+   <div class="j-card">
+    <span class="j-emoji sw-ic"><span class="li-emo">🔁</span><img class="li-3d a" src="img/ico/calendar.png" alt="" width="112" height="112" loading="lazy"><img class="li-3d b" src="img/ico/coin.png" alt="" width="112" height="112" loading="lazy"></span><span class="j-tag">שלב 6 · חיסכון קבוע</span>
+    <div class="j-h3">יצירת חיסכון קבוע, שרץ כמעט לבד</div>
+    <div class="j-text">זה השלב שבו יש לכם חיסכון קבוע.<br>לא "אם נשאר", לא "כשיש", לא "בחודשים טובים יותר מצליחים לחסוך".<br><strong>כל חודש סכום קבוע, ממש כמו שכר דירה.</strong><br>רק במקום לשלם לארבעה קירות, משלמים למטרות שלכם.</div>
+    <details class="j-more"><summary>עוד על השלב</summary>
+    <div class="j-goal"><span class="g-label">בסוף התהליך:</span>
+     <p>החיסכון וההשקעה קורים כל חודש כמעט מעצמם. בפגישה האחרונה מסתכלים אחורה על כל הדרך ורואים בשחור על לבן מה השתנה.</p>
+    </div>
+    </details>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ===== OUTCOMES ===== -->
+<section class="light-section alt" id="outcomes">
+ <div class="light-wrap">
+  <div class="light-eyebrow">// מה צפוי שיקרה לכם אחרי תהליך SWITCH?</div>
+  <h2 class="light-h2">תחושת ביטחון, <span class="orange">שאתם יודעים מה קורה עם הכסף שלכם.</span></h2>
+  <p class="light-intro"><strong>בסוף התהליך יהיו לכם הכלים לחשוב חכם על ההתנהלות הכספית שלכם בשנה-שנתיים הקרובות, וגם בעוד 100 שנים.</strong></p>
+
+  <div class="does-grid">
+   <div class="does-card fadeup-ready" style="--delay:0s">
+    <div class="does-emoji sw-ic"><span class="li-emo">💰</span><img class="li-3d a" src="img/ico/coin.png" alt="" width="112" height="112" loading="lazy"><img class="li-3d b" src="img/ico/party.png" alt="" width="112" height="112" loading="lazy"></div>
+    <div class="does-h3">סוף סוף נשאר כסף בצד, גם להנאות וגם לעתיד</div>
+    <ul class="does-list"><li>כסף לבילויים, לחופשות ולדברים שמרגישים טוב</li><li>ובמקביל, חיסכון קבוע שנבנה</li></ul>
+    <div class="does-pill">לא "חיים בצמצום". חיים מסודרים, נוחים ובריאים פיננסית.</div>
+   </div>
+   <div class="does-card fadeup-ready" style="--delay:.08s">
+    <div class="does-emoji sw-ic"><span class="li-emo">🛟</span><img class="li-3d a" src="img/ico/umbrella.png" alt="" width="112" height="112" loading="lazy"><img class="li-3d b" src="img/ico/shield.png" alt="" width="112" height="112" loading="lazy"></div>
+    <div class="does-h3">רשת ביטחון שמכסה את כל מה שמפחיד: "מה יקרה אם?"</div>
+    <ul class="does-list"><li>חיסכון שנצבר, "כסף לבן ליום שחור"</li><li>כל דבר שיכול לפגוע בכם כלכלית, לא יפגע בכם</li></ul>
+    <div class="does-pill">"אני רגוע/ה. יש מי ששומר עליי."</div>
+   </div>
+   <div class="does-card fadeup-ready" style="--delay:0s">
+    <div class="does-emoji sw-ic"><span class="li-emo">🌱</span><img class="li-3d a" src="img/ico/seedling.png" alt="" width="112" height="112" loading="lazy"><img class="li-3d b" src="img/ico/chart.png" alt="" width="112" height="112" loading="lazy"></div>
+    <div class="does-h3">השקעה ראשונה בביטחון מלא, גם אם מתחילים בקטן</div>
+    <ul class="does-list"><li>מבינים מה זה השקעות ואיך בוחרים מסלול שמתאים לכם</li><li>יודעים כמה להשקיע, באיזו רמת סיכון, ומה עושים עם הכסף שבצד</li></ul>
+    <div class="does-pill">"אני באמת יכול/ה לגרום לכסף שלי לעבוד."</div>
+   </div>
+   <div class="does-card fadeup-ready" style="--delay:.08s">
+    <div class="does-emoji sw-ic"><span class="li-emo">🚀</span><img class="li-3d a" src="img/ico/rocket.png" alt="" width="112" height="112" loading="lazy"><img class="li-3d b" src="img/ico/sparkles.png" alt="" width="112" height="112" loading="lazy"></div>
+    <div class="does-h3">ומכאן, השמים הם הגבול</div>
+    <ul class="does-list"><li>בהירות כלכלית, ידע וכלים לצעדים בביטחון</li><li>חיסכון קבוע והשקעה ראשונה</li></ul>
+    <div class="does-pill">ומשם מגדילים השקעות, בדרך לחופש כלכלי.</div>
+   </div>
+  </div>
+
+  <div class="goals-block fadeup-ready">
+   <div class="q-head">🎯 ככה נראות המטרות של לקוחות שליוויתי, עם המספרים</div>
+   <div class="j-proof goals-after"><figure><button type="button" class="zoom" aria-label="להגדלה: הודעת וואטסאפ מזוג שליוויתי: יש לנו 3 קופות, איילון לבניית בית, דולפין למעבר דירה, וחופשת לידה והוצאות לילד ראשון"><img src="img/goals/3-kupot.jpg" alt="הודעת וואטסאפ מזוג שליוויתי: יש לנו 3 קופות, איילון לבניית בית, דולפין למעבר דירה, וחופשת לידה והוצאות לילד ראשון" loading="lazy" width="1094" height="356"></button><figcaption>🎯 3 מטרות, 3 קופות: בית, דירה וחופשת לידה</figcaption></figure><figure><button type="button" class="zoom" aria-label="להגדלה: הודעות וואטסאפ מזוג אחר: 120,000 זה קנייה ראשונה פלוס הארכת חופשת לידה. ושאלה בחזרה: כולל 26,000 ומענק דמי לידה? וטלי עונה: וודאי"><img src="img/goals/kniya-rishona.jpg" alt="הודעות וואטסאפ מזוג אחר: 120,000 זה קנייה ראשונה פלוס הארכת חופשת לידה. ושאלה בחזרה: כולל 26,000 ומענק דמי לידה? וטלי עונה: וודאי" loading="lazy" width="1072" height="696"></button><figcaption>🎯 ולכל מטרה יש מספר: קנייה ראשונה והארכת חופשת לידה</figcaption></figure></div>
+  </div>
+
+  <div class="q-block q-after fadeup-ready">
+   <div class="q-head">📝 ומה הם כתבו בשאלון בסוף התהליך</div>
+   <div class="q-strip"><figure><button type="button" class="zoom" aria-label="להגדלה: מהשאלון בסוף: שיפרנו את התקשורת על הכסף בינינו, והחלטות כלכליות משותפות ללא רגשות"><img src="img/q/noy-sof-tikshoret.png" alt="מהשאלון בסוף: שיפרנו את התקשורת על הכסף בינינו, והחלטות כלכליות משותפות ללא רגשות" loading="lazy" width="1058" height="252"></button></figure><figure><button type="button" class="zoom" aria-label="להגדלה: מהשאלון בסוף: עכשיו מכניסה כל חודש 8 אלף שקל, התחלתי להשקיע, ועכשיו לא פוחדת מכלום"><img src="img/q/zehava-matarot.png" alt="מהשאלון בסוף: עכשיו מכניסה כל חודש 8 אלף שקל, התחלתי להשקיע, ועכשיו לא פוחדת מכלום" loading="lazy" width="1086" height="406"></button></figure><figure><button type="button" class="zoom" aria-label="להגדלה: מהשאלון בסוף: הבנתי שאני עובדת מסודר, אני מנהלת את הכסף ולא הכסף מנהל אותי"><img src="img/q/noy-sof-menahelet.png" alt="מהשאלון בסוף: הבנתי שאני עובדת מסודר, אני מנהלת את הכסף ולא הכסף מנהל אותי" loading="lazy" width="1636" height="260"></button></figure><figure><button type="button" class="zoom" aria-label="להגדלה: מהשאלון בסוף: אני באמת חשבתי שאני לא אצליח להבין כלום בעולם הזה, והופתעתי על עצמי שאני מסוגלת להבין את השפה הבנקאית. הצלחתי לצמצם את העמלה של ההלוואה ולהגדיל את החסכונות"><img src="img/q/12-oshrat-sof-lamadeti.png" alt="מהשאלון בסוף: אני באמת חשבתי שאני לא אצליח להבין כלום בעולם הזה, והופתעתי על עצמי שאני מסוגלת להבין את השפה הבנקאית. הצלחתי לצמצם את העמלה של ההלוואה ולהגדיל את החסכונות" loading="lazy" width="573" height="700"></button></figure><figure><button type="button" class="zoom" aria-label="להגדלה: מהשאלון בסוף: אני יותר אוהבת את עצמי ושמתי את עצמי במקום ראשון, ופתאום יודעת להתמודד עם אתגרים בצורה רגועה"><img src="img/q/zehava-shinui.png" alt="מהשאלון בסוף: אני יותר אוהבת את עצמי ושמתי את עצמי במקום ראשון, ופתאום יודעת להתמודד עם אתגרים בצורה רגועה" loading="lazy" width="1181" height="476"></button></figure><figure><button type="button" class="zoom" aria-label="להגדלה: מהשאלון בסוף: הבנתי שלהבין להתנהל עם כסף זה לא כזה קשה, הפסקתי לפחד מזה"><img src="img/q/sapir-sof.png" alt="מהשאלון בסוף: הבנתי שלהבין להתנהל עם כסף זה לא כזה קשה, הפסקתי לפחד מזה" loading="lazy" width="818" height="82"></button></figure><figure><button type="button" class="zoom" aria-label="להגדלה: מהשאלון בסוף, מה הייתי אומרת לעצמי: שזה בסוף שווה את זה, הידע והכלים שיוצאים מהתהליך, ומתחילים באמת להבין ולהשקיע"><img src="img/q/11-renana-sof-shave.png" alt="מהשאלון בסוף, מה הייתי אומרת לעצמי: שזה בסוף שווה את זה, הידע והכלים שיוצאים מהתהליך, ומתחילים באמת להבין ולהשקיע" loading="lazy" width="476" height="119"></button></figure><figure><button type="button" class="zoom" aria-label="להגדלה: מהשאלון בסוף: ב-100% הייתי ממליצה לה לעבור את התהליך, מי שאני היום בזכות התהליך"><img src="img/q/zehava-chavera.png" alt="מהשאלון בסוף: ב-100% הייתי ממליצה לה לעבור את התהליך, מי שאני היום בזכות התהליך" loading="lazy" width="1204" height="263"></button></figure></div>
+  </div>
+
+  <div class="wa-proof deal">
+   <div class="wa-stack">
+    <div class="wa-item fadeup-ready">
+     <div class="wa-who">🏠 זוג שליוויתי</div>
+     <div class="wa-frame">
+      <img src="img/first-deal.jpg" alt="הודעות וואטסאפ אמיתיות מלקוחה אחרי עסקת הנדל&quot;ן הראשונה שלה ושל בן זוגה: תודה, אין לך מושג כמה דברים הייתי צריכה לפרוץ בעצמי בשביל לעשות את הצעד הזה" loading="lazy" width="760" height="623">
+     </div>
+    </div>
+    <div class="wa-item second fadeup-ready" style="--delay:.12s">
+     <div class="wa-who">🏠 ועוד לקוח, עסקה אחרת</div>
+     <div class="wa-frame">
+      <img src="img/first-deal-2.jpg" alt="הודעת וואטסאפ של טלי ללקוח: מזל טוב להשקעת נדל&quot;ן הראשונה והלא אחרונה, איזה מרגש. והלקוח עונה: מרגש ממש" loading="lazy" width="1206" height="655">
+     </div>
+    </div>
+    <div class="wa-caption">הודעות אמיתיות, ישר מהוואטסאפ</div>
+   </div>
+   <div class="wa-side">
+    <div class="light-eyebrow">// מהלקוחות שלי</div>
+    <h2>עסקת הנדל"ן הראשונה <span class="orange">שלהם ☝</span></h2>
+    <p>ככה זה נראה <strong>כשהבסיס מסודר.</strong></p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ===== מה כולל + בונוסים (אוחד 6.12) - כהה ===== -->
+<section class="bonuses" id="bonuses">
+ <div class="bonuses-wrap">
+  <div class="section-label">// מה כולל תהליך SWITCH?</div>
+  <h2>לא רק פגישות. <span class="gold">כל מה שצריך כדי שהשינוי יקרה.</span></h2>
+  <p class="how-intro">התהליך בנוי כך שתוכלו באמת להטמיע את כל מה שאנחנו עוברים, בקצב נוח, עם תמיכה מלאה לאורך כל הדרך.</p>
+
+  <ul class="inc-list dark rich">
+   <li><span class="inc-emoji sw-ic" aria-hidden="true"><span class="li-emo">🗓️</span><img class="li-3d a" src="img/ico/calendar.png" alt="" width="112" height="112" loading="lazy"><img class="li-3d b" src="img/ico/handshake.png" alt="" width="112" height="112" loading="lazy"></span><div><b>פגישות אישיות פרקטיות שמותאמות לתהליך שלכם</b><span class="inc-sub">כל פגישה מקדמת אתכם שלב אמיתי קדימה.</span></div></li>
+   <li><span class="inc-emoji sw-ic" aria-hidden="true"><span class="li-emo">🗺️</span><img class="li-3d a" src="img/ico/map.png" alt="" width="112" height="112" loading="lazy"><img class="li-3d b" src="img/ico/page.png" alt="" width="112" height="112" loading="lazy"></span><div><b>מפה פיננסית אישית</b><span class="inc-sub">מסמך כתוב שמסדר את כל התמונה הכספית שלכם במקום אחד, ברור ופשוט להסתכל עליו.</span></div></li>
+   <li><span class="inc-emoji sw-ic" aria-hidden="true"><span class="li-emo">💬</span><img class="li-3d a" src="img/ico/speech.png" alt="" width="112" height="112" loading="lazy"><img class="li-3d b" src="img/ico/phone.png" alt="" width="112" height="112" loading="lazy"></span><div><b>ליווי צמוד בין הפגישות</b><span class="inc-sub">שאלה שצצה באמצע השבוע? אני בוואטסאפ, ועוקבת אחרי משימות הבית.</span></div></li>
+   <li><span class="inc-emoji sw-ic" aria-hidden="true"><span class="li-emo">📊</span><img class="li-3d a" src="img/ico/barchart.png" alt="" width="112" height="112" loading="lazy"><img class="li-3d b" src="img/ico/laptop.png" alt="" width="112" height="112" loading="lazy"></span><div><b>קבצי תקציב ומעקב אישיים</b><span class="inc-sub">שאני בונה ומתאימה לכם. פשוטים, ואתם באמת משתמשים בהם.</span></div></li>
+   <li><span class="inc-emoji sw-ic" aria-hidden="true"><span class="li-emo">🧠</span><img class="li-3d a" src="img/ico/brain.png" alt="" width="112" height="112" loading="lazy"><img class="li-3d b" src="img/ico/coin.png" alt="" width="112" height="112" loading="lazy"></span><div><b>עבודה סביב אמונות על כסף</b><span class="inc-sub">לא כל חסם כלכלי הוא טכני. זה מה שגורם לשינוי להחזיק גם אחרי שהתהליך נגמר.</span></div></li>
+   <li><span class="inc-emoji sw-ic" aria-hidden="true"><span class="li-emo">📝</span><img class="li-3d a" src="img/ico/memo.png" alt="" width="112" height="112" loading="lazy"><img class="li-3d b" src="img/ico/check.png" alt="" width="112" height="112" loading="lazy"></span><div><b>סיכום אחרי כל פגישה ודפי עבודה לבית</b><span class="inc-sub">מה עשינו, מה הוחלט ומה המשימות עד הפעם הבאה.</span></div></li>
+  </ul>
+
+  <div class="bonus-sub">ושני קורסים דיגיטליים שמלווים אתכם לצד הפגישות <span>בקצב שלכם, מתי שנוח.</span></div>
+
+  <div class="bonus-grid five duo">
+   <div class="bonus-card fadeup-ready" style="--delay:0s">
+    <span class="stage-emoji sw-ic"><span class="li-emo">🎓</span><img class="li-3d a" src="img/ico/laptop.png" alt="" width="112" height="112" loading="lazy"><img class="li-3d b" src="img/ico/gradcap.png" alt="" width="112" height="112" loading="lazy"></span><div class="b-tag">קורס דיגיטלי</div>
+    <div class="b-h3">"התנהלות כלכלית"</div>
+    <div class="sw-mods"><div class="b-text sw-mods-lbl">מה בפנים:</div><button type="button" class="sw-more sw-mods-btn" id="sw-mods-btn" aria-expanded="false">מה בפנים? 5 נושאים</button>
+    <ul class="course-mods">
+     <li><span aria-hidden="true" class="sw-mod"><span class="li-emo">🛒</span><img class="li-3d m" src="img/ico/cart.png" alt="" width="112" height="112" loading="lazy"></span>מפסיקים להיות פראיירים</li>
+     <li><span aria-hidden="true" class="sw-mod"><span class="li-emo">🧾</span><img class="li-3d m" src="img/ico/receipt.png" alt="" width="112" height="112" loading="lazy"></span>מה מגיע לכם בתלוש השכר</li>
+     <li><span aria-hidden="true" class="sw-mod"><span class="li-emo">🏦</span><img class="li-3d m" src="img/ico/bank.png" alt="" width="112" height="112" loading="lazy"></span>השפה של הבנק</li>
+     <li><span aria-hidden="true" class="sw-mod"><span class="li-emo">💰</span><img class="li-3d m" src="img/ico/purse.png" alt="" width="112" height="112" loading="lazy"></span>איך מתנהלים כלכלית</li>
+     <li><span aria-hidden="true" class="sw-mod"><span class="li-emo">🚀</span><img class="li-3d m" src="img/ico/chart.png" alt="" width="112" height="112" loading="lazy"></span>מגדילים את ההכנסות</li>
+    </ul></div>
+   </div>
+   <div class="bonus-card fadeup-ready" style="--delay:.08s">
+    <span class="stage-emoji sw-ic"><span class="li-emo">📈</span><img class="li-3d a" src="img/ico/laptop.png" alt="" width="112" height="112" loading="lazy"><img class="li-3d b" src="img/ico/chart.png" alt="" width="112" height="112" loading="lazy"></span><div class="b-tag">קורס דיגיטלי</div>
+    <div class="b-h3">קורס השקעות לפי המסלול שלכם</div>
+    <div class="b-text">כשמגיעים לשלב ההשקעות, מצרפת את הקורס שמתאים לדרך שבחרנו עבורכם, ולומדים איך משקיעים.</div>
+   </div>
+  </div>
+
+  <div class="bonus-sub second">ובמידת הצורך, גם:</div>
+
+  <div class="bonus-grid five duo">
+   <div class="bonus-card fadeup-ready" style="--delay:0s">
+    <span class="stage-emoji sw-ic"><span class="li-emo">👩‍💼</span><img class="li-3d a" src="img/ico/woman.png" alt="" width="112" height="112" loading="lazy"><img class="li-3d b" src="img/ico/coin.png" alt="" width="112" height="112" loading="lazy"></span>
+    <div class="b-h3">פגישה עם יועצת פנסיונית מוסמכת</div>
+    <div class="b-text">ממקסמים את כספי הפנסיה ומורידים דמי ניהול מיותרים.</div>
+   </div>
+   <div class="bonus-card fadeup-ready" style="--delay:.08s">
+    <span class="stage-emoji sw-ic"><span class="li-emo">🧮</span><img class="li-3d a" src="img/ico/man.png" alt="" width="112" height="112" loading="lazy"><img class="li-3d b" src="img/ico/receipt.png" alt="" width="112" height="112" loading="lazy"></span>
+    <div class="b-h3">פגישה עם יועץ מס מקצועי</div>
+    <div class="b-text">בודק אם מגיע לכם החזר מס מהמדינה, ומטפל בכל הבירוקרטיה בשבילכם.</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ===== FIT ===== -->
+<section class="light-section alt" id="fit">
+ <div class="light-wrap narrow">
+  <div class="fit-note">
+   <div class="fit-h3 no">חשוב לדעת: SWITCH פחות מתאים אם</div>
+   <ul class="fit-list no">
+    <li><span class="fit-icon no">×</span>אתם מחפשים טיפ להתעשר מהר.</li>
+    <li><span class="fit-icon no">×</span>אתם לא מוכנים להסתכל על ההוצאות ולעקוב אחריהן.</li>
+    <li><span class="fit-icon no">×</span>אתם מחפשים ליווי לעסק, ולא לכסף הפרטי.</li>
+    <li><span class="fit-icon no">×</span>אתם רוצים שמישהו אחר יעשה הכל במקומכם.</li>
+   </ul>
+   <p class="fit-yes">ומתאים בדיוק אם <strong>אתם מוכנים להקדיש לזה בערך שעה בשבוע.</strong></p>
+  </div>
+ </div>
+</section>
+
+<!-- ===== WHY NOW (החישוב תוקן 3.12.26: 9% בשנה, צבירה חודשית) ===== -->
+<section class="objection" id="why-now">
+ <h2>למה דווקא עכשיו כדאי לכם להתחיל תהליך של ליווי פיננסי?</h2>
+ <p class="obj-line">זאת התקופה שהכי תשפיע לכם על העתיד, והעשור הכי חשוב וקל לחסוך בו,<br>כי <strong>אין לכם עדיין הוצאות גבוהות</strong> ואין לכם התחייבויות כמו בית, ילדים, משכנתא.</p>
+ <p class="obj-line"><strong>לא מאמינים? בואו תראו:</strong></p>
+
+ <div class="grow-compare fadeup-ready" role="img" aria-label="השוואה: 1,500 שקל בחודש עד גיל 60. מי שמתחילים בגיל 20 מפקידים 720 אלף שקל ומגיעים לכ-7 מיליון. מי שמתחילים בגיל 25 מפקידים 630 אלף שקל ומגיעים לכ-4.4 מיליון. מי שמתחילים בגיל 30 מפקידים 540 אלף שקל ומגיעים לכ-2.7 מיליון.">
+  <div class="gc-title">1,500 ₪ בחודש, עד גיל 60</div>
+  <div class="gc-row">
+   <div class="gc-label">מתחילים בגיל 20</div>
+   <div class="gc-track"><div class="gc-bar a" style="--w:100%"><span>כ-7 מיליון ₪</span></div></div>
+   <div class="gc-dep">הפקדתם 720,000 ₪</div>
+  </div>
+  <div class="gc-row">
+   <div class="gc-label">מתחילים בגיל 25</div>
+   <div class="gc-track"><div class="gc-bar m" style="--w:63%"><span>כ-4.4 מיליון ₪</span></div></div>
+   <div class="gc-dep">הפקדתם 630,000 ₪</div>
+  </div>
+  <div class="gc-row">
+   <div class="gc-label">מתחילים בגיל 30</div>
+   <div class="gc-track"><div class="gc-bar b" style="--w:39%"><span>כ-2.7 מיליון ₪</span></div></div>
+   <div class="gc-dep">הפקדתם 540,000 ₪</div>
+  </div>
+ </div>
+ <p class="obj-big">בין 20 ל-30: הפרש של 180,000 ₪ בהפקדות.<br><span class="neg">הפרש של כ-4.3 מיליון ₪ בסוף.</span></p>
+ <p class="obj-line">וכל חודש שאתם לא חוסכים ומשקיעים 1,500 ₪, שווה בעוד 30 שנה <strong>כ-22,000 ₪</strong>.<br>שנה שלמה כזאת? <strong>כ-250,000 ₪</strong>.</p>
+
+ <p class="obj-line">אז נכון, לא בטוח שגיל 60 מטריד אתכם.</p>
+ <p class="obj-big">אבל אם עכשיו לא תדאגו לעתיד שלכם,<br><span class="neg">אז כשיש משכנתא וילדים תדאגו לזה?</span></p>
+ <p class="obj-line">אם עכשיו קשה לכם להתנהל כלכלית,<br>מה יהיה כשתרצו דירה? להתחתן? ילדים? משפחה?</p>
+ <p class="obj-big">מתי הזמן הכי נכון לפנות לעצמכם זמן<br><span class="pos">כדי ללמוד להתנהל כלכלית נכון?</span></p>
+ <p class="obj-line"><strong>תלמדו מטעויות של אחרים.</strong></p>
+ <div class="wa-frame wish fadeup-ready">
+  <img src="img/wish-knew-earlier.jpg" alt="הודעת וואטסאפ אמיתית מלקוחה: וואו, הלוואי והייתי יודעת את הדברים האלה בגיל 20 באמת. וטלי עונה: לפחות את יודעת את זה בגיל 25" loading="lazy" width="742" height="475">
+  <div class="wa-caption">הודעה אמיתית, ישר מהוואטסאפ</div>
+ </div>
+</section>
+
+<!-- ===== OFFER + FORM ===== -->
+<section class="offer" id="join">
+ <div class="offer-inner">
+  <div class="section-label">// הצעד הבא</div>
+  <h2>רוצים לבדוק שהתהליך <span class="gold">מתאים לכם?</span></h2>
+  <p class="offer-lead">אל תחכו. כאן משאירים פרטים <strong>לשיחה ללא עלות</strong> לבדיקת התאמה לתוכנית ⬇️</p>
+
+  <div class="fx-jar" aria-hidden="true"><svg viewBox="0 0 118 150"><rect x="34" y="4" width="50" height="12" rx="4" fill="#9fc6a9"/><path d="M38 16 h42 v8 c14 6 24 16 24 34 v68 c0 12 -9 20 -21 20 h-48 c-12 0 -21 -8 -21 -20 v-68 c0 -18 10 -28 24 -34z" fill="rgba(230,240,233,.55)" stroke="#9fc6a9" stroke-width="2.4"/><g class="jc" style="--i:0"><ellipse cx="54.0" cy="131.0" rx="27" ry="7.5" fill="#24503a"/><ellipse cx="54.0" cy="128.0" rx="27" ry="7.5" fill="#3f7d58" stroke="#b9d8c2" stroke-width="1.6"/></g><g class="jc" style="--i:1"><ellipse cx="65.0" cy="119.5" rx="27" ry="7.5" fill="#24503a"/><ellipse cx="65.0" cy="116.5" rx="27" ry="7.5" fill="#3f7d58" stroke="#b9d8c2" stroke-width="1.6"/></g><g class="jc" style="--i:2"><ellipse cx="54.0" cy="108.0" rx="27" ry="7.5" fill="#24503a"/><ellipse cx="54.0" cy="105.0" rx="27" ry="7.5" fill="#3f7d58" stroke="#b9d8c2" stroke-width="1.6"/></g><g class="jc" style="--i:3"><ellipse cx="65.0" cy="96.5" rx="27" ry="7.5" fill="#24503a"/><ellipse cx="65.0" cy="93.5" rx="27" ry="7.5" fill="#3f7d58" stroke="#b9d8c2" stroke-width="1.6"/></g><g class="jc" style="--i:4"><ellipse cx="54.0" cy="85.0" rx="27" ry="7.5" fill="#24503a"/><ellipse cx="54.0" cy="82.0" rx="27" ry="7.5" fill="#3f7d58" stroke="#b9d8c2" stroke-width="1.6"/></g><g class="jc" style="--i:5"><ellipse cx="65.0" cy="73.5" rx="27" ry="7.5" fill="#24503a"/><ellipse cx="65.0" cy="70.5" rx="27" ry="7.5" fill="#3f7d58" stroke="#b9d8c2" stroke-width="1.6"/></g><g class="jc" style="--i:6"><ellipse cx="54.0" cy="62.0" rx="27" ry="7.5" fill="#24503a"/><ellipse cx="54.0" cy="59.0" rx="27" ry="7.5" fill="#3f7d58" stroke="#b9d8c2" stroke-width="1.6"/></g><g class="jc" style="--i:7"><ellipse cx="65.0" cy="50.5" rx="27" ry="7.5" fill="#24503a"/><ellipse cx="65.0" cy="47.5" rx="27" ry="7.5" fill="#3f7d58" stroke="#b9d8c2" stroke-width="1.6"/></g><path d="M38 16 h42 v8 c14 6 24 16 24 34 v68 c0 12 -9 20 -21 20 h-48 c-12 0 -21 -8 -21 -20 v-68 c0 -18 10 -28 24 -34z" fill="none" stroke="#9fc6a9" stroke-width="2.4"/><path d="M24 62 c0 -10 5 -17 12 -21" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".8"/></svg></div><p class="fx-jar-t" aria-hidden="true">ככה נראה כסף שנשאר אצלכם</p><div class="offer-card">
+   <!-- ⚠️ טופס אמיתי: אותו חיווט בדיוק כמו בדף ה-ravpage (form 211431, רשימה 24249 "ליווי פיננסי - מתעניינים").
+        רב מסר → Make 7620829 → Airtable + אנשי קשר + ברכת וואטסאפ. אל תשנו names/hidden.
+        fields[22092_List:24249] = ref (מקור ההקלקה), מתמלא ב-submit מ-rlRef(). -->
+   <form class="lead-form" id="join-form" action="https://safe-subscriber.responder.live/" method="post" accept-charset="utf-8" target="rm-sink">
+    <input type="hidden" name="language" value="he">
+    <input type="hidden" name="fields[22091_List:24249]" value="3aa4d3e3bd5c29661f8549adebdc4e1d65575277">
+    <input type="hidden" name="fields[22092_List:24249]" id="f-ref" value="">
+    <input type="hidden" name="form_id" value="211431">
+    <input type="hidden" name="encoding" value="utf-8">
+    <input type="hidden" name="ravxxc" value="3aa4d3e3bd5c29661f8549adebdc4e1d65575277:6521305_10001546">
+    <input type="hidden" name="ravxxc_passthrough_domain" value="">
+    <input type="hidden" name="__ravxx_url__" value="http://richlife.ravpage.co.il/service1one1">
+    <label class="sr-only" for="f-name">שם</label>
+    <input type="text" name="fields[13_Fixed]" id="f-name" placeholder="שם" maxlength="80" autocomplete="name" required>
+    <label class="sr-only" for="f-email">מייל</label>
+    <input type="email" name="fields[1_Fixed]" id="f-email" placeholder="מייל" maxlength="255" autocomplete="email" pattern="[^@\s]+@[^@\s]+\.[A-Za-z]{2,}" required>
+    <label class="sr-only" for="f-phone">טלפון נייד</label>
+    <input type="tel" name="fields[2_Fixed]" id="f-phone" placeholder="טלפון נייד" maxlength="40" autocomplete="tel" inputmode="tel" pattern="(\+?972[\- ]?|0)5[0-9][\- ]?[0-9]{3}[\- ]?[0-9]{4}" required>
+    <label class="sr-only" for="f-from">מאיפה הגעתם</label>
+    <select name="fields[66201_List:24249]" id="f-from">
+     <option value="">מאיפה הגעתי? (לא חובה)</option>
+     <option value="23939">טיקטוק</option>
+     <option value="23940">אינסטגרם - עוקבת</option>
+     <option value="23941">ממומן - פייסבוק</option>
+     <option value="28928">ממומן - אינסטגרם</option>
+     <option value="28929">ממומן - מדריך: יוצאים מהבית לשכירות</option>
+     <option value="28930">ממומן - הדרכה בלייב</option>
+     <option value="28931">הייתי בהדרכה</option>
+     <option value="28932">המלצה</option>
+     <option value="28933">מיילים</option>
+     <option value="28934">אחר</option>
+    </select>
+    <label class="consent"><input type="checkbox" name="confirm_registration" value="true" required><span>אני מאשר/ת את <a href="https://first-invest.richlife.co.il/terms/" target="_blank" rel="noopener">התקנון</a>, <a href="https://first-invest.richlife.co.il/privacy/" target="_blank" rel="noopener">מדיניות הפרטיות</a> וקבלת דיוור מטלי בנימינוב.</span></label>
+    <button type="submit" class="form-submit">כן, אני רוצה לעשות סוף סוף סדר פיננסי</button>
+   </form>
+   <iframe name="rm-sink" id="rm-sink" title="שליחת הטופס ברקע" hidden></iframe>
+  </div>
+
+ </div>
+</section>
+
+<!-- ===== ABOUT / BIO ===== -->
+<section class="light-section alt" id="about">
+ <div class="light-wrap">
+  <div class="light-eyebrow">// אם עוד לא הכרנו</div>
+  <h2 class="light-h2">היי, קוראים לי <span class="orange">טלי.</span></h2>
+  <div class="about-grid">
+   <div class="about-photo-card fadeup-ready"><img src="img/tali-portrait.jpg" alt="טלי בנימינוב, RichLife" loading="lazy"></div>
+   <div class="about-intro">
+    <p class="about-lead"><strong>כבר 3 שנים שאני מלווה זוגות ויחידים לשליטה מלאה בכסף ולצמיחה כלכלית.</strong></p>
+    <div class="about-creds"><span class="cred-ic" aria-hidden="true">🎓</span>למדתי ייעוץ כלכלי, ייעוץ משכנתאות וגם NLP Master<span class="cred-note">(כי תכל'ס, להתנהל כלכלית זה רגשי הרבה יותר מלכתוב מספרים באקסל).</span></div>
+    <p>במהלך התקופה שלי כיועצת כלכלית לימדתי חינוך פיננסי בבתי ספר מכיתה ד' עד כיתה ט', הרציתי מול צעירים בסיכון, וליוויתי רווקים, זוגות ומשפחות מגיל 19 ועד 54: מאנשים שהיו להם מינוסים וחובות, ועד אנשים עם חלומות גדולים ושאיפות להשקעות ולהכנסה פסיבית.</p>
+    <p class="about-pull">וגיליתי שהאנשים שאפשר לעזור להם הכי הרבה הם דווקא הצעירים, לפני שהם מתחתנים, מביאים ילדים, מתחייבים למשכנתא, מטרנה ומעון.</p>
+   </div>
+  </div>
+
+  <h3 class="bio-tl-title">איך הגעתי לכאן</h3>
+  <ol class="bio-tl">
+   <li class="fadeup-ready"><div class="tl-when">הבית שגדלתי בו</div><p>נולדתי לבית של מחסור וחרדה כלכלית, לעולים חדשים שנאבקו לסגור חודש כשהתחילו מאפס במדינה חדשה, והאמונות האלה ליוו אותי שנים!</p></li>
+   <li class="fadeup-ready"><div class="tl-when">הצבא</div><p>בעקבות משבר משפחתי בזמן הצבא כבר הבנתי שאף אחד לא ידאג לי, והתחלתי לחסוך 50% מהשכר עוד לפני שהבנתי בכלל מה זה השקעות.</p></li>
+   <li class="fadeup-ready"><div class="tl-when">בגיל צעיר</div><p>בגיל צעיר איבדתי גם את אבא וגם את אחי (ואם עלה לכם בראש ירושה, לא, לא הייתה... אנשים בוגרים שאני יכולה לסמוך עליהם? גם לא). זאת הייתה תקופה שבה החיים לימדו אותי שאי אפשר לבנות עתיד על "יהיה בסדר", ואני חייבת לייצר אותו.</p></li>
+   <li class="fadeup-ready"><div class="tl-when">דרור</div><p>עם דרור, שאז היה בן הזוג שלי והיום בעלי, התחלנו לבנות את העתיד שלנו דרך מטרה משותפת וברורה: <strong>אנחנו רוצים לצאת לחופש כלכלי!</strong></p><details class="tl-more"><summary>לקרוא את הסיפור על הדייט 💬</summary><p class="tl-aside">(אני זוכרת דייט שבו ישבנו וחישבנו מה הסכום שאנחנו צריכים להגיע אליו כדי להגשים את המטרה הזאת בגיל יחסית צעיר, והבנו שאנחנו חייבים לפעול אחרת ממה שהסביבה שלנו פועלת, בצורה קיצונית! אז הגענו למספר הזה, הבנו מה המטרה והתחלנו לרוץ על זה: יצרנו חיסכון אגרסיבי שלא משנה מה קורה לא נוגעים בו, לקחנו מינופים חכמים והשקענו במקומות לא טריוויאליים.)</p></details>
+    <div class="tl-photos"><figure><img src="img/life/trip-lake.jpg" alt="טלי ודרור ליד אגם" loading="lazy"></figure></div><div class="tl-cap">טלי ודרור</div>
+   </li>
+   <li class="fadeup-ready"><div class="tl-when">2021 · בת 22.5</div><p>נכנסנו לעסקת הנדל"ן הראשונה שלנו ב-2021, כשהייתי בת 22.5, ולמדנו להתקדם כלכלית וגם ליהנות מהחיים, כי הבנו שזה הולך לקחת תהליך של כמה שנים (אין מה לעשות, אם אין לכם ירושה, מזל בלוטו או רצון לגנוב ולרמות, זאת הדרך).</p>
+    <div class="tl-photos"><figure><img src="img/life/sign-1.jpg" alt="טלי במדים ודרור חותמים על הסכם השקעת נדל"ן" loading="lazy"></figure><figure><img src="img/life/sign-2.jpg" alt="טלי ודרור מחזיקים הסכם חתום" loading="lazy"></figure><figure><img src="img/life/sign-3.jpg" alt="טלי ודרור חותמים על הסכם" loading="lazy"></figure></div><div class="tl-cap">רגעים אמיתיים: חתימות על עסקאות הנדל"ן שלנו</div>
+   </li>
+   <li class="fadeup-ready tl-now"><div class="tl-when">היום · בת 28</div>
+    <div class="now-stats">
+     <div class="ns"><span class="ns-pre">מעל</span><b>1.8M ₪</b><span>שווי הנכסים</span></div>
+     <div class="ns"><b>3</b><span>השקעות נדל"ן בארץ</span></div>
+     <div class="ns"><b>2</b><span>השקעות נדל"ן בחו"ל</span></div>
+     <div class="ns"><b>📈</b><span>תיק השקעות בשוק ההון</span></div>
+    </div>
+    <p><strong>וכל זה בזמן שאנחנו טסים ומטיילים בעולם. בלי ירושה ובלי לזכות בלוטו, רק מהתנהלות כלכלית נכונה והשקעות.</strong></p>
+   
+    <div class="tl-photos trips" tabindex="0" aria-label="תמונות מטיולים, אפשר לגלול לצדדים"><figure><img src="img/life/tml-selfie.jpg" alt="טלי ודרור בסלפי בפסטיבל טומורולנד בבלגיה" loading="lazy"><figcaption>טומורולנד 2025</figcaption></figure><figure><img src="img/life/thai-swing.jpg" alt="טלי על נדנדה בחוף טרופי בתאילנד" loading="lazy"><figcaption>תאילנד 2025</figcaption></figure><figure><img src="img/life/swiss-lake.jpg" alt="טלי ודרור מחובקים מול אגם והרים בשווייץ" loading="lazy"><figcaption>שווייץ 2024</figcaption></figure><figure><img src="img/life/amsterdam-canal.jpg" alt="טלי ודרור על גשר מעל תעלה באמסטרדם" loading="lazy"><figcaption>אמסטרדם 2023</figcaption></figure><figure><img src="img/life/italy-car.jpg" alt="טלי ודרור ליד מכונית רטרו מול חוף אמלפי באיטליה" loading="lazy"><figcaption>איטליה 2022</figcaption></figure><figure><img src="img/life/rhodes-sunset.jpg" alt="טלי ודרור מחובקים במרפסת מול שקיעה ברודוס" loading="lazy"><figcaption>רודוס 2021</figcaption></figure><figure><img src="img/life/tml-sunset.jpg" alt="טלי ודרור מחובקים בשקיעה בטומורולנד" loading="lazy"><figcaption>טומורולנד 2025</figcaption></figure></div><div class="tl-cap">והחיים שהתנהלות נכונה מאפשרת</div>
+   </li>
+  </ol>
+  <div class="sw-bio-more"><button type="button" class="sw-more" id="sw-bio-btn" aria-expanded="false">לקרוא את כל הסיפור</button></div>
+  <p class="about-close">ואת כל מה שלמדתי על בשרי, את השינוי מתודעת הישרדות לביטחון ומתסכול לצמיחה, אני מלמדת היום אחרים. כדי שגם אתם תדעו איך כסף עובד, איך מייצרים יציבות, ואיך בונים עתיד כלכלי שלא תלוי בממשלה, בבוס, בירושה, במזל או בזכייה ב"מחיר למשתכן".</p>
+  <div class="about-sign">טלי, RichLife</div>
+
+  <div class="about-cta"><a class="cta-primary" href="#join">אני רוצה לשנות את המציאות הפיננסית שלי</a></div>
+ </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="light-section white" id="faq">
+ <div class="light-wrap narrow">
+  <div class="light-eyebrow">// אולי שאלתם את עצמכם</div>
+  <h2 class="light-h2">מה שכולם <span class="orange">שואלים.</span></h2>
+  <div class="faq-wrap">
+   <details class="faq-item">
+    <summary>ומה אם אני לא מרוויח/ה מספיק? אפשר לחסוך מכל סכום? <span class="faq-q-icon">+</span></summary>
+    <div class="faq-a">חיסכון זה לא קשור לכמה אתם מכניסים, אלא להחלטה.<br>בעיניי כן, אפשר לחסוך מכל סכום (כמובן בהתאם לסיטואציה).<br>כשהייתי לוחמת בצבא וגרתי עם ההורים, חסכתי 1,000 ₪ בחודש מתוך משכורת של 1,800 ₪, כי הייתה לי מטרה מול העיניים (לטוס לדרום אמריקה).<br><br>הייתי אומרת ככה:<br>גרים עם ההורים? מסכום של 5,000 ₪ בקלות אפשר לחסוך לפחות 2,000 ₪.<br>גרים מחוץ לבית של ההורים? מסכום של 10,000 ₪ אפשר לחסוך, ואולי פחות אם גרים עם שותפים.<br>זוג שגר מחוץ לבית של ההורים? מסכום של 16,000 ₪ כזוג אפשר לחסוך.<br>זוג עם ילד? כבר צריך להרוויח 22,000 ₪ כדי להצליח לחסוך.</div>
+   </details>
+   <details class="faq-item">
+    <summary>איך אני יכול/ה להיות בטוח/ה שזה יעבוד לי? <span class="faq-q-icon">+</span></summary>
+    <div class="faq-a">יש סיבה שהתהליך הוא תהליך אישי ומותאם להתקדמות שלכם.<br>כחלק מהעבודה על המספרים הטכניים, אנחנו עובדים על החלק המנטלי: על האמונות סביב כסף שגדלנו עליהן בבית, ושמשפיעות על קבלת ההחלטות שלכם.<br>אתם ממש עוברים תהליך אימוני סביב הדבר המפחיד הזה שקוראים לו *כסף* (כן כן, אני מאמנת NLP מוסמכת, ואני מכניסה הרבה ניואנסים אימוניים לתהליך שלנו).<br>כל עוד אתם רתומים לתהליך, לוקחים אותו ברצינות ומשתפים בהתקדמות ובמשימות, אין שום סיבה שלא תצליחו.</div>
+   </details>
+   <details class="faq-item">
+    <summary>לא בא לי להתקמצן על עצמי. אפשר עדיין לחסוך? <span class="faq-q-icon">+</span></summary>
+    <div class="faq-a">חד משמעית. המטרה היא לא להתקמצן על עצמנו בשביל לחסוך, אלא לייצר ניהול הרמוני של הכסף, שבו גם תוכלו ליהנות וגם תוכלו לדאוג לעתיד.<br>ב-5 השנים שבהן צברנו נכסים טסנו לאיטליה, שווייץ, רודוס, תאילנד ועוד. אתם תבחרו על מה חשוב לכם להוציא את הכסף.</div>
+   </details>
+   <details class="faq-item">
+    <summary>איך נשלם על התהליך אם אין לנו יכולת לחסוך? אולי נחכה שיהיה לנו כסף? <span class="faq-q-icon">+</span></summary>
+    <div class="faq-a">זו קצת שאלה של ביצה ותרנגולת...<br>זה בדיוק כמו להגיד "כשאהיה בכושר, אתחיל ללכת לחדר כושר", או "אחכה לפרי לפני שאשתול את הזרע של העץ".<br>הבעיה היא שזה לא עובד ככה.<br>אם תחכו שיהיה לכם כסף כדי להתחיל, תישארו באותו מצב, כי בלי סדר ושיטה, כסף לא "מופיע מעצמו".<br>הליווי הוא הזרע שמתחיל את הגדילה: הוא מסדר את ההוצאות, מפנה מקום בחודש, ובדרך כלל כבר בחודש-חודשיים הראשונים מתפנה סכום שלא ראיתם קודם.<br>והוא זה שמממן את התהליך עצמו: אנחנו מכניסים את התשלום לתקציב, ואחר כך גם אתם תראו שאתם מצליחים לחסוך את הסכום הזה ולהשקיע אותו בעתיד שלכם.<br><strong>אתם לא צריכים עוד כסף כדי להתחיל תהליך. אתם מתחילים תהליך כדי שתהיה לכם סוף סוף יכולת חיסכון ואופק כלכלי ברור.</strong></div>
+   </details>
+   <details class="faq-item">
+    <summary>מה אם אני לא מבין/ה כלום בפיננסים? <span class="faq-q-icon">+</span></summary>
+    <div class="faq-a">הכל בסדר, אתם לא צריכים. אני מסבירה הכל בשפה פשוטה וברורה (אפילו לימדתי ילדים ביסודי ובתיכון, אז אם הם הבינו אותי, תאמינו לי שגם אתם).</div>
+   </details>
+   <details class="faq-item">
+    <summary>אפשר לבוא בזוג? <span class="faq-q-icon">+</span></summary>
+    <div class="faq-a">כן, ואפילו מומלץ! לבנות עתיד ביחד כשהבסיס טוב ובנוי נכון זה הסוד לשותפות אמיתית.<br>אתם בונים כאן מערכת כלכלית משותפת (חוץ מזה, אתם מקבלים בונוס: איך לתקשר בזוגיות על כסף).</div>
+   </details>
+   <details class="faq-item">
+    <summary>את לא מוכרת חלומות? <span class="faq-q-icon">+</span></summary>
+    <div class="faq-a">הפגישה הראשונה היא ללא התחייבות להמשך תהליך, ובסופה נבין מהו המצב הכלכלי שלכם כרגע ומה המטרות שלכם.<br>בתום הפגישה תבינו איך מגיעים לכל החלומות האלה, ומה זה דורש מכם.<br>חלומות הם בעצם תוכנית עבודה.<br>בסוף הפגישה תבינו אם אתם רוצים ללכת על החלום הזה, או אולי לשנות אותו קצת בהתאם לאורח החיים שלכם.<br><strong>הכל אפשרי עם תכנון נכון.</strong></div>
+   </details>
+  </div>
+ </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+ <span class="footer-mark">RichLife</span>
+ <div class="footer-meta">טלי בנימינוב · ליווי פיננסי אישי, חיסכון והשקעות<br>RichLife · כל הזכויות שמורות</div>
+ <div class="footer-links"><a href="accessibility/">הצהרת נגישות</a> · <a href="https://first-invest.richlife.co.il/terms/" target="_blank" rel="noopener">תקנון</a> · <a href="https://first-invest.richlife.co.il/privacy/" target="_blank" rel="noopener">מדיניות פרטיות</a></div>
+</footer>
+
+<!-- ===== STICKY CTA (בלי מחיר) ===== -->
+<div class="sticky-cta">
+ <a href="#join">אני רוצה לבדוק אם זה מתאים לי</a>
+</div>
+
+<div class="imodal" id="imodal" hidden role="dialog" aria-modal="true" aria-label="הודעה מלקוחה">
+ <img id="imimg" alt="">
+ <div class="ibar" dir="ltr">
+  <button type="button" id="imnext" aria-label="ההודעה הבאה">←</button>
+  <span id="impos" dir="rtl"></span>
+  <button type="button" id="imclose" aria-label="סגירה">×</button>
+  <button type="button" id="imprev" aria-label="ההודעה הקודמת">→</button>
+ </div>
+</div>
+<div class="vmodal" id="vmodal" hidden role="dialog" aria-modal="true" aria-label="סרטון המלצה">
+ <button type="button" class="vclose" aria-label="סגירה">×</button>
+ <div class="vbox"></div>
+</div>
+<script>
+(function(){
+  function rowNav(row, prev, next){
+    function step(){ return row.clientWidth * 0.8; }
+    prev.addEventListener("click", function(){ row.scrollBy({left: step(), behavior: "smooth"}); });
+    next.addEventListener("click", function(){ row.scrollBy({left: -step(), behavior: "smooth"}); });
+    function upd(){ var x = Math.abs(row.scrollLeft), max = row.scrollWidth - row.clientWidth; prev.disabled = x < 4; next.disabled = x > max - 4; }
+    row.addEventListener("scroll", upd, {passive: true}); window.addEventListener("resize", upd); upd();
+  }
+  /* written */
+  var wr = document.getElementById("wr"), cards = Array.prototype.slice.call(wr.querySelectorAll(".wcard")),
+      m = document.getElementById("imodal"), img = document.getElementById("imimg"), pos = document.getElementById("impos"), cur = 0, lastW = null;
+  function show(i){ cur = (i + cards.length) % cards.length; var s = cards[cur].querySelector("img"); img.src = s.src; img.alt = s.alt; pos.textContent = (cur + 1) + " מתוך " + cards.length; }
+  function openW(i, from){ lastW = from; show(i); m.hidden = false; document.body.style.overflow = "hidden"; document.getElementById("imclose").focus(); }
+  function closeW(){ m.hidden = true; document.body.style.overflow = ""; if (lastW) lastW.focus(); }
+  wr.addEventListener("click", function(e){ var c = e.target.closest(".wcard"); if (c) openW(+c.dataset.i, c); });
+  document.getElementById("imclose").addEventListener("click", closeW);
+  document.getElementById("imnext").addEventListener("click", function(){ show(cur + 1); });
+  document.getElementById("imprev").addEventListener("click", function(){ show(cur - 1); });
+  m.addEventListener("click", function(e){ if (e.target === m) closeW(); });
+  document.addEventListener("keydown", function(e){ if (m.hidden) return; if (e.key === "Escape") closeW(); else if (e.key === "ArrowLeft") show(cur + 1); else if (e.key === "ArrowRight") show(cur - 1); });
+  rowNav(wr, document.getElementById("wr-prev"), document.getElementById("wr-next"));
+  /* videos */
+  var row = document.getElementById("tst"), modal = document.getElementById("vmodal"), box = modal.querySelector(".vbox"), closeBtn = modal.querySelector(".vclose"), lastV = null;
+  function openV(id, from){
+    lastV = from;
+    box.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&playsinline=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" title="סרטון המלצה"></iframe>';
+    modal.hidden = false; document.body.style.overflow = "hidden"; closeBtn.focus();
+  }
+  function closeV(){ box.innerHTML = ""; modal.hidden = true; document.body.style.overflow = ""; if (lastV) lastV.focus(); }
+  row.addEventListener("click", function(e){ var a = e.target.closest(".vid"); if (!a) return; e.preventDefault(); openV(a.dataset.id, a); });
+  closeBtn.addEventListener("click", closeV);
+  modal.addEventListener("click", function(e){ if (e.target === modal) closeV(); });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape" && !modal.hidden) closeV(); });
+  rowNav(row, document.getElementById("vid-prev"), document.getElementById("vid-next"));
+})();
+</script>
+
+<script>
+/* ===== 1. SCROLL PROGRESS BAR ===== */
+(function() {
+ const bar = document.getElementById('scroll-progress');
+ function updateBar() {
+  const scrollTop = window.scrollY || document.documentElement.scrollTop;
+  const docH = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+  const pct = docH > 0 ? (scrollTop / docH) * 100 : 0;
+  bar.style.width = pct + '%';
+ }
+ window.addEventListener('scroll', updateBar, { passive: true });
+ updateBar();
+})();
+
+/* ===== 2. TYPEWRITER on .sub-promise ===== */
+(function() {
+ const el = document.getElementById('sub-promise-el');
+ if (!el) return;
+ const fullHTML = 'תוכנית <span class="warm">SWITCH</span>: ליווי פיננסי אישי 1:1,<br>שבו <strong>מתייעלים, חוסכים, בונים רשת ביטחון ומשקיעים</strong>,<br>גם בלי לוותר על הנאות החיים';
+
+ function tokenize(html) {
+  const tokens = []; let i = 0;
+  while (i < html.length) {
+   if (html[i] === '<') {
+    let j = html.indexOf('>', i);
+    if (j === -1) j = html.length - 1;
+    tokens.push({ type: 'tag', value: html.slice(i, j + 1) });
+    i = j + 1;
+   } else {
+    let j = html.indexOf('<', i);
+    if (j === -1) j = html.length;
+    tokens.push({ type: 'text', value: html.slice(i, j) });
+    i = j;
+   }
+  }
+  return tokens;
+ }
+
+ const tokens = tokenize(fullHTML);
+ let rendered = '', tokenIdx = 0, charIdx = 0, cursorEl = null;
+
+ function renderCursor() {
+  if (cursorEl) cursorEl.remove();
+  cursorEl = document.createElement('span');
+  cursorEl.className = 'tw-cursor';
+  cursorEl.style.height = '1em';
+  el.appendChild(cursorEl);
+ }
+
+ function step() {
+  if (tokenIdx >= tokens.length) {
+   setTimeout(() => { if (cursorEl) cursorEl.remove(); }, 1500);
+   return;
+  }
+  const tok = tokens[tokenIdx];
+  if (tok.type === 'tag') {
+   rendered += tok.value;
+   tokenIdx++; charIdx = 0;
+   el.innerHTML = rendered; renderCursor();
+   setTimeout(step, 8);
+  } else {
+   if (charIdx < tok.value.length) {
+    rendered += tok.value[charIdx];
+    charIdx++;
+    el.innerHTML = rendered; renderCursor();
+    setTimeout(step, 22);
+   } else {
+    tokenIdx++; charIdx = 0;
+    setTimeout(step, 8);
+   }
+  }
+ }
+
+ setTimeout(step, 1200);
+})();
+
+/* ===== 3. SCROLL WORD HIGHLIGHT in .story paragraphs ===== */
+(function() {
+ const storySection = document.getElementById('story-section');
+ if (!storySection) return;
+ const paragraphs = storySection.querySelectorAll('p');
+ paragraphs.forEach(p => {
+  function wrapTextNode(textNode) {
+   const words = textNode.textContent.split(/(\s+)/);
+   const frag = document.createDocumentFragment();
+   words.forEach(part => {
+    if (/^\s+$/.test(part) || part === '') {
+     frag.appendChild(document.createTextNode(part));
+    } else {
+     const span = document.createElement('span');
+     span.className = 'hl-word';
+     span.textContent = part;
+     frag.appendChild(span);
+    }
+   });
+   textNode.parentNode.replaceChild(frag, textNode);
+  }
+  function wrapNode(node) {
+   if (node.nodeType === Node.TEXT_NODE) {
+    if (node.textContent.trim()) wrapTextNode(node);
+   } else if (node.nodeType === Node.ELEMENT_NODE && node.tagName !== 'STRONG' && node.tagName !== 'EM' && !node.classList.contains('neg')) {
+    Array.from(node.childNodes).forEach(child => wrapNode(child));
+   }
+  }
+  wrapNode(p);
+ });
+
+ const allWords = Array.from(storySection.querySelectorAll('.hl-word'));
+ function updateHighlight() {
+  const vh = window.innerHeight;
+  allWords.forEach(span => {
+   const rect = span.getBoundingClientRect();
+   const center = rect.top + rect.height / 2;
+   if (center < vh * 0.82) span.classList.add('lit');
+   else span.classList.remove('lit');
+  });
+ }
+ window.addEventListener('scroll', updateHighlight, { passive: true });
+ updateHighlight();
+})();
+
+/* ===== 4. JOURNEY - קו התקדמות + הדלקת שלבים בגלילה ===== */
+(function initJourney() {
+ const track = document.getElementById('journey-track');
+ const fill = document.getElementById('journey-fill');
+ if (!track || !fill) return;
+ const steps = Array.from(document.querySelectorAll('.j-step'));
+ function upd() {
+  const r = track.getBoundingClientRect();
+  const vh = window.innerHeight;
+  const passed = Math.min(Math.max(vh * 0.72 - r.top, 0), r.height);
+  fill.style.height = passed + 'px';
+  steps.forEach(function(s) {
+   const sr = s.getBoundingClientRect();
+   if (sr.top + 60 < vh * 0.72) s.classList.add('lit');
+   else s.classList.remove('lit');
+  });
+ }
+ window.addEventListener('scroll', upd, { passive: true });
+ window.addEventListener('resize', upd);
+ upd();
+})();
+
+/* ===== 4.5 COUNT-UP על פס המספרים (מה כולל הקורס) ===== */
+(function initCountUp() {
+ const wrap = document.querySelector('.mini-stats');
+ if (!wrap || !('IntersectionObserver' in window)) return;
+ let triggered = false;
+ function easeOutCubic(t) { return 1 - Math.pow(1 - t, 3); }
+ function animateCount(el, target, duration) {
+  let start = null;
+  function step(ts) {
+   if (!start) start = ts;
+   const p = Math.min((ts - start) / duration, 1);
+   el.textContent = Math.round(easeOutCubic(p) * target);
+   if (p < 1) requestAnimationFrame(step); else el.textContent = target;
+  }
+  requestAnimationFrame(step);
+ }
+ const obs = new IntersectionObserver(function(entries) {
+  entries.forEach(function(entry) {
+   if (entry.isIntersecting && !triggered) {
+    triggered = true; obs.disconnect();
+    wrap.querySelectorAll('.ms-num').forEach(function(numEl) {
+     const target = parseInt(numEl.getAttribute('data-target'), 10);
+     const countEl = numEl.querySelector('.ms-countup');
+     if (countEl && !isNaN(target)) animateCount(countEl, target, 1300);
+    });
+   }
+  });
+ }, { threshold: 0.3 });
+ obs.observe(wrap);
+})();
+
+/* ===== 5. FADEUP STAGGER ===== */
+(function initFadeUp() {
+ if (!('IntersectionObserver' in window)) {
+  document.querySelectorAll('.fadeup-ready').forEach(function(el) {
+   el.style.opacity = '1'; el.style.transform = 'none';
+  });
+  return;
+ }
+ const obs = new IntersectionObserver(function(entries, o) {
+  entries.forEach(function(entry) {
+   if (entry.isIntersecting) {
+    const el = entry.target;
+    el.style.animationDelay = el.style.getPropertyValue('--delay') || '0s';
+    el.classList.add('fadeup-done');
+    o.unobserve(el);
+   }
+  });
+ }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+ document.querySelectorAll('.fadeup-ready').forEach(function(el) { obs.observe(el); });
+})();
+
+/* ===== 6. CURSOR GLOW (סקשנים כהים בלבד) ===== */
+(function initCursorGlow() {
+ const glow = document.getElementById('cursor-glow');
+ if (!glow) return;
+ const darkSelectors = ['.bonuses', '.offer', '.site-footer'];
+ const darkEls = darkSelectors.map(s => document.querySelector(s)).filter(Boolean);
+ let gx = 0, gy = 0, tx = 0, ty = 0, active = false, rafId = null;
+ function isOverDark(x, y) {
+  return darkEls.some(function(el) {
+   const r = el.getBoundingClientRect();
+   return x >= r.left && x <= r.right && y >= r.top && y <= r.bottom;
+  });
+ }
+ function lerp() {
+  gx += (tx - gx) * 0.12; gy += (ty - gy) * 0.12;
+  glow.style.left = gx + 'px'; glow.style.top = gy + 'px';
+  rafId = requestAnimationFrame(lerp);
+ }
+ document.addEventListener('mousemove', function(e) {
+  tx = e.clientX; ty = e.clientY;
+  const over = isOverDark(e.clientX, e.clientY);
+  if (over && !active) {
+   active = true;
+   glow.classList.add('visible');
+   gx = tx; gy = ty;
+   glow.style.left = gx + 'px'; glow.style.top = gy + 'px';
+   if (!rafId) rafId = requestAnimationFrame(lerp);
+  } else if (!over && active) {
+   active = false;
+   glow.classList.remove('visible');
+   if (rafId) { cancelAnimationFrame(rafId); rafId = null; }
+  }
+ });
+})();
+
+/* ===== 7. 3D TILT ===== */
+(function initTilt() {
+ if (window.matchMedia('(hover: none)').matches) return;
+ const MAX_TILT = 5, PERSP = 900;
+ document.querySelectorAll('.j-card, .bonus-card, .does-card').forEach(function(card) {
+  card.addEventListener('mousemove', function(e) {
+   const r = card.getBoundingClientRect();
+   const nx = ((e.clientX - r.left) / r.width - 0.5) * 2;
+   const ny = ((e.clientY - r.top) / r.height - 0.5) * 2;
+   card.style.transform = 'perspective(' + PERSP + 'px) rotateX(' + (-ny * MAX_TILT) + 'deg) rotateY(' + (nx * MAX_TILT) + 'deg) translateY(-4px)';
+  });
+  card.addEventListener('mouseleave', function() {
+   card.style.transform = '';
+  });
+ });
+})();
+
+/* ===== 9. מקור ההקלקה (rl_ref) - docs/modules/lead-source-ref.md ===== */
+(function(){
+  var K='rl_ref', DAYS=30, clean=function(v){return String(v||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,60);};
+  function detect(){
+    var ua=navigator.userAgent||'', r=document.referrer||'';
+    if(/Instagram/i.test(ua)) return 'instagram';
+    if(/musical_ly|BytedanceWebview|TikTok/i.test(ua)) return 'tiktok';
+    if(/FBAN|FBAV|FB_IAB/i.test(ua)) return 'facebook';
+    if(/instagram\.com/i.test(r)) return 'instagram';
+    if(/(^|\.|\/)(facebook\.com|fb\.)/i.test(r)) return 'facebook';
+    if(/tiktok\.com/i.test(r)) return 'tiktok';
+    if(/google\./i.test(r)) return 'google';
+    return '';
+  }
+  try{
+    var q=new URLSearchParams(location.search), v=clean(q.get('ref')||q.get('utm_source'));
+    var sameSite=document.referrer && document.referrer.indexOf(location.hostname)>-1;
+    if(!v && !sameSite) v=detect();
+    if(v){ localStorage.setItem(K, JSON.stringify({v:v,t:Date.now()})); }
+  }catch(e){}
+  window.rlRef=function(){
+    try{ var s=JSON.parse(localStorage.getItem(K)||'null');
+      if(s && s.v && (Date.now()-s.t) < DAYS*864e5) return s.v; }catch(e){}
+    try{ return clean(new URLSearchParams(location.search).get('ref')) || detect() || 'direct'; }catch(e){ return 'direct'; }
+  };
+})();
+
+/* ===== 9.5 הכפתור הצף נעלם כשהטופס על המסך (שלא יכסה אותו) ===== */
+(function(){
+ var bar = document.querySelector('.sticky-cta'), join = document.getElementById('join');
+ if (!bar || !join || !('IntersectionObserver' in window)) return;
+ var seen = {};
+ var io = new IntersectionObserver(function(es){ es.forEach(function(e){ seen[e.target.id || 'hero'] = e.isIntersecting; }); bar.classList.toggle('away', !!(seen.join || seen.hero)); }, { threshold: 0.15 });
+ io.observe(join);
+ var heroCta = document.querySelector('.hero .cta-group'); if (heroCta) io.observe(heroCta);
+})();
+
+/* ===== 10. FORM - שליחה לרב מסר (רשימה 24249, טופס 211431), כמו בדף ה-ravpage ===== */
+(function initForm() {
+ const form = document.getElementById('join-form');
+ if (!form) return;
+ const ref = document.getElementById('f-ref');
+ if (ref && window.rlRef) ref.value = rlRef();
+ const messages = {
+  'f-name': 'רגע, איך קוראים לך? 🙂',
+  'f-email': 'כתובת המייל לא נראית תקינה, שווה לבדוק אותה שוב',
+  'f-phone': 'המספר לא נראה כמו נייד ישראלי, צריך מספר שמתחיל ב-05'
+ };
+ form.querySelectorAll('input').forEach(function(inp) {
+  inp.addEventListener('invalid', function() {
+   if (inp.type === 'checkbox') { inp.setCustomValidity('צריך לאשר את התקנון כדי להמשיך'); return; }
+   if (messages[inp.id]) inp.setCustomValidity(inp.value ? messages[inp.id] : (inp.id === 'f-name' ? messages[inp.id] : 'השדה הזה חובה'));
+  });
+  inp.addEventListener('input', function() { inp.setCustomValidity(''); });
+  if (inp.type === 'checkbox') inp.addEventListener('change', function() { inp.setCustomValidity(''); });
+ });
+ form.addEventListener('submit', function() {
+  if (ref && window.rlRef) ref.value = rlRef();
+  if (typeof fbq === 'function') { try { fbq('track', 'Lead'); } catch (e) {} }
+  const btn = form.querySelector('.form-submit');
+  if (btn) { btn.disabled = true; btn.textContent = 'רק רגע, שולחים...'; }
+  try { var fn = (document.getElementById('f-name').value || '').trim().split(/\s+/)[0].slice(0, 20); if (fn) sessionStorage.setItem('rl_lead_first', fn); } catch (e) {}
+  /* הטופס נשלח לרב מסר בתוך iframe מוסתר; כשהשליחה חוזרת - עוברים לדף התודה עם היומן */
+  var sink = document.getElementById('rm-sink'), went = false;
+  function go() { if (went) return; went = true; location.href = 'thank-you/'; }
+  if (sink) sink.addEventListener('load', function() { setTimeout(go, 300); }, { once: true });
+  setTimeout(go, 7000);
+ });
+})();
+
+</script>
+
+<!-- ═══ רכיב נגישות RichLife - מוטמע בשני הדפים (מכר + תודה). עצמאי, בלי תלות חיצונית. ═══ -->
+<style>
+/* כפתור + תפריט נגישות */
+#a11y-btn { position: fixed; bottom: 20px; left: 16px; z-index: 998; width: 48px; height: 48px; border-radius: 50%; border: 2px solid #fff; background: #3e5448; color: #fff; font-size: 24px; line-height: 1; cursor: pointer; box-shadow: 0 6px 20px rgba(0,0,0,.3); display: flex; align-items: center; justify-content: center; }
+#a11y-btn:focus-visible { outline: 3px solid #c1553f; outline-offset: 2px; }
+#a11y-menu { position: fixed; bottom: 78px; left: 16px; z-index: 998; width: 250px; background: #fff; border: 1px solid #d3e0df; border-radius: 16px; box-shadow: 0 20px 50px rgba(0,0,0,.25); padding: 14px; display: none; font-family: 'Heebo', Arial, sans-serif; }
+#a11y-menu.open { display: block; }
+#a11y-menu h3 { font-size: 15px; font-weight: 800; color: #1e2b25; margin: 0 0 10px; text-align: right; }
+#a11y-menu button.a11y-opt { display: block; width: 100%; text-align: right; background: #eef4ef; border: 1px solid #d3e0df; border-radius: 10px; padding: 9px 12px; margin-bottom: 6px; font-family: inherit; font-size: 13.5px; font-weight: 600; color: #1e2b25; cursor: pointer; }
+#a11y-menu button.a11y-opt[aria-pressed="true"] { background: #3e5448; color: #fff; border-color: #3e5448; }
+#a11y-menu button.a11y-opt:focus-visible { outline: 3px solid #c1553f; }
+#a11y-menu .a11y-link { display: block; text-align: center; font-size: 12.5px; color: #3e5448; margin-top: 8px; }
+@media (max-width: 880px) { #a11y-btn { bottom: 96px; } #a11y-menu { bottom: 152px; } }
+/* מצבי נגישות */
+html.a11y-bigtext body { zoom: 1.18; }
+html.a11y-bigtext2 body { zoom: 1.35; }
+html.a11y-contrast, html.a11y-contrast img { filter: invert(1) hue-rotate(180deg); }
+html.a11y-contrast img, html.a11y-contrast video { filter: invert(1) hue-rotate(180deg); }
+html.a11y-gray { filter: grayscale(1); }
+html.a11y-links a { text-decoration: underline !important; box-shadow: 0 0 0 2px #c1553f !important; }
+html.a11y-font body, html.a11y-font body * { font-family: Arial, Helvetica, sans-serif !important; }
+html.a11y-noanim *, html.a11y-noanim *::before, html.a11y-noanim *::after { animation: none !important; transition: none !important; }
+html.a11y-cursor, html.a11y-cursor * { cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"><path fill="black" stroke="white" stroke-width="1.2" d="M5 2l14 12h-8l-2 8z"/></svg>') 4 2, auto !important; }
+/* כיבוד העדפת מערכת להפחתת תנועה */
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+</style>
+<button id="a11y-btn" aria-label="תפריט נגישות" aria-expanded="false" title="נגישות">&#9855;</button>
+<div id="a11y-menu" role="dialog" aria-label="אפשרויות נגישות">
+ <h3>נגישות</h3>
+ <button class="a11y-opt" data-cls="a11y-bigtext" aria-pressed="false">הגדלת טקסט</button>
+ <button class="a11y-opt" data-cls="a11y-bigtext2" aria-pressed="false">הגדלת טקסט נוספת</button>
+ <button class="a11y-opt" data-cls="a11y-contrast" aria-pressed="false">ניגודיות כהה</button>
+ <button class="a11y-opt" data-cls="a11y-gray" aria-pressed="false">גווני אפור</button>
+ <button class="a11y-opt" data-cls="a11y-links" aria-pressed="false">הדגשת קישורים</button>
+ <button class="a11y-opt" data-cls="a11y-font" aria-pressed="false">פונט קריא</button>
+ <button class="a11y-opt" data-cls="a11y-noanim" aria-pressed="false">עצירת אנימציות</button>
+ <button class="a11y-opt" data-cls="a11y-cursor" aria-pressed="false">סמן גדול</button>
+ <button class="a11y-opt" id="a11y-reset">איפוס נגישות</button>
+ <a class="a11y-link" href="accessibility/">הצהרת נגישות</a>
+</div>
+<script>
+(function(){
+ var KEY = 'richlife-a11y';
+ var root = document.documentElement;
+ var btn = document.getElementById('a11y-btn');
+ var menu = document.getElementById('a11y-menu');
+ var opts = menu.querySelectorAll('.a11y-opt[data-cls]');
+ function load(){ try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch(e){ return []; } }
+ function save(list){ try { localStorage.setItem(KEY, JSON.stringify(list)); } catch(e){} }
+ function apply(){
+  var on = load();
+  opts.forEach(function(o){
+   var c = o.getAttribute('data-cls'), active = on.indexOf(c) > -1;
+   root.classList.toggle(c, active);
+   o.setAttribute('aria-pressed', active ? 'true' : 'false');
+  });
+ }
+ btn.addEventListener('click', function(){
+  var open = menu.classList.toggle('open');
+  btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  if (open) menu.querySelector('.a11y-opt').focus();
+ });
+ document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && menu.classList.contains('open')) { menu.classList.remove('open'); btn.setAttribute('aria-expanded','false'); btn.focus(); } });
+ opts.forEach(function(o){
+  o.addEventListener('click', function(){
+   var c = o.getAttribute('data-cls'), on = load(), i = on.indexOf(c);
+   if (i > -1) on.splice(i, 1); else on.push(c);
+   if (c === 'a11y-bigtext') { var j = on.indexOf('a11y-bigtext2'); if (j > -1 && i === -1) on.splice(j, 1); }
+   if (c === 'a11y-bigtext2') { var k = on.indexOf('a11y-bigtext'); if (k > -1 && i === -1) on.splice(k, 1); }
+   save(on); apply();
+  });
+ });
+ document.getElementById('a11y-reset').addEventListener('click', function(){ save([]); apply(); });
+ apply();
+})();
+</script>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="תמונה מוגדלת"><button type="button" id="lb-x" aria-label="סגירה">×</button><img id="lb-img" alt=""></div>
+<script>
+(function(){
+ var lb=document.getElementById('lb'), im=document.getElementById('lb-img'), x=document.getElementById('lb-x'), back=null;
+ function close(){ lb.hidden=true; document.body.style.overflow=''; if(back) back.focus(); }
+ document.querySelectorAll('.zoom').forEach(function(b){ b.addEventListener('click',function(){ var s=b.querySelector('img'); im.src=s.src; im.alt=s.alt; back=b; lb.hidden=false; document.body.style.overflow='hidden'; x.focus(); }); });
+ x.addEventListener('click',close); lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
+ document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&!lb.hidden) close(); });
+})();
+</script>
+
+<script id="sw-js">
+/* SWITCH 3D draft 24.12. Everything stops when calm(). */
+(function(){
+ var H=document.documentElement;
+ function calm(){ return H.classList.contains('a11y-noanim')||H.classList.contains('pe-on')||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches); }
+ function off(n){ return H.classList.contains('off-'+n); }
+ function clamp(x){ return x<0?0:x>1?1:x; }
+ var hero=document.querySelector('.hero'), sw=document.querySelector('.sw'), stacks=document.querySelector('.sw-stacks');
+ if(!hero||!sw||!stacks) return;
+ var PHONE=innerWidth<700, CS=PHONE?28:34, N=9, COLS=[2,3,4];
+
+ /* ---------- 1. the opening shot ---------- */
+ var dim=document.createElement('div'); dim.className='sw-dim'; dim.setAttribute('aria-hidden','true'); hero.insertBefore(dim, hero.firstChild);
+ var edges=''; for(var z=-2;z<=2;z++) edges+='<i class="ed" style="transform:translateZ('+z+'px)"></i>';
+ var coins=[], mess=[];
+ for(var i=0;i<N;i++){
+  var c=document.createElement('div'); c.className='sw-coin'; c.setAttribute('aria-hidden','true');
+  c.style.setProperty('--cs', CS+'px');
+  c.innerHTML='<div class="cf"><div class="sp">'+edges+'<b class="fc f">₪</b><b class="fc b">₪</b></div></div>';
+  var cf=c.firstChild; cf.style.setProperty('--fs',(2.2+Math.random()*1.8).toFixed(2)+'s'); cf.style.setProperty('--fx',((Math.random()-.5)*16).toFixed(1)+'px'); cf.style.setProperty('--fy',((Math.random()-.5)*20).toFixed(1)+'px');
+  hero.appendChild(c); coins.push(c);
+  mess.push({ x:Math.random(), y:Math.random(), rx:(Math.random()*140-70), ry:(Math.random()*360-180), rz:(Math.random()*120-60) });
+ }
+ var isOn=true, backTimer=null;
+ function layout(instant){
+  var hr=hero.getBoundingClientRect(), sr=stacks.getBoundingClientRect();
+  var bx=sr.left-hr.left+sr.width/2, by=sr.top-hr.top+sr.height-CS*.32;
+  var k=0;
+  COLS.forEach(function(n,ci){
+   var cx=bx+(1-ci)*(CS+14);              // RTL: the short stack on the right, the tall one on the left
+   for(var j=0;j<n;j++,k++){
+    var c=coins[k], d=(ci*0.09+j*0.07);
+    c.style.setProperty('--cd', instant?'0s':d.toFixed(2)+'s');
+    if(isOn){
+     c.style.transform='translate3d('+cx.toFixed(1)+'px,'+(by-j*7).toFixed(1)+'px,0)';
+     c.querySelector('.sp').style.transform='rotateX(70deg)';
+    } else {
+     var m=mess[k], x=12+m.x*(hr.width-24), y=40+m.y*(hr.height-80);
+     c.style.transform='translate3d('+x.toFixed(1)+'px,'+y.toFixed(1)+'px,0)';
+     c.querySelector('.sp').style.transform='rotateX('+m.rx+'deg) rotateY('+m.ry+'deg) rotateZ('+m.rz+'deg)';
+    }
+    if(instant){ c.style.transition='none'; c.querySelector('.sp').style.transition='none'; c.offsetWidth; c.style.removeProperty('transition'); c.querySelector('.sp').style.removeProperty('transition'); }
+   }
+  });
+ }
+ function setOn(v, instant){
+  isOn=v; sw.classList.toggle('on',v); sw.setAttribute('aria-pressed', v?'true':'false');
+  hero.classList.toggle('sw-dark', !v); hero.classList.toggle('sw-mess', !v);
+  layout(instant);
+ }
+ sw.addEventListener('click', function(){
+  if(calm()) return;
+  clearTimeout(backTimer);
+  setOn(!isOn);
+  if(!isOn) backTimer=setTimeout(function(){ setOn(true); }, 2200);   // the page is never left dark
+ });
+ function opening(){
+  if(calm()||off(1)){ setOn(true,true); return; }
+  setOn(false,true);
+  setTimeout(function(){ setOn(true); }, 650);
+ }
+ opening();
+ window.__swReplay=opening;
+ addEventListener('resize', function(){ layout(true); });
+ addEventListener('load', function(){ layout(true); });
+ if(document.fonts&&document.fonts.ready) document.fonts.ready.then(function(){ layout(true); });
+
+ /* ---------- 2. a coin on the stations line ---------- */
+ var track=document.getElementById('journey-track'), fill=document.getElementById('journey-fill'), jc=null;
+ if(track&&fill){ jc=document.createElement('div'); jc.className='j-coin'; jc.setAttribute('aria-hidden','true');
+  jc.innerHTML='<div class="sp"><b class="fc f">₪</b><b class="fc b">₪</b></div>'; track.appendChild(jc); }
+
+ /* ---------- 3. lights on ---------- */
+ var RISE=[].slice.call(document.querySelectorAll('section:not(.hero) h2, .solution-card, .gap-hero'));
+ RISE.forEach(function(el){ el.classList.add('sw-rise'); if(el.parentElement) el.parentElement.classList.add('sw-st'); });
+ function clearRise(){ RISE.forEach(function(el){ el._ty=0; el.style.removeProperty('transform'); el.style.removeProperty('filter'); el.style.removeProperty('opacity'); }); }
+
+ /* ---------- 4. the jar ---------- */
+ var jar=document.querySelector('.fx-jar');
+ if(jar&&'IntersectionObserver' in window){ new IntersectionObserver(function(es){ if(es[0].isIntersecting) jar.classList.add('fill'); },{threshold:.6}).observe(jar); }
+
+ var wasCalm=null;
+ function frame(){
+  requestAnimationFrame(frame);
+  var c=calm();
+  if(c!==wasCalm){ wasCalm=c; H.classList.toggle('sw-fx', !c); if(c){ clearRise(); clearTimeout(backTimer); setOn(true,true); } }
+  if(c) return;
+  var vh=innerHeight;
+  if(jc&&fill){ jc.style.top=(parseFloat(fill.style.height)||0)+'px'; }
+  if(off(3)){ clearRise(); return; }
+  for(var i=0;i<RISE.length;i++){ var e=RISE[i], r=e.getBoundingClientRect();
+   if(r.bottom<-50||r.top>vh+50||!r.height) continue;
+   var top=r.top-(e._ty||0);                 // where it really sits, without its own lift
+   var x=clamp((vh-top)/(vh*0.45)); x=1-Math.pow(1-x,2);
+   if(x>=1){ if(e.style.filter){ e._ty=0; e.style.removeProperty('transform'); e.style.removeProperty('filter'); e.style.removeProperty('opacity'); } continue; }
+   e._ty=(1-x)*60;
+   e.style.transform='translateY('+e._ty.toFixed(1)+'px) rotateX('+((1-x)*22).toFixed(1)+'deg)';
+   e.style.filter='grayscale('+(1-x).toFixed(2)+') brightness('+(.75+x*.25).toFixed(3)+')';
+   e.style.opacity=(.2+x*.8).toFixed(3);
+  }
+ }
+ requestAnimationFrame(frame);
+})();
+</script>
+
+<script id="sw2-js">
+/* SWITCH 3D draft, round 2. Everything respects calm(). */
+(function(){
+ var H=document.documentElement;
+ function calm(){ return H.classList.contains('a11y-noanim')||H.classList.contains('pe-on')||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches); }
+ function off(n){ return H.classList.contains('off-'+n); }
+ function clamp(x){ return x<0?0:x>1?1:x; }
+ function eo(x){ return 1-Math.pow(1-x,3); }
+ var PHONE=innerWidth<700, t0=performance.now();
+ var EDGES=''; for(var z=-2;z<=2;z++) EDGES+='<i class="ed" style="transform:translateZ('+z+'px)"></i>';
+ var COIN='<div class="sp">'+EDGES+'<b class="fc f">₪</b><b class="fc b">₪</b></div>';
+
+ /* ---------- 5. the live checklist ---------- */
+ var pr=document.getElementById('sw-proof'), items=[], cnt=null, seqOn=false, seqT=[];
+ function fmt(v,el){ var d=+el.dataset.dec||0; return d? v.toFixed(d) : Math.round(v).toLocaleString('en-US'); }
+ function countUp(el){ var to=+el.dataset.to, st=null;
+  function f(ts){ if(st===null) st=ts; var p=Math.min((ts-st)/900,1); el.textContent=fmt(to*eo(p),el); if(p<1&&!calm()) requestAnimationFrame(f); else el.textContent=fmt(to,el); }
+  requestAnimationFrame(f); }
+ function allOn(){ seqT.forEach(clearTimeout); seqT=[]; if(!pr) return; pr.classList.remove('run'); items.forEach(function(li){ li.classList.add('on'); [].forEach.call(li.querySelectorAll('.swp-n'),function(n){ n.textContent=fmt(+n.dataset.to,n); }); }); if(cnt) cnt.textContent='הושלם ✓'; pr.classList.add('done'); }
+ function prep(){ pr.classList.add('run'); pr.classList.remove('done'); items.forEach(function(li){ li.classList.remove('on'); [].forEach.call(li.querySelectorAll('.swp-n'),function(n){ n.textContent='0'; }); }); if(cnt) cnt.textContent='0/'+items.length; }
+ function runSeq(){ if(seqOn) return; seqOn=true; var wait=Math.max(0,1500-(performance.now()-t0));
+  items.forEach(function(li,i){ seqT.push(setTimeout(function(){ li.classList.add('on'); [].forEach.call(li.querySelectorAll('.swp-n'),countUp); if(cnt) cnt.textContent=(i+1)+'/'+items.length; if(i===items.length-1){ pr.classList.add('done'); if(cnt) setTimeout(function(){ cnt.textContent='הושלם ✓'; },500); } }, wait+i*430)); }); }
+ if(pr){
+  items=[].slice.call(pr.querySelectorAll('.swp-list li')); cnt=pr.querySelector('.swp-c');
+  if(!calm()&&!off(5)){ prep();
+   if('IntersectionObserver' in window) new IntersectionObserver(function(es){ if(es[0].isIntersecting){ if(calm()) allOn(); else runSeq(); } },{threshold:.3}).observe(pr); else allOn();
+  }
+  pr.querySelector('.swp-play').addEventListener('click',function(){ var v=document.querySelector('.vid[data-id="RmsxYH6uxlw"]'); if(v) v.click(); });
+  var tilt=pr.querySelector('.swp-tilt'), hero=document.querySelector('.hero');
+  if(!PHONE&&hero){
+   hero.addEventListener('pointermove',function(e){ if(calm()) return; var r=pr.getBoundingClientRect(), dx=(e.clientX-(r.left+r.width/2))/r.width, dy=(e.clientY-(r.top+r.height/2))/r.height;
+    dx=Math.max(-1,Math.min(1,dx)); dy=Math.max(-1,Math.min(1,dy)); tilt.style.transform='rotateY('+(dx*12).toFixed(2)+'deg) rotateX('+(-dy*9).toFixed(2)+'deg)'; });
+   hero.addEventListener('pointerleave',function(){ tilt.style.transform=''; });
+  }
+ }
+
+ /* ---------- 6. the page line ---------- */
+ var join=document.getElementById('join'), LN=null;
+ if(join){
+  var wrap=document.createElement('div'); wrap.id='sw-line'; wrap.setAttribute('aria-hidden','true');
+  wrap.innerHTML='<svg><path class="swl-base"></path><path class="swl-halo"></path><path class="swl-line"></path></svg><div class="swl-coin">'+COIN+'</div><span class="swl-end"><i></i></span>';
+  var STOPS=[['#story-section','🤔'],['#solution','💡'],['#proof','💬'],['#outcomes','🎯'],['#bonuses','🎁'],['#why-now','⏳']].filter(function(s){ return document.querySelector(s[0]); });
+  var stopEls=STOPS.map(function(s){ var e=document.createElement('span'); e.className='swl-stop'; e.textContent=s[1]; wrap.appendChild(e); return e; });
+  document.body.appendChild(wrap);
+  var base=wrap.querySelector('.swl-base'), halo=wrap.querySelector('.swl-halo'), line=wrap.querySelector('.swl-line'), coin=wrap.querySelector('.swl-coin'), csp=coin.firstChild, endEl=wrap.querySelector('.swl-end');
+  var len=0, endY=0, stopYs=[], q=false;
+  function build(){
+   if(off(6)) return;
+   wrap.style.height='0px';
+   var W=H.clientWidth, sy=scrollY, mob=W<700, maxR=0;
+   [].forEach.call(document.querySelectorAll('.light-wrap,.story,.how,.bonuses-wrap'),function(el){ var r=el.getBoundingClientRect(); if(!r.width) return; var pad=parseFloat(getComputedStyle(el).paddingRight)||0; maxR=Math.max(maxR,r.right-pad); });
+   var gx= mob? W-9 : (W-maxR<34? W-14 : Math.min(maxR+(W-maxR)/2, maxR+62));
+   var P=[{x:gx,y:0}];
+   stopYs=STOPS.map(function(s){ var r=document.querySelector(s[0]).getBoundingClientRect(); return r.top+sy+46; });
+   stopYs.forEach(function(y){ P.push({x:gx,y:y}); });
+   var nodes=[].slice.call(document.querySelectorAll('.j-node')).filter(function(n){ return n.offsetParent!==null; }).map(function(n){ var r=n.getBoundingClientRect(); return {x:r.left+r.width/2,y:r.top+r.height/2+sy}; });
+   if(nodes.length){ P.push({x:gx,y:nodes[0].y-190}); nodes.forEach(function(n){ P.push(n); }); P.push({x:gx,y:nodes[nodes.length-1].y+150}); }
+   var jh=join.querySelector('h2')||join, jb=jh.getBoundingClientRect(); endY=jb.top+sy+jb.height/2;
+   var oi=join.querySelector('.offer-inner'), ex= mob? gx : Math.min(gx,(oi?oi.getBoundingClientRect().right:gx)+30);
+   P.push({x:gx,y:endY-150});
+   P=P.filter(function(p){ return p.y<=endY-150; }).sort(function(a,b){ return a.y-b.y; });
+   var Q=[P[0]], amp=mob?3:9, seg=mob?480:400;
+   for(var i=1;i<P.length;i++){ var a=P[i-1], b=P[i];
+    if(a.x===gx&&b.x===gx&&b.y-a.y>seg){ var n=Math.round((b.y-a.y)/seg); for(var k=1;k<n;k++) Q.push({x:gx+(k%2?amp:-amp),y:a.y+(b.y-a.y)*k/n}); }
+    Q.push(b); }
+   Q.push({x:ex,y:endY});
+   var d='M'+Q[0].x.toFixed(1)+','+Q[0].y.toFixed(1);
+   for(i=1;i<Q.length;i++){ var A=Q[i-1], B=Q[i], m=B.y-A.y; d+=' C'+A.x.toFixed(1)+','+(A.y+m*.5).toFixed(1)+' '+B.x.toFixed(1)+','+(B.y-m*.5).toFixed(1)+' '+B.x.toFixed(1)+','+B.y.toFixed(1); }
+   wrap.style.height=(endY+40)+'px';
+   [base,halo,line].forEach(function(p){ p.setAttribute('d',d); });
+   len=line.getTotalLength(); line.style.strokeDasharray=halo.style.strokeDasharray=len;
+   stopEls.forEach(function(e,i){ e.style.left=gx+'px'; e.style.top=stopYs[i]+'px'; });
+   endEl.style.left=ex+'px'; endEl.style.top=endY+'px';
+   upd();
+  }
+  function lenAtY(y){ var lo=0,hi=len; for(var k=0;k<24;k++){ var mid=(lo+hi)/2; if(line.getPointAtLength(mid).y<y) lo=mid; else hi=mid; } return lo; }
+  function upd(){ q=false; if(!len||off(6)) return;
+   var c=calm(), y=c? 1e9 : scrollY+innerHeight*0.7;
+   var l=y>=endY?len:lenAtY(y);
+   line.style.strokeDashoffset=halo.style.strokeDashoffset=(len-l).toFixed(1);
+   var pt=line.getPointAtLength(Math.max(l,0.01));
+   coin.style.transform='translate3d('+pt.x.toFixed(1)+'px,'+pt.y.toFixed(1)+'px,0)';
+   csp.style.transform='rotateY('+(l*0.9).toFixed(1)+'deg)';
+   coin.style.opacity=(!c&&l>2&&l<len-2)?1:0;
+   stopEls.forEach(function(e,i){ e.classList.toggle('on', pt.y>=stopYs[i]-2 || l>=len-2); });
+   endEl.classList.toggle('on', l>=len-2);
+  }
+  var bt; function later(){ clearTimeout(bt); bt=setTimeout(build,160); }
+  addEventListener('scroll',function(){ if(!q){ q=true; requestAnimationFrame(upd); } },{passive:true});
+  addEventListener('resize',later); addEventListener('load',build);
+  if(window.ResizeObserver) new ResizeObserver(later).observe(document.body);
+  new MutationObserver(later).observe(H,{attributes:true,attributeFilter:['class']});
+  later();
+  LN={build:build,upd:upd};
+ }
+
+ /* ---------- 7. the needle ---------- */
+ var gauge=document.querySelector('.sw-gauge'), needle=gauge&&gauge.querySelector('.sg-needle'), gapHero=document.querySelector('.gap-hero');
+ function setNeedle(a){ needle.setAttribute('transform','rotate('+a.toFixed(2)+' 110 112)'); }
+
+ /* ---------- 8. flip-ins ---------- */
+ var FL=[].slice.call(document.querySelectorAll('.story-list li, .does-card, .inc-list li, .bonus-card'));
+ FL.forEach(function(el,i){ el.classList.remove('fadeup-ready'); el._k= el.tagName==='LI' ? 'x' : (i%2?'l':'r'); el._ic=el.querySelector('.li-icon,.does-emoji,.inc-emoji,.stage-emoji'); });
+ function clearFl(el){ el.classList.remove('sw-fl'); el.style.removeProperty('transform'); el.style.removeProperty('transform-origin'); el.style.removeProperty('opacity'); if(el._ic) el._ic.style.removeProperty('transform'); }
+
+ /* ---------- 9. 3D carousel ---------- */
+ var ROWS=[document.getElementById('tst'),document.getElementById('wr')].filter(Boolean);
+ function flow(row){ var kids=[].slice.call(row.children);
+  if(calm()||off(9)){ kids.forEach(function(c){ var th=c.querySelector('.th'); if(th) th.style.removeProperty('transform'); }); return; }
+  var rr=row.getBoundingClientRect(); if(rr.bottom<-100||rr.top>innerHeight+100) return;
+  var rc=rr.left+rr.width/2, half=rr.width/2;
+  kids.forEach(function(c){ var th=c.querySelector('.th'); if(!th) return; var r=c.getBoundingClientRect(), d=(r.left+r.width/2-rc)/half; d=Math.max(-1.4,Math.min(1.4,d));
+   th.style.transform='rotateY('+(d*-30).toFixed(1)+'deg) scale('+(1-Math.abs(d)*.1).toFixed(3)+')'; });
+ }
+ ROWS.forEach(function(r){ r.classList.add('sw-flow'); r.addEventListener('scroll',function(){ requestAnimationFrame(function(){ flow(r); }); },{passive:true}); });
+
+ /* ---------- 10. background coins ---------- */
+ var scene=document.querySelector('.scene'), BG=[];
+ if(scene){
+  var specs= PHONE ? [[.05,.18,26,.22,.2],[.95,.58,32,.42,.22],[.07,.9,22,.15,.16]]
+                   : [[.045,.1,72,.2,.3],[.94,.3,92,.42,.34],[.07,.6,50,.14,.24],[.955,.8,62,.3,.3],[.035,.95,40,.5,.28],[.9,.02,46,.12,.2]];
+  specs.forEach(function(s,i){ var c=document.createElement('div'); c.className='sw-bgc'; c.setAttribute('aria-hidden','true'); c.style.setProperty('--cs',s[2]+'px'); c.style.left=(s[0]*100)+'%'; c.style.opacity=s[4];
+   if(s[3]<.25) c.style.filter='blur('+((.25-s[3])*12).toFixed(1)+'px)';
+   c.innerHTML=COIN; scene.appendChild(c); BG.push({el:c,sp:c.firstChild,y:s[1],d:s[3],r:Math.random()*360,dir:i%2?1:-1}); });
+ }
+
+ /* ---------- 11. mini switch / marker / ask-lead / bars ---------- */
+ var mini=document.querySelector('.sw-mini'), sol=document.querySelector('.solution-card');
+ if(sol) [].forEach.call(sol.querySelectorAll('.pos'),function(p,i){ p.style.transitionDelay=(i*.28)+'s'; });
+ var ask=document.querySelector('.ask-lead'), AW=[];
+ if(ask&&ask.children.length===0){ var words=ask.textContent.trim().split(/\s+/); ask.textContent=''; words.forEach(function(w,i){ var s=document.createElement('span'); s.className='al-w'; s.textContent=w; ask.appendChild(s); if(i<words.length-1) ask.appendChild(document.createTextNode(' ')); AW.push(s); }); }
+ var gcWrap=document.querySelector('.grow-compare'), GC=[].slice.call(document.querySelectorAll('.gc-bar'));
+
+ function settle(){   // calm: show everything in its final state
+  allOn(); FL.forEach(clearFl); ROWS.forEach(flow);
+  if(needle){ setNeedle(62); gauge.classList.add('ok'); }
+  if(mini) mini.classList.add('on'); if(sol) sol.classList.add('sw-hl');
+  AW.forEach(function(s){ s.style.removeProperty('transform'); s.style.removeProperty('opacity'); });
+  GC.forEach(function(b){ b.style.removeProperty('width'); b.style.removeProperty('transition'); });
+  if(LN) LN.upd();
+ }
+ var wasCalm=null;
+ function frame(now){
+  requestAnimationFrame(frame);
+  var c=calm();
+  if(c!==wasCalm){ wasCalm=c; if(c) settle(); else ROWS.forEach(flow); if(LN) LN.upd(); }
+  if(c) return;
+  var vh=innerHeight, sy=scrollY;
+  /* 7 */
+  if(needle&&gapHero&&!off(7)){ var gr=gauge.getBoundingClientRect(); if(gr.bottom>-60&&gr.top<vh+60){
+   var g=gapHero.getBoundingClientRect(), p=clamp((vh*0.8-g.top)/(vh*0.26));
+   var e=p<=0?0:p>=1?1:1+2.7*Math.pow(p-1,3)+1.7*Math.pow(p-1,2);
+   var a=-66+e*128; if(p<0.03) a+=Math.sin(now/37)*2.8+Math.sin(now/93)*1.6;
+   setNeedle(a); gauge.classList.toggle('ok',p>=1); } }
+  /* 8 */
+  for(var i=0;i<FL.length;i++){ var el=FL[i];
+   if(off(8)){ if(el.classList.contains('sw-fl')||el.style.opacity) clearFl(el); continue; }
+   var r=el.getBoundingClientRect(); if(r.bottom<-80||r.top>vh+80) continue;
+   var x=eo(clamp((vh*0.97-r.top)/(vh*0.32)));
+   if(x>=1){ if(el.classList.contains('sw-fl')) clearFl(el); continue; }
+   el.classList.add('sw-fl');
+   if(el._k==='x'){ el.style.transformOrigin='50% 0'; el.style.transform='perspective(900px) rotateX('+((1-x)*-78).toFixed(1)+'deg)'; }
+   else { el.style.transformOrigin=el._k==='l'?'0 50%':'100% 50%'; el.style.transform='perspective(1100px) rotateY('+((el._k==='l'?1:-1)*(1-x)*62).toFixed(1)+'deg)'; }
+   el.style.opacity=(.08+.92*x).toFixed(3);
+   if(el._ic) el._ic.style.transform='scale('+(.3+.7*x).toFixed(3)+') rotate('+((1-x)*-45).toFixed(1)+'deg)';
+  }
+  /* 10 */
+  if(BG.length&&!off(10)){ var R=vh+260; BG.forEach(function(b){ var y=((b.y*R-sy*b.d)%R+R)%R-130;
+   b.el.style.transform='translate3d(0,'+y.toFixed(1)+'px,0)';
+   b.sp.style.transform='rotateX(16deg) rotateY('+(b.r+sy*b.d*0.7+now*0.018*b.dir).toFixed(1)+'deg)'; }); }
+  /* 11 */
+  if(!off(11)){
+   if(mini){ var mr=mini.getBoundingClientRect(); mini.classList.toggle('on', mr.top<vh*0.62); }
+   if(sol){ sol.classList.toggle('sw-hl', sol.getBoundingClientRect().top<vh*0.7); }
+   if(AW.length){ var ar=ask.getBoundingClientRect(); if(ar.bottom>-50&&ar.top<vh+50){ var ax=clamp((vh*0.94-ar.top)/(vh*0.3));
+    AW.forEach(function(s,i){ var xi=eo(clamp(ax*1.7-i*.17)); if(xi>=1){ s.style.removeProperty('transform'); s.style.removeProperty('opacity'); return; }
+     s.style.transform='perspective(400px) translateY('+((1-xi)*-26).toFixed(1)+'px) rotateX('+((1-xi)*90).toFixed(1)+'deg)'; s.style.opacity=xi.toFixed(3); }); } }
+   if(gcWrap&&GC.length){ var gb=gcWrap.getBoundingClientRect(); if(gb.bottom>-50&&gb.top<vh+50){ var gx2=clamp((vh*0.92-gb.top)/(vh*0.42));
+    GC.forEach(function(b,i){ var w=parseFloat(b.style.getPropertyValue('--w'))||0, xi=eo(clamp(gx2*1.35-i*.18)); b.style.transition='none'; b.style.width=(w*xi).toFixed(2)+'%'; }); } }
+  } else {
+   if(mini) mini.classList.add('on'); if(sol) sol.classList.add('sw-hl');
+   AW.forEach(function(s){ s.style.removeProperty('transform'); s.style.removeProperty('opacity'); });
+   GC.forEach(function(b){ if(b.style.width){ b.style.removeProperty('width'); b.style.removeProperty('transition'); } });
+  }
+ }
+ requestAnimationFrame(frame);
+ addEventListener('resize',function(){ ROWS.forEach(flow); });
+ addEventListener('load',function(){ ROWS.forEach(flow); });
+})();
+</script>
+
+<script>
+(function(){
+ function wire(btn, box, openTxt, closeTxt){
+  if(!btn||!box) return;
+  btn.addEventListener('click', function(){
+   var on=!box.classList.contains('sw-open');
+   box.classList.toggle('sw-open', on);
+   btn.setAttribute('aria-expanded', on?'true':'false');
+   btn.firstChild.nodeValue = on ? closeTxt : openTxt;
+   if(!on && box.getBoundingClientRect().top<0) box.scrollIntoView({behavior:'auto', block:'start'});
+  });
+ }
+ wire(document.getElementById('sw-bio-btn'), document.querySelector('.bio-tl'), 'לקרוא את כל הסיפור', 'לסגור את הסיפור');
+ wire(document.getElementById('sw-mods-btn'), document.querySelector('.sw-mods'), 'מה בפנים? 5 נושאים', 'לסגור');
+})();
+</script>
+</body>
+</html>

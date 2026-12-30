@@ -319,6 +319,8 @@ svg.chart{display:block;width:100%;height:auto}
 .gm-chip{font-family:var(--font);cursor:pointer;border:none;background:transparent;color:var(--ink-soft);font-size:11.5px;font-weight:800;padding:6px 13px;border-radius:100px;transition:all .15s;white-space:nowrap}
 .gm-chip.on{background:var(--pine);color:#fff;box-shadow:0 3px 9px rgba(var(--pine-rgb),.25)}
 .input-shell[hidden]{display:none}
+.fields[hidden],.field[hidden],.card[hidden]{display:none}
+.fin-box{margin-top:18px;padding-top:16px;border-top:1.5px dashed rgba(var(--pine-rgb),.22)}
 .gm-help{font-size:11.5px;font-weight:700;color:var(--ink-soft);line-height:1.5;margin-top:8px;background:var(--sage-tint);border-radius:11px;padding:9px 11px}
 .gm-help b{color:var(--pine-deep);font-weight:900}
 .field .hint.warn{color:#8f3a29}
@@ -738,6 +740,45 @@ table.grid td.name{text-align:start}
         <div class="hint">לא יודעים? השאירו זהה לשער היום, ובדקו גם תרחיש נמוך יותר</div>
       </div>
     </div>
+    <div class="fin-box">
+      <div class="sec-lbl" style="margin:0 0 4px">🏦 ממנפים? הלוואה מהארץ</div>
+      <div class="sec-note">לוקחים הלוואה בשקלים בארץ (למשל משכנתא על הדירה) ומשקיעים אותה בעסקה. הכלי מוריד את ההחזר לבנק מהתזרים שהעסקה משלמת, ומראה מה יוצא על הכסף שיצא מהכיס שלכם.</div>
+      <div class="gmode" id="usFinMode" role="group" aria-label="האם ממנפים את ההשקעה בהלוואה" style="margin:0 0 12px">
+        <button type="button" class="gm-chip on" data-f="off">בלי הלוואה</button>
+        <button type="button" class="gm-chip" data-f="on">עם הלוואה מהארץ</button>
+      </div>
+      <div class="fields" id="usFinWrap" hidden>
+        <div class="field">
+          <label for="usLoan">סכום ההלוואה</label>
+          <div class="input-shell"><span class="unit">₪</span><input id="usLoan" type="text" inputmode="numeric" value="0"></div>
+          <div class="hint" id="hUsLoan"></div>
+        </div>
+        <div class="field">
+          <label for="usLRate">ריבית שנתית על ההלוואה</label>
+          <div class="input-shell"><input id="usLRate" type="text" inputmode="decimal" value="5.5"><span class="unit suf">%</span></div>
+          <div class="hint">את הריבית המדויקת מקבלים מהבנק. משכנתא לכל מטרה יקרה בדרך כלל ממשכנתא לדירה</div>
+        </div>
+        <div class="field">
+          <label for="usLMonths">תקופת ההלוואה</label>
+          <div class="input-shell"><input id="usLMonths" type="number" inputmode="numeric" value="120" min="1" max="360"><span class="unit suf">חודשים</span></div>
+          <div class="hint" id="hUsLMonths"></div>
+        </div>
+        <div class="field full">
+          <label id="usLTypeLbl">איך מחזירים</label>
+          <div class="gmode" id="usLType" role="group" aria-labelledby="usLTypeLbl" style="margin:0">
+            <button type="button" class="gm-chip on" data-l="spitzer">קרן + ריבית כל חודש</button>
+            <button type="button" class="gm-chip" data-l="balloon">רק ריבית, הקרן בסוף (בלון)</button>
+          </div>
+        </div>
+        <div class="field full" id="usLCloseWrap">
+          <label id="usLCloseLbl">מתי סוגרים את ההלוואה</label>
+          <div class="gmode" id="usLClose" role="group" aria-labelledby="usLCloseLbl" style="margin:0">
+            <button type="button" class="gm-chip on" data-c="sale">במכירה</button>
+            <button type="button" class="gm-chip" data-c="refi">מהכסף של הריפייננס</button>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 </div>
 
@@ -761,6 +802,25 @@ table.grid td.name{text-align:start}
   </div>
 </aside>
 </div>
+
+  <div class="card us-only" id="usLevCard" hidden>
+    <div class="sec-lbl">🏦 עם ההלוואה: מה יוצא על הכסף שלכם</div>
+    <div class="sec-note">הכל בשקלים: ההלוואה בשקלים, וכל מה שהעסקה מחזירה מומר לפי השערים שהזנתם.</div>
+    <div class="result">
+      <div class="r-lbl">התשואה על ההון העצמי, אחרי ההחזרים לבנק (<span class="tt" data-g="irr">IRR</span>), <b>בשנה, <span class="tt" data-g="comp">דריבית</span></b></div>
+      <div class="r-num" id="usLevIrr">0<small>%</small></div>
+      <div class="pi-lbl" id="usLevSub"></div>
+      <div class="r-cells">
+        <div class="r-cell"><div class="k">הון עצמי</div><div class="v" id="usLevEq">0</div></div>
+        <div class="r-cell"><div class="k">ריבית לבנק</div><div class="v" id="usLevInt">0</div></div>
+        <div class="r-cell gain"><div class="k">רווח נטו</div><div class="v" id="usLevProfit">0</div></div>
+      </div>
+    </div>
+    <div class="insight" id="usLevIns"></div>
+    <div class="insight soft" id="usLevFlow" style="margin-top:12px"></div>
+    <div class="sec-lbl" style="margin:20px 0 4px">🗓️ שנה אחרי שנה, בשקלים</div>
+    <div class="tbl-wrap"><table class="grid" id="usLevTable"></table></div>
+  </div>
 
   <div class="card us-only">
     <div class="sec-lbl">⚖️ העסקה מול פשוט להשקיע במדד</div>
@@ -949,7 +1009,7 @@ const $=id=>document.getElementById(id);
 let GMODE='c';
 let CMODE='sale';
 let TAB='il';
-let USCUR='$', USSALE='promise';
+let USCUR='$', USSALE='promise', USFIN='off', USLTYPE='spitzer', USLCLOSE='sale';
 const yearsWord=y=>y===1?'שנה':(y===2?'שנתיים':y+' שנים');
 
 /* ═══ המנוע ═══ */
@@ -1291,6 +1351,13 @@ function irrAnnual(flows){ // תזרימים רבעוניים, flows[0] בזמן
   for(let i=0;i<120;i++){const m=(lo+hi)/2;(npv(m)>0?lo=m:hi=m);}
   return Math.pow(1+(lo+hi)/2,4)-1;
 }
+function irrMonthly(flows){ // תזרימים חודשיים, flows[0] בזמן 0
+  const npv=r=>flows.reduce((s,c,i)=>s+c/Math.pow(1+r,i),0);
+  let lo=-0.3,hi=1;
+  if(!(npv(lo)>0&&npv(hi)<0))return null;
+  for(let i=0;i<120;i++){const m=(lo+hi)/2;(npv(m)>0?lo=m:hi=m);}
+  return Math.pow(1+(lo+hi)/2,12)-1;
+}
 function usModel(o){
   const P=o.amt, inv=P+o.fees, T=o.y1+o.y2, Q=T*4;
   if(P<=0||T<=0||inv<=0)return null;
@@ -1325,6 +1392,103 @@ function usModel(o){
   return {P,inv,T,q1,q2,dist1,dist2,refAmt,salePay,promEff,gross,taxAmt,net,profit,roi,simpleA,irr,flows,
     altNet,altProfit,retILS,invILS:inv*o.fxIn,flatILS:net*o.fxIn-inv*o.fxIn};
 }
+/* ═══ מינוף: הלוואה בשקלים מהארץ, מושקעת בעסקה ═══ */
+function usLevRead(){return{loan:nv($('usLoan').value), rate:nv($('usLRate').value)/100,
+  months:Math.max(1,Math.round(nv($('usLMonths').value)||0))};}
+function usLevModel(o,U,L){
+  if(!U||L.loan<=0)return null;
+  const fx0=USCUR==='₪'?1:o.fxIn, fxT=USCUR==='₪'?1:o.fxOut; if(fx0<=0)return null;
+  const N=U.T*12, fx=m=>fx0+(fxT-fx0)*(N>0?m/N:0);
+  const invILS=U.inv*fx0, loan=Math.min(L.loan,invILS), capped=L.loan>invILS;
+  const r=L.rate/12, n=L.months, spitzer=USLTYPE==='spitzer';
+  const pmt=spitzer?(r<=1e-9?loan/n:loan*r/(1-Math.pow(1+r,-n))):loan*r;
+  const balAt=m=>{ if(m>=n)return 0; if(!spitzer)return loan; if(r<=1e-9)return loan*(1-m/n);
+    return loan*(Math.pow(1+r,n)-Math.pow(1+r,m))/(Math.pow(1+r,n)-1); };
+  const refM=U.refAmt>0?o.y1*12:0;
+  const closeM=(USLCLOSE==='refi'&&refM)?refM:N; // מתי סוגרים יזומות
+  const deal=new Array(N+1).fill(0), bank=new Array(N+1).fill(0), unlev=[-invILS];
+  U.flows.forEach((c,i)=>{ if(i>0) deal[i*3]+=c*fx(i*3); });
+  for(let m=1;m<=Math.min(n,closeM);m++) bank[m]+=pmt;
+  let payoffM=0, payoffAmt=0;
+  if(closeM<n){ payoffM=closeM; payoffAmt=balAt(closeM); }
+  else if(!spitzer){ payoffM=n; payoffAmt=loan; } // בלון: הקרן נפרעת בסוף התקופה
+  if(payoffM) bank[payoffM]+=payoffAmt;
+  const paid=bank.reduce((a,b)=>a+b,0), interest=paid-loan, eq0=invILS-loan;
+  const flows=[-eq0]; let cum=-eq0, peak=eq0;
+  for(let m=1;m<=N;m++){ const c=deal[m]-bank[m]; flows.push(c); unlev.push(deal[m]); cum+=c; peak=Math.max(peak,-cum); }
+  const profit=flows.reduce((a,b)=>a+b,0), unlevProfit=unlev.reduce((a,b)=>a+b,0);
+  const irr=eq0>0.5?irrMonthly(flows):null, unlevIrr=irrMonthly(unlev);
+  const balEnd=m=>(payoffM&&m>=payoffM)?0:balAt(m);
+  return {fx,fx0,N,invILS,loan,capped,pmt,n,interest,eq0,flows,deal,bank,profit,unlevProfit,irr,unlevIrr,
+    peak,payoffM,payoffAmt,closeM,refM,balEnd,paidTotal:paid};
+}
+function usLevRender(o,U){
+  const on=USFIN==='on';
+  [...document.querySelectorAll('#usFinMode .gm-chip')].forEach(b=>b.classList.toggle('on',b.dataset.f===USFIN));
+  [...document.querySelectorAll('#usLType .gm-chip')].forEach(b=>b.classList.toggle('on',b.dataset.l===USLTYPE));
+  [...document.querySelectorAll('#usLClose .gm-chip')].forEach(b=>b.classList.toggle('on',b.dataset.c===USLCLOSE));
+  $('usFinWrap').hidden=!on;
+  $('usLCloseWrap').hidden=!(U&&U.refAmt>0);
+  const card=$('usLevCard');
+  if(!on){card.hidden=true;return;}
+  const L=usLevRead(), V=usLevModel(o,U,L);
+  const hL=$('hUsLoan'), hM=$('hUsLMonths');
+  if(!V){ card.hidden=true; hL.className='hint'; hL.textContent=L.loan>0?'':'רשמו את סכום ההלוואה'; hM.textContent=''; return; }
+  card.hidden=false;
+  hL.className='hint'+(V.capped?' warn':'');
+  hL.textContent=V.capped
+    ? 'ההלוואה גדולה מההשקעה ('+ils(V.invILS)+'). מחשבים רק עד גובה ההשקעה'
+    : 'מינוף של '+Math.round(V.loan/V.invILS*100)+'% מההשקעה ('+ils(V.invILS)+' בשקלים) · מהכיס: '+ils(V.eq0);
+  hM.textContent=(USLTYPE==='spitzer'?'החזר של '+ils(V.pmt)+' בחודש':'ריבית בלבד: '+ils(V.pmt)+' בחודש, ו-'+ils(V.loan)+' בסוף')
+    +(V.n<V.N&&V.closeM>V.n?' · נגמרת לפני המכירה':'');
+  const pc=v=>v===null?'—':(v*100).toFixed(1)+'%';
+  $('usLevIrr').innerHTML=V.irr===null?'—':(V.irr*100).toFixed(1)+'<small>%</small>';
+  $('usLevSub').innerHTML='בלי הלוואה, באותם שערים: <b>'+pc(V.unlevIrr)+'</b> בשנה ורווח של '+ils(V.unlevProfit)+' על '+ils(V.invILS);
+  $('usLevEq').textContent=ils(V.eq0);
+  $('usLevInt').textContent=ils(V.interest);
+  $('usLevProfit').textContent=(V.profit<0?'-':'')+ils(Math.abs(V.profit));
+  // המינוף עוזר או מזיק
+  const ins=$('usLevIns'), rateS=(L.rate*100).toFixed(1)+'%';
+  if(V.irr===null&&V.eq0<=0.5){
+    ins.className='insight warn';
+    ins.innerHTML='ההלוואה מכסה את כל ההשקעה, כך שאין הון עצמי ואין אחוז תשואה לחשב. מה שקובע כאן הוא הרווח בשקלים, <b>'+ils(V.profit)+'</b>, מול הסיכון: את כל ההלוואה מחזירים לבנק גם אם העסקה לא עומדת בהבטחה.';
+  }else if(V.irr===null){
+    ins.className='insight warn';
+    ins.innerHTML='🔴 בהנחות האלה הכסף שיוצא מהכיס לא חוזר. ההחזרים לבנק גדולים ממה שהעסקה מחזירה.';
+  }else if(V.unlevIrr!==null&&Math.abs(V.irr-V.unlevIrr)<0.005){
+    ins.className='insight soft';
+    ins.innerHTML='⚖️ ההלוואה כמעט לא משנה את התשואה: '+pc(V.unlevIrr)+' בלי, <b>'+pc(V.irr)+'</b> איתה. העסקה מחזירה רק מעט יותר מהריבית על ההלוואה ('+rateS+'), אז זה מינוף שמוסיף סיכון בלי להוסיף כמעט תשואה.';
+  }else if(V.unlevIrr!==null&&V.irr>=V.unlevIrr){
+    ins.className='insight';
+    ins.innerHTML='📈 ההלוואה מגדילה את התשואה על הכסף שלכם מ-'+pc(V.unlevIrr)+' ל-<b>'+pc(V.irr)+'</b> בשנה, כי העסקה מחזירה יותר מהריבית על ההלוואה ('+rateS+'). '
+      +'הצד השני: ההלוואה מגדילה גם את ההפסד אם העסקה לא עומדת בהבטחה, כי את הבנק מחזירים בכל מקרה.';
+  }else{
+    ins.className='insight warn';
+    ins.innerHTML='🔴 ההלוואה מורידה את התשואה מ-'+pc(V.unlevIrr)+' ל-<b>'+pc(V.irr)+'</b> בשנה. הריבית על ההלוואה ('+rateS+') יקרה ממה שהעסקה מחזירה, אז כל שקל מהבנק עובד כאן נגדכם.';
+  }
+  // תזרים חודשי ותרחיש לחץ
+  const inc1=(o.y1>0?U.q1:U.q2)*V.fx0/3, gap=inc1-V.pmt, payMonths=Math.min(V.n,V.closeM);
+  const phS=o.y1>0&&o.y2>0?' בשלב הראשון':'';
+  const fl=$('usLevFlow');
+  fl.innerHTML=(inc1<=0
+      ? '💸 העסקה לא משלמת תזרים בדרך, אז כל ההחזר לבנק, <b>'+ils(V.pmt)+' בחודש</b>, יוצא מהכיס עד '+(V.closeM>=V.N?'המכירה':'סגירת ההלוואה')+'.'
+      : gap<0
+      ? '💸 ההחזר לבנק ('+ils(V.pmt)+' בחודש) גבוה מהתזרים שהעסקה משלמת'+phS+' (בממוצע '+ils(inc1)+' בחודש). את ההפרש, <b>'+ils(-gap)+' בחודש</b>, משלמים מהכיס.'
+      : '✅ התזרים מהעסקה'+phS+' (בממוצע '+ils(inc1)+' בחודש) מכסה את ההחזר לבנק ('+ils(V.pmt)+'), ונשארים בערך '+ils(gap)+' בחודש.')
+    +(inc1>0?' התזרים מגיע פעם ברבעון וההחזר יוצא כל חודש, אז צריך כרית לחודשיים שבין לבין.':'')
+    +(V.peak>V.eq0+1?' בשיא, לאורך הדרך, יוצאים מהכיס <b>'+ils(V.peak)+'</b> (כולל ההון העצמי).':'')
+    +'<br><br>⚠️ <b>ואם העסקה לא עומדת בהבטחה?</b> לבנק ממשיכים להחזיר '+ils(V.pmt)+' בחודש, '+ils(V.pmt*payMonths)+' לאורך '+payMonths+' חודשים'
+    +(V.payoffAmt>0?', ועוד '+ils(V.payoffAmt)+' לסגירת היתרה':'')+'. בהלוואה על הדירה, הדירה היא הבטוחה. כדאי לוודא שאפשר לעמוד בזה גם מהמשכורת.'
+    +' הריבית לא מנוכה כאן מהמס - לבדוק מול רו"ח.';
+  // טבלה שנתית
+  let rows='';
+  for(let y=1;y<=U.T;y++){
+    let d=0,b=0; for(let m=(y-1)*12+1;m<=y*12;m++){d+=V.deal[m];b+=V.bank[m];}
+    const net=d-b, ev=(V.payoffM&&V.payoffM>(y-1)*12&&V.payoffM<=y*12)?' class="mark"':'';
+    rows+='<tr'+ev+'><td>'+y+'</td><td>'+ils(d)+'</td><td>'+ils(b)+'</td><td>'+(net<0?'-':'')+ils(Math.abs(net))+'</td><td>'+ils(V.balEnd(y*12))+'</td></tr>';
+  }
+  $('usLevTable').innerHTML='<thead><tr><th>שנה</th><th>מהעסקה</th><th>לבנק</th><th>נטו לכיס</th><th>יתרת ההלוואה</th></tr></thead><tbody>'+rows+'</tbody>';
+}
 function usCalc(){
   document.querySelectorAll('.u-cur').forEach(el=>el.textContent=USCUR);
   document.querySelectorAll('.u-curname').forEach(el=>el.textContent=curName(USCUR));
@@ -1341,7 +1505,7 @@ function usCalc(){
     $('usInv').textContent='0'; $('usRet').textContent='0'; $('usProfit').textContent='0';
     $('usIns').className='insight soft'; $('usIns').textContent='הזינו את סכום ההשקעה ואת שנות העסקה כדי לראות את הבדיקה.';
     $('usFlowTable').innerHTML=''; $('usVsBox').innerHTML=''; $('usVsIns').textContent=''; $('hUsSale').textContent='';
-    $('usSaleHelp').textContent=''; $('usFxIns').hidden=true; return;
+    $('usSaleHelp').textContent=''; $('usFxIns').hidden=true; usLevRender(o,null); return;
   }
   $('hUsSale').textContent=USSALE==='promise'
     ? 'לפי ההבטחה, התקבול במכירה עצמה יוצא '+usMoney(U.salePay)
@@ -1395,6 +1559,7 @@ function usCalc(){
         ? 'העסקה מקדימה את המדד ב-<b>'+(gap*100).toFixed(1)+'%</b> לשנה. זו הפרמיה על הסיכון: יזם אחד, נכס אחד, והבטחה שצריכה להתממש עד הסוף.'
         : 'המדד מקדים את העסקה ב-<b>'+(-gap*100).toFixed(1)+'%</b> לשנה, בלי תלות ביזם ועם נזילות מלאה. בהנחות האלה העסקה לא מפצה על הסיכון.');
   }
+  usLevRender(o,U);
 }
 
 /* ═══ גרף ═══ */
@@ -1504,7 +1669,7 @@ window.addEventListener('scroll',ttHide,{passive:true});
 const T=(g,w)=>'<span class="tt" data-g="'+g+'">'+w+'</span>';
 
 /* ═══ אירועים ═══ */
-const MONEY_IDS=['price','fLaw','fDev','fAdv','fOth','rent','equity','sellVal','usAmt','usFees','usSale'];
+const MONEY_IDS=['price','fLaw','fDev','fAdv','fOth','rent','equity','sellVal','usAmt','usFees','usSale','usLoan'];
 document.addEventListener('input',e=>{
   const id=e.target.id; if(!id)return;
   if(MONEY_IDS.includes(id)){
@@ -1539,6 +1704,23 @@ $('usSaleMode').addEventListener('click',e=>{
   }
   calc(); syncLive();
 });
+$('usFinMode').addEventListener('click',e=>{
+  const b=e.target.closest('.gm-chip'); if(!b)return;
+  USFIN=b.dataset.f;
+  if(USFIN==='on'&&nv($('usLoan').value)<=0){ // מילוי ראשון: חצי מההשקעה, בשקלים
+    const o=usRead(), fx0=USCUR==='₪'?1:o.fxIn, inv=(o.amt+o.fees)*fx0;
+    if(inv>0) $('usLoan').value=grp(Math.round(inv*0.5/1000)*1000);
+  }
+  calc(); syncLive();
+});
+$('usLType').addEventListener('click',e=>{
+  const b=e.target.closest('.gm-chip'); if(!b)return;
+  USLTYPE=b.dataset.l; calc(); syncLive();
+});
+$('usLClose').addEventListener('click',e=>{
+  const b=e.target.closest('.gm-chip'); if(!b)return;
+  USLCLOSE=b.dataset.c; calc(); syncLive();
+});
 $('cmode').addEventListener('click',e=>{
   const b=e.target.closest('.gm-chip'); if(!b)return;
   CMODE=b.dataset.c; calc(); syncLive();
@@ -1564,7 +1746,7 @@ function enc(){const o=read();return JSON.stringify({n:$('dname').value,p:o.pric
   f:[nv($('fLaw').value),nv($('fDev').value),nv($('fAdv').value),nv($('fOth').value)],
   y:o.years,g:nv($('grow').value),i:nv($('infl').value),t:nv($('tax').value),r:o.rent,
   e:o.equity,m:o.months,rt:nv($('rate').value),a:nv($('alt').value),pn:nv($('pen').value),gm:GMODE,sv:nv($('sellVal').value),cm:CMODE==='early'?1:0,cy:nv($('closeY').value),adv:$('advWrap').hidden?0:1,
-  tb:TAB,uc:USCUR,um:USSALE==='amount'?1:0,ua:nv($('usAmt').value),uf:nv($('usFees').value),u1:nv($('usY1').value),ur1:nv($('usR1').value),urf:nv($('usRef').value),u2:nv($('usY2').value),ur2:nv($('usR2').value),up:nv($('usProm').value),usv:nv($('usSale').value),ut:nv($('usTax').value),ub:nv($('usAlt').value),ufi:nv($('usFxIn').value),ufo:nv($('usFxOut').value)});}
+  tb:TAB,uc:USCUR,um:USSALE==='amount'?1:0,ua:nv($('usAmt').value),uf:nv($('usFees').value),u1:nv($('usY1').value),ur1:nv($('usR1').value),urf:nv($('usRef').value),u2:nv($('usY2').value),ur2:nv($('usR2').value),up:nv($('usProm').value),usv:nv($('usSale').value),ut:nv($('usTax').value),ub:nv($('usAlt').value),ufi:nv($('usFxIn').value),ufo:nv($('usFxOut').value),uF:USFIN==='on'?1:0,ul:nv($('usLoan').value),ulr:nv($('usLRate').value),ulm:nv($('usLMonths').value),ult:USLTYPE==='balloon'?1:0,ulc:USLCLOSE==='refi'?1:0});}
 function dec(str){try{const o=JSON.parse(str);if(!o||typeof o!=='object')return false;
   $('dname').value=o.n||''; $('price').value=grp(o.p||0);
   const f=o.f||[0,0,0,0]; ['fLaw','fDev','fAdv','fOth'].forEach((k,ix)=>$(k).value=grp(f[ix]||0));
@@ -1586,6 +1768,8 @@ function dec(str){try{const o=JSON.parse(str);if(!o||typeof o!=='object')return 
   $('usProm').value=o.up??20; $('usSale').value=grp(o.usv??300000);
   $('usTax').value=o.ut??25; $('usAlt').value=o.ub??10;
   $('usFxIn').value=o.ufi??3.5; $('usFxOut').value=o.ufo??3.5;
+  USFIN=o.uF?'on':'off'; USLTYPE=o.ult?'balloon':'spitzer'; USLCLOSE=o.ulc?'refi':'sale';
+  $('usLoan').value=grp(o.ul||0); $('usLRate').value=o.ulr??5.5; $('usLMonths').value=o.ulm||120;
   [...document.querySelectorAll('#gmode .gm-chip')].forEach(x=>x.classList.toggle('on',x.dataset.g===GMODE));
   syncFromEquity();
   if(o.adv){$('advWrap').hidden=false;$('advBtn').classList.add('on');$('advBtn').setAttribute('aria-expanded','true');}

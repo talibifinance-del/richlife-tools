@@ -671,7 +671,17 @@ table.grid td.name{text-align:start}
 <div class="dk-in">
 <div class="card us-only">
     <div class="sec-lbl">🌎 נתוני העסקה</div>
-    <div class="sec-note">עסקת תשואה בחו"ל: משקיעים סכום, מקבלים אחוז שנתי שמשולם רבעונית, אופציה ל<span class="tt" data-g="refi">ריפייננס</span> שמחזיר את הקרן באמצע הדרך, ובסוף תקבול מכירה. מזינים במטבע של העסקה ומקבלים גם את התמונה בשקלים.</div>
+    <div class="sec-note">עסקת תשואה בחו"ל: משקיעים סכום, לפעמים מקבלים תזרים בדרך (בדרך כלל כל רבעון), לפעמים יש <span class="tt" data-g="refi">ריפייננס</span> שמחזיר חלק מהקרן, ובסוף יש תקבול מכירה. מזינים במטבע של העסקה ומקבלים גם את התמונה בשקלים.</div>
+    <div class="field full" style="margin:0 0 14px">
+      <label id="usPresetLbl">מילוי מהיר לפי מבנה העסקה</label>
+      <div class="gmode" id="usPreset" role="group" aria-labelledby="usPresetLbl" style="margin:0;flex-wrap:wrap">
+        <button type="button" class="gm-chip" data-p="end">אין תזרים, הכול במכירה</button>
+        <button type="button" class="gm-chip" data-p="flow">תזרים קבוע + מכירה</button>
+        <button type="button" class="gm-chip" data-p="early">תזרים רק בשנים הראשונות</button>
+        <button type="button" class="gm-chip" data-p="refi">עם ריפייננס</button>
+      </div>
+      <div class="hint">ממלא את המבנה עם מספרים לדוגמה. אחרי זה מעדכנים לפי המצגת של העסקה</div>
+    </div>
     <div class="unit-row" style="margin:0 0 14px"><span class="ur-lbl">מטבע העסקה</span>
       <div class="unit-tg" id="usCur">
         <button type="button" data-cur="$" class="on">$ דולר</button>
@@ -689,28 +699,36 @@ table.grid td.name{text-align:start}
         <div class="input-shell"><span class="unit u-cur">$</span><input id="usFees" type="text" inputmode="numeric" value="0"></div>
       </div>
       <div class="field">
-        <label for="usY1">שלב ראשון - עד ה<span class="tt" data-g="refi">ריפייננס</span></label>
+        <label for="usY1">תקופה ראשונה</label>
         <div class="input-shell"><input id="usY1" type="number" inputmode="numeric" value="3" min="0" max="30"><span class="unit suf">שנים</span></div>
-        <div class="hint">אין ריפייננס בעסקה? רשמו כאן את כל שנות העסקה, ובשלב השני 0</div>
+        <div class="hint">התזרים לא משתנה עד המכירה? רשמו כאן את כל השנים, ובתקופה השנייה 0</div>
       </div>
       <div class="field">
-        <label for="usR1">תשואה שנתית בשלב הראשון</label>
+        <label for="usR1">תזרים שנתי בתקופה הראשונה</label>
         <div class="input-shell"><input id="usR1" type="text" inputmode="decimal" value="10"><span class="unit suf">%</span></div>
         <div class="hint" id="hUsR1"></div>
       </div>
       <div class="field">
+        <label for="usY2">תקופה שנייה, עד המכירה</label>
+        <div class="input-shell"><input id="usY2" type="number" inputmode="numeric" value="5" min="0" max="30"><span class="unit suf">שנים</span></div>
+        <div class="hint" id="hUsY2"></div>
+      </div>
+      <div class="field">
+        <label for="usR2">תזרים שנתי בתקופה השנייה</label>
+        <div class="input-shell"><input id="usR2" type="text" inputmode="decimal" value="6"><span class="unit suf">%</span></div>
+        <div class="hint" id="hUsR2"></div>
+      </div>
+      <div class="field full">
+        <label id="usRefiLbl">יש <span class="tt" data-g="refi">ריפייננס</span> בעסקה?</label>
+        <div class="gmode" id="usRefiMode" role="group" aria-labelledby="usRefiLbl" style="margin:0">
+          <button type="button" class="gm-chip" data-r="off">אין ריפייננס</button>
+          <button type="button" class="gm-chip on" data-r="on">יש, בסוף התקופה הראשונה</button>
+        </div>
+      </div>
+      <div class="field" id="usRefWrap">
         <label for="usRef">כמה מהקרן חוזרת ב<span class="tt" data-g="refi">ריפייננס</span></label>
         <div class="input-shell"><input id="usRef" type="text" inputmode="decimal" value="100"><span class="unit suf">%</span></div>
         <div class="hint" id="hUsRef"></div>
-      </div>
-      <div class="field">
-        <label for="usY2">שלב שני - מהריפייננס עד המכירה</label>
-        <div class="input-shell"><input id="usY2" type="number" inputmode="numeric" value="5" min="0" max="30"><span class="unit suf">שנים</span></div>
-      </div>
-      <div class="field">
-        <label for="usR2">תשואה שנתית בשלב השני</label>
-        <div class="input-shell"><input id="usR2" type="text" inputmode="decimal" value="6"><span class="unit suf">%</span></div>
-        <div class="hint" id="hUsR2"></div>
       </div>
       <div class="field">
         <label for="usTax">מס על הרווח</label>
@@ -719,10 +737,12 @@ table.grid td.name{text-align:start}
       </div>
       <div class="field full">
         <label id="usSaleLbl">מה מקבלים במכירה, בסוף הדרך</label>
-        <div class="gmode" id="usSaleMode" role="group" aria-label="איך להזין את תקבול המכירה" style="margin:0 0 9px">
-          <button type="button" class="gm-chip on" data-s="promise">% לשנה מובטח, על כל העסקה</button>
+        <div class="gmode" id="usSaleMode" role="group" aria-label="איך להזין את תקבול המכירה" style="margin:0 0 9px;flex-wrap:wrap">
+          <button type="button" class="gm-chip on" data-s="promise">% לשנה, על כל העסקה</button>
+          <button type="button" class="gm-chip" data-s="mult">מכפיל על הכסף (למשל x1.6)</button>
           <button type="button" class="gm-chip" data-s="amount">סכום שמתקבל במכירה</button>
         </div>
+        <div class="input-shell" id="usMultShell" hidden><span class="unit">x</span><input id="usMult" type="text" inputmode="decimal" value="1.6" aria-label="מכפיל על הכסף, כולל כל מה שחוזר בדרך"></div>
         <div class="input-shell" id="usPromShell"><input id="usProm" type="text" inputmode="decimal" value="20"><span class="unit suf">% לשנה, <span class="tt" data-g="simple">פשוט</span></span></div>
         <div class="input-shell" id="usSaleShell" hidden><span class="unit u-cur">$</span><input id="usSale" type="text" inputmode="numeric" value="300,000" aria-label="סכום שמתקבל במכירה"></div>
         <div class="hint" id="hUsSale"></div>
@@ -1016,7 +1036,7 @@ const $=id=>document.getElementById(id);
 let GMODE='c';
 let CMODE='sale';
 let TAB='il';
-let USCUR='$', USSALE='promise', USFIN='off', USLTYPE='spitzer', USLCLOSE='sale';
+let USCUR='$', USSALE='promise', USREFI='on', USFIN='off', USLTYPE='spitzer', USLCLOSE='sale';
 const yearsWord=y=>y===1?'שנה':(y===2?'שנתיים':y+' שנים');
 
 /* ═══ המנוע ═══ */
@@ -1347,7 +1367,7 @@ function usRead(){return{
   y1:Math.max(0,Math.round(nv($('usY1').value)||0)), r1:nv($('usR1').value)/100,
   refPct:Math.max(0,Math.min(1,nv($('usRef').value)/100)),
   y2:Math.max(0,Math.round(nv($('usY2').value)||0)), r2:nv($('usR2').value)/100,
-  prom:nv($('usProm').value)/100, saleAmt:nv($('usSale').value),
+  prom:nv($('usProm').value)/100, saleAmt:nv($('usSale').value), mult:nv($('usMult').value),
   taxR:nv($('usTax').value)/100, alt:nv($('usAlt').value)/100,
   fxIn:nv($('usFxIn').value), fxOut:nv($('usFxOut').value)
 };}
@@ -1370,16 +1390,20 @@ function usModel(o){
   if(P<=0||T<=0||inv<=0)return null;
   const q1=P*o.r1/4, q2=P*o.r2/4;
   const dist1=q1*4*o.y1, dist2=q2*4*o.y2;
-  const refAmt=o.y1>0&&o.y2>0?P*o.refPct:0; // ריפייננס רלוונטי רק כשיש שלב שני
+  const refAmt=USREFI==='on'&&o.y1>0&&o.y2>0?P*o.refPct:0; // ריפייננס: בסוף התקופה הראשונה, רק כשיש תקופה שנייה
   let salePay, promEff;
   if(USSALE==='promise'){
     const totProfit=P*o.prom*T; // "X% בשנה" פשוט = רווח כולל, כולל התזרים שכבר שולם
     salePay=Math.max(0,totProfit-dist1-dist2)+(P-refAmt);
     promEff=o.prom;
+  }else if(USSALE==='mult'){ // מכפיל = כל מה שחוזר, כולל התזרים והריפייננס
+    salePay=Math.max(0,P*o.mult-dist1-dist2-refAmt);
+    promEff=P>0&&T>0?(dist1+dist2+refAmt+salePay-P)/P/T:0;
   }else{
     salePay=Math.max(0,o.saleAmt);
     promEff=P>0&&T>0?(dist1+dist2+refAmt+salePay-P)/P/T:0;
   }
+  const multEff=P>0?(dist1+dist2+refAmt+salePay)/P:0;
   const gross=dist1+dist2+refAmt+salePay;
   const taxAmt=Math.max(0,gross-inv)*o.taxR;
   const net=gross-taxAmt, profit=net-inv, roi=inv>0?profit/inv:0, simpleA=roi/T;
@@ -1396,7 +1420,7 @@ function usModel(o){
   // שקלים: השער נע בהדרגה מהיום עד שער המכירה
   const fx=t=>o.fxIn+(o.fxOut-o.fxIn)*(T>0?t/T:0);
   let retILS=0; for(let i=1;i<=Q;i++) retILS+=flows[i]*fx(i/4);
-  return {P,inv,T,q1,q2,dist1,dist2,refAmt,salePay,promEff,gross,taxAmt,net,profit,roi,simpleA,irr,flows,
+  return {P,inv,T,q1,q2,dist1,dist2,refAmt,salePay,promEff,multEff,gross,taxAmt,net,profit,roi,simpleA,irr,flows,
     altNet,altProfit,retILS,invILS:inv*o.fxIn,flatILS:net*o.fxIn-inv*o.fxIn};
 }
 /* ═══ מינוף: הלוואה בשקלים מהארץ, מושקעת בעסקה ═══ */
@@ -1515,17 +1539,23 @@ function usLevRender(o,U){
   }
   $('usLevTable').innerHTML='<thead><tr><th>שנה</th><th>מהעסקה</th><th>לבנק</th><th>נטו לכיס</th><th>יתרת ההלוואה</th></tr></thead><tbody>'+rows+'</tbody>';
 }
+function P_mult_warn(o,U){return USSALE==='mult'&&U&&(U.dist1+U.dist2+U.refAmt)>U.P*o.mult;}
 function usCalc(){
   document.querySelectorAll('.u-cur').forEach(el=>el.textContent=USCUR);
   document.querySelectorAll('.u-curname').forEach(el=>el.textContent=curName(USCUR));
   [...document.querySelectorAll('#usCur button')].forEach(b=>b.classList.toggle('on',b.dataset.cur===USCUR));
   [...document.querySelectorAll('#usSaleMode .gm-chip')].forEach(b=>b.classList.toggle('on',b.dataset.s===USSALE));
-  $('usPromShell').hidden=USSALE!=='promise'; $('usSaleShell').hidden=USSALE==='promise';
+  $('usPromShell').hidden=USSALE!=='promise'; $('usSaleShell').hidden=USSALE!=='amount'; $('usMultShell').hidden=USSALE!=='mult';
+  [...document.querySelectorAll('#usRefiMode .gm-chip')].forEach(b=>b.classList.toggle('on',b.dataset.r===USREFI));
+  $('usRefWrap').hidden=USREFI!=='on';
   $('usFxWrap').hidden=USCUR==='₪';
   const o=usRead(), U=usModel(o);
   $('hUsR1').textContent=o.amt>0&&o.r1>0?usMoney(o.amt*o.r1/4)+' לרבעון':'';
   $('hUsR2').textContent=o.amt>0&&o.r2>0?'על ההשקעה המקורית: '+usMoney(o.amt*o.r2/4)+' לרבעון':'';
-  $('hUsRef').textContent=(U&&U.refAmt>0)?usMoney(U.refAmt)+' חוזרים בתום שנה '+o.y1+', ואתם עדיין בעסקה':'';
+  $('hUsRef').className='hint'+(USREFI==='on'&&!(o.y1>0&&o.y2>0)?' warn':'');
+  $('hUsRef').textContent=(U&&U.refAmt>0)?usMoney(U.refAmt)+' חוזרים בתום שנה '+o.y1+', ואתם עדיין בעסקה':(USREFI==='on'?'הריפייננס קורה בסוף התקופה הראשונה, אז צריך שתהיה גם תקופה שנייה':'');
+  if(o.amt>0&&o.r1<=0&&o.y1>0) $('hUsR1').textContent='אין תזרים בתקופה הזו';
+  $('hUsY2').textContent=o.y2>0?'סך הכול '+(o.y1+o.y2)+' שנים עד המכירה':'';
   if(!U){
     $('usIrr').textContent='—'; $('usSimple').textContent='';
     $('usInv').textContent='0'; $('usRet').textContent='0'; $('usProfit').textContent='0';
@@ -1535,8 +1565,13 @@ function usCalc(){
   }
   $('hUsSale').textContent=USSALE==='promise'
     ? 'לפי ההבטחה, התקבול במכירה עצמה יוצא '+usMoney(U.salePay)
-    : 'כל העסקה יחד שקולה ל-'+(U.promEff*100).toFixed(1)+'% לשנה, פשוט, על הקרן';
-  $('usSaleHelp').innerHTML=USSALE==='promise'
+    : (USSALE==='mult'
+      ? 'התקבול במכירה עצמה יוצא '+usMoney(U.salePay)+', שזה '+(U.promEff*100).toFixed(1)+'% לשנה, פשוט, על הקרן'
+      : 'כל העסקה יחד שקולה ל-'+(U.promEff*100).toFixed(1)+'% לשנה, פשוט, על הקרן (מכפיל x'+U.multEff.toFixed(2)+')');
+  $('usSaleHelp').innerHTML=USSALE==='mult'
+    ? '💡 מכפיל x'+o.mult+' = על כל '+usMoney(100000)+' חוזרים בסך הכול '+usMoney(100000*o.mult)+', <b>כולל כל מה שכבר קיבלתם בדרך</b>. המכירה משלימה את מה שנשאר.'
+      +(P_mult_warn(o,U)?' ⚠️ התזרים בדרך כבר גבוה מהמכפיל, אז במכירה לא נשאר כלום. כדאי לבדוק שוב את המספרים.':'')
+    : USSALE==='promise'
     ? '💡 "'+(o.prom*100).toFixed(0)+'% בשנה" בהבטחות כאלה זה כמעט תמיד <b>רווח כולל פשוט</b>: '+(o.prom*100).toFixed(0)+'% × '+U.T+' שנים = '+(o.prom*100*U.T).toFixed(0)+'% על הקרן, כולל כל התזרים שכבר קיבלתם בדרך. המכירה משלימה את מה שנשאר. שווה לוודא מול היזם שזו אכן הכוונה.'
     : '💡 רשמו את הסכום שמתקבל במכירה עצמה, בלי התזרים השוטף והריפייננס שכבר נספרו.';
   $('usIrr').innerHTML=U.irr===null?'—':(U.irr*100).toFixed(1)+'<small>%</small>';
@@ -1546,7 +1581,7 @@ function usCalc(){
   const ins=$('usIns');
   ins.className='insight'+(U.profit<0?' warn':'');
   ins.innerHTML=(U.profit<0?'🔴 בהנחות האלה העסקה מפסידה. ':'')+'מתוך '+usMoney(U.inv)+' שהוזרמו חוזרים <b>'+usMoney(U.net)+'</b>: '
-    +usMoney(U.dist1+U.dist2)+' תזרים שוטף'
+    +(U.dist1+U.dist2>0?usMoney(U.dist1+U.dist2)+' תזרים שוטף':'אין תזרים בדרך')
     +(U.refAmt>0?', <b>'+usMoney(U.refAmt)+'</b> ריפייננס בתום שנה '+o.y1:'')
     +', ו-'+usMoney(U.salePay)+' במכירה'+(U.taxAmt>0?' (בניכוי מס '+usMoney(U.taxAmt)+')':'')+'.'
     +(U.irr!==null&&U.refAmt>0?' שימו לב: ה-'+T('irr','IRR')+' ('+(U.irr*100).toFixed(1)+'%) גבוה מהאחוז הפשוט ('+(U.simpleA*100).toFixed(1)+'%), כי הקרן חוזרת מוקדם ופנויה לעבוד במקום אחר. זה היתרון האמיתי של הריפייננס.':'');
@@ -1719,14 +1754,37 @@ $('usCur').addEventListener('click',e=>{
   const b=e.target.closest('button'); if(!b)return;
   USCUR=b.dataset.cur; calc(); syncLive();
 });
+$('usRefiMode').addEventListener('click',e=>{
+  const b=e.target.closest('.gm-chip'); if(!b)return;
+  USREFI=b.dataset.r; calc(); syncLive();
+});
+const US_PRESETS={ // מבנים נפוצים, מספרים לדוגמה בלבד
+  end:  {y1:3,r1:0, y2:0,r2:0, refi:'off',sale:'mult',mult:1.75},
+  flow: {y1:5,r1:10,y2:0,r2:0, refi:'off',sale:'promise',prom:18},
+  early:{y1:3,r1:6, y2:1,r2:0, refi:'off',sale:'mult',mult:1.6},
+  refi: {y1:3,r1:10,y2:5,r2:6, refi:'on',ref:100,sale:'promise',prom:20}
+};
+$('usPreset').addEventListener('click',e=>{
+  const b=e.target.closest('.gm-chip'); if(!b)return;
+  const P=US_PRESETS[b.dataset.p]; if(!P)return;
+  $('usY1').value=P.y1; $('usR1').value=P.r1; $('usY2').value=P.y2; $('usR2').value=P.r2;
+  USREFI=P.refi; if(P.ref!=null)$('usRef').value=P.ref;
+  USSALE=P.sale; if(P.mult!=null)$('usMult').value=P.mult; if(P.prom!=null)$('usProm').value=P.prom;
+  [...document.querySelectorAll('#usPreset .gm-chip')].forEach(x=>x.classList.toggle('on',x===b));
+  calc(); syncLive();
+});
+document.addEventListener('input',e=>{ // עריכה ידנית אחרי מילוי מהיר = כבר לא "המבנה לדוגמה"
+  if(e.target.closest&&e.target.closest('.us-only')) [...document.querySelectorAll('#usPreset .gm-chip')].forEach(x=>x.classList.remove('on'));
+});
 $('usSaleMode').addEventListener('click',e=>{
   const b=e.target.closest('.gm-chip'); if(!b)return;
   const prev=USSALE, o0=usRead(), U0=usModel(o0);
   USSALE=b.dataset.s;
   // שומרים על אותה עסקה כשעוברים בין הדרכים
   if(U0){
-    if(prev==='promise'&&USSALE==='amount') $('usSale').value=grp(Math.round(U0.salePay));
-    else if(prev==='amount'&&USSALE==='promise') $('usProm').value=+(U0.promEff*100).toFixed(1);
+    if(USSALE==='amount') $('usSale').value=grp(Math.round(U0.salePay));
+    else if(USSALE==='promise') $('usProm').value=+(U0.promEff*100).toFixed(1);
+    else if(USSALE==='mult') $('usMult').value=+U0.multEff.toFixed(2);
   }
   calc(); syncLive();
 });
@@ -1772,7 +1830,7 @@ function enc(){const o=read();return JSON.stringify({n:$('dname').value,p:o.pric
   f:[nv($('fLaw').value),nv($('fDev').value),nv($('fAdv').value),nv($('fOth').value)],
   y:o.years,g:nv($('grow').value),i:nv($('infl').value),t:nv($('tax').value),r:o.rent,
   e:o.equity,m:o.months,rt:nv($('rate').value),a:nv($('alt').value),pn:nv($('pen').value),gm:GMODE,sv:nv($('sellVal').value),cm:CMODE==='early'?1:0,cy:nv($('closeY').value),adv:$('advWrap').hidden?0:1,
-  tb:TAB,uc:USCUR,um:USSALE==='amount'?1:0,ua:nv($('usAmt').value),uf:nv($('usFees').value),u1:nv($('usY1').value),ur1:nv($('usR1').value),urf:nv($('usRef').value),u2:nv($('usY2').value),ur2:nv($('usR2').value),up:nv($('usProm').value),usv:nv($('usSale').value),ut:nv($('usTax').value),ub:nv($('usAlt').value),ufi:nv($('usFxIn').value),ufo:nv($('usFxOut').value),uF:USFIN==='on'?1:0,ul:nv($('usLoan').value),ulr:nv($('usLRate').value),ulm:nv($('usLMonths').value),ult:USLTYPE==='balloon'?1:0,ulc:USLCLOSE==='refi'?1:(USLCLOSE==='early'?2:0),uly:nv($('usLCloseY').value)});}
+  tb:TAB,uc:USCUR,um:USSALE==='amount'?1:(USSALE==='mult'?2:0),umx:nv($('usMult').value),uR:USREFI==='on'?1:0,ua:nv($('usAmt').value),uf:nv($('usFees').value),u1:nv($('usY1').value),ur1:nv($('usR1').value),urf:nv($('usRef').value),u2:nv($('usY2').value),ur2:nv($('usR2').value),up:nv($('usProm').value),usv:nv($('usSale').value),ut:nv($('usTax').value),ub:nv($('usAlt').value),ufi:nv($('usFxIn').value),ufo:nv($('usFxOut').value),uF:USFIN==='on'?1:0,ul:nv($('usLoan').value),ulr:nv($('usLRate').value),ulm:nv($('usLMonths').value),ult:USLTYPE==='balloon'?1:0,ulc:USLCLOSE==='refi'?1:(USLCLOSE==='early'?2:0),uly:nv($('usLCloseY').value)});}
 function dec(str){try{const o=JSON.parse(str);if(!o||typeof o!=='object')return false;
   $('dname').value=o.n||''; $('price').value=grp(o.p||0);
   const f=o.f||[0,0,0,0]; ['fLaw','fDev','fAdv','fOth'].forEach((k,ix)=>$(k).value=grp(f[ix]||0));
@@ -1787,7 +1845,8 @@ function dec(str){try{const o=JSON.parse(str);if(!o||typeof o!=='object')return 
   $('wrapEl').className='wrap tab-'+TAB;
   [...document.querySelectorAll('#dealTabs .dt')].forEach(x=>x.classList.toggle('on',x.dataset.t===TAB));
   USCUR=(o.uc==='€'||o.uc==='₪')?o.uc:'$';
-  USSALE=o.um?'amount':'promise';
+  USSALE=o.um===2?'mult':(o.um?'amount':'promise'); $('usMult').value=o.umx??1.6;
+  USREFI=('uR' in o)?(o.uR?'on':'off'):(((o.u2??5)>0&&(o.urf??100)>0)?'on':'off'); // קישורים ישנים: היה ריפייננס כשהיה שלב שני
   $('usAmt').value=grp(o.ua??300000); $('usFees').value=grp(o.uf||0);
   $('usY1').value=o.u1??3; $('usR1').value=o.ur1??10; $('usRef').value=o.urf??100;
   $('usY2').value=o.u2??5; $('usR2').value=o.ur2??6;

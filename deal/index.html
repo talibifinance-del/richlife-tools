@@ -823,6 +823,8 @@ table.grid td.name{text-align:start}
       </div>
     </div>
         <div class="insight" id="usIns"></div>
+    <div class="sec-lbl" style="margin:20px 0 4px">💰 פירוק העסקה</div>
+    <div class="tbl-wrap"><table class="grid" id="usBreak" style="min-width:0"></table></div>
     <div class="sec-lbl" style="margin:20px 0 4px">🗓️ הכסף שחוזר, שנה אחרי שנה</div>
     <div class="tbl-wrap"><table class="grid" id="usFlowTable"></table></div>
     <div class="insight soft" id="usFxIns" style="margin-top:14px" hidden></div>
@@ -845,13 +847,15 @@ table.grid td.name{text-align:start}
     </div>
     <div class="insight" id="usLevIns"></div>
     <div class="insight soft" id="usLevFlow" style="margin-top:12px"></div>
+    <div class="sec-lbl" style="margin:20px 0 4px">💰 פירוק המכירה, בשקלים</div>
+    <div class="tbl-wrap"><table class="grid" id="usLevBreak" style="min-width:0"></table></div>
     <div class="sec-lbl" style="margin:20px 0 4px">🗓️ שנה אחרי שנה, בשקלים</div>
     <div class="tbl-wrap"><table class="grid" id="usLevTable"></table></div>
   </div>
 
   <div class="card us-only">
-    <div class="sec-lbl">⚖️ העסקה מול פשוט להשקיע במדד</div>
-    <div class="sec-note">אותו סכום, מושקע במדד לאותן שנים. ההשוואה ההוגנת היא <span class="tt" data-g="irr">IRR</span> מול המדד: בעסקה חלק מהכסף חוזר מוקדם ופנוי לעבוד במקום אחר, וזה בדיוק מה ש-IRR יודע לשקלל.</div>
+    <div class="sec-lbl" id="usVsTitle">⚖️ העסקה מול פשוט להשקיע במדד</div>
+    <div class="sec-note" id="usVsNote">אותו סכום, מושקע במדד לאותן שנים. ההשוואה ההוגנת היא <span class="tt" data-g="irr">IRR</span> מול המדד: בעסקה חלק מהכסף חוזר מוקדם ופנוי לעבוד במקום אחר, וזה בדיוק מה ש-IRR יודע לשקלל.</div>
     <div class="field" style="max-width:300px">
       <label for="usAlt">תשואת מדד שנתית להשוואה</label>
       <div class="input-shell"><input id="usAlt" type="text" inputmode="decimal" value="10"><span class="unit suf">% <span class="tt" data-g="comp">דריבית</span></span></div>
@@ -1466,10 +1470,10 @@ function usLevRender(o,U){
   if(USLCLOSE==='refi'&&!hasRef){USLCLOSE='sale';[...document.querySelectorAll('#usLClose .gm-chip')].forEach(b=>b.classList.toggle('on',b.dataset.c==='sale'));}
   $('usLCloseYWrap').hidden=USLCLOSE!=='early';
   const card=$('usLevCard');
-  if(!on){card.hidden=true;return;}
+  if(!on){card.hidden=true;return null;}
   const L=usLevRead(), V=usLevModel(o,U,L);
   const hL=$('hUsLoan'), hM=$('hUsLMonths');
-  if(!V){ card.hidden=true; hL.className='hint'; hL.textContent=L.loan>0?'':'רשמו את סכום ההלוואה'; hM.textContent=''; return; }
+  if(!V){ card.hidden=true; hL.className='hint'; hL.textContent=L.loan>0?'':'רשמו את סכום ההלוואה'; hM.textContent=''; return null; }
   card.hidden=false;
   hL.className='hint'+(V.capped?' warn':'');
   hL.textContent=V.capped
@@ -1530,6 +1534,22 @@ function usLevRender(o,U){
     +'<br><br>⚠️ <b>ואם העסקה לא עומדת בהבטחה?</b> לבנק ממשיכים להחזיר '+ils(V.pmt)+' בחודש, '+ils(V.pmt*payMonths)+' לאורך '+payMonths+' חודשים'
     +(V.payoffAmt>0?', ועוד '+ils(V.payoffAmt)+' לסגירת היתרה':'')+'. בהלוואה על הדירה, הדירה היא הבטוחה. כדאי לוודא שאפשר לעמוד בזה גם מהמשכורת.'
     +' הריבית לא מנוכה כאן מהמס - לבדוק מול רו"ח.';
+  // פירוק המכירה בשקלים
+  const fxN=V.fx(V.N), saleILS=U.salePay*fxN, taxILS=U.taxAmt*fxN;
+  const salePayoff=V.payoffM===V.N?V.payoffAmt:0;
+  const sumDeal=V.deal.reduce((a,b)=>a+b,0), sumBank=V.bank.reduce((a,b)=>a+b,0);
+  const pre=sumDeal-(U.salePay-U.taxAmt)*fxN, outAll=V.eq0+sumBank-salePayoff;
+  const earlyPay=V.payoffM&&V.payoffM<V.N;
+  $('usLevBreak').innerHTML='<tbody>'+
+    usRow('תקבול המכירה'+(USCUR!=='₪'?' (שער '+(+fxN.toFixed(3))+')':''),ils(saleILS))+
+    (salePayoff>0?usRow('פחות סילוק יתרת ההלוואה',ils(salePayoff))
+      :usRow(earlyPay?'יתרת הלוואה לסילוק (נסגרה כבר בשנה '+yrs(V.payoffM)+')':'יתרת הלוואה לסילוק (ההלוואה כבר נגמרה)','0 ₪'))+
+    (taxILS>0?usRow('פחות מס על הרווח בעסקה',ils(taxILS)):'')+
+    usMark('נטו ביד מהמכירה',ils(saleILS-salePayoff-taxILS))+
+    (pre>0.5?usRow('בתוספת התזרים בדרך'+(U.refAmt>0?' והריפייננס':''),ils(pre)):'')+
+    usRow('פחות כל מה שיצא מהכיס ולבנק (הון עצמי + '+payMonths+' החזרים'+(earlyPay?' + סגירת ההלוואה בשנה '+yrs(V.payoffM):'')+')',ils(outAll))+
+    usMark('רווח נטו',(V.profit<0?'-':'')+ils(Math.abs(V.profit)),V.profit>=0?'pos':'neg')+
+    '</tbody>';
   // טבלה שנתית
   let rows='';
   for(let y=1;y<=U.T;y++){
@@ -1538,6 +1558,17 @@ function usLevRender(o,U){
     rows+='<tr'+ev+'><td>'+y+'</td><td>'+ils(d)+'</td><td>'+ils(b)+'</td><td>'+(net<0?'-':'')+ils(Math.abs(net))+'</td><td>'+ils(V.balEnd(y*12))+'</td></tr>';
   }
   $('usLevTable').innerHTML='<thead><tr><th>שנה</th><th>מהעסקה</th><th>לבנק</th><th>נטו לכיס</th><th>יתרת ההלוואה</th></tr></thead><tbody>'+rows+'</tbody>';
+  return V;
+}
+const usRow=(k,v,cls)=>'<tr><td class="name">'+k+'</td><td class="'+(cls||'')+'">'+v+'</td></tr>';
+const usMark=(k,v,cls)=>'<tr class="mark"><td class="name">'+k+'</td><td class="'+(cls||'')+'">'+v+'</td></tr>';
+function usLevVsMarket(V,alt,taxR){ // כל שקל שיצא מהכיס (נטו לרבעון) מושקע במדד מאותו יום
+  const a=Math.pow(1+alt,1/12)-1;
+  let fv=V.eq0*Math.pow(1+a,V.N), inv=V.eq0, back=0;
+  for(let q=1;q<=V.N/3;q++){ let c=0; for(let m=(q-1)*3+1;m<=q*3;m++) c+=V.flows[m];
+    if(c<0){ inv+=-c; fv+=-c*Math.pow(1+a,V.N-q*3); } else back+=c; }
+  const altNet=fv-Math.max(0,fv-inv)*taxR;
+  return {inv,back,altNet,altProfit:altNet-inv,profit:back-inv};
 }
 function P_mult_warn(o,U){return USSALE==='mult'&&U&&(U.dist1+U.dist2+U.refAmt)>U.P*o.mult;}
 function usCalc(){
@@ -1560,7 +1591,7 @@ function usCalc(){
     $('usIrr').textContent='—'; $('usSimple').textContent='';
     $('usInv').textContent='0'; $('usRet').textContent='0'; $('usProfit').textContent='0';
     $('usIns').className='insight soft'; $('usIns').textContent='הזינו את סכום ההשקעה ואת שנות העסקה כדי לראות את הבדיקה.';
-    $('usFlowTable').innerHTML=''; $('usVsBox').innerHTML=''; $('usVsIns').textContent=''; $('hUsSale').textContent='';
+    $('usFlowTable').innerHTML=''; $('usBreak').innerHTML=''; $('usVsBox').innerHTML=''; $('usVsIns').textContent=''; $('hUsSale').textContent='';
     $('usSaleHelp').textContent=''; $('usFxIns').hidden=true; usLevRender(o,null); return;
   }
   $('hUsSale').textContent=USSALE==='promise'
@@ -1585,6 +1616,17 @@ function usCalc(){
     +(U.refAmt>0?', <b>'+usMoney(U.refAmt)+'</b> ריפייננס בתום שנה '+o.y1:'')
     +', ו-'+usMoney(U.salePay)+' במכירה'+(U.taxAmt>0?' (בניכוי מס '+usMoney(U.taxAmt)+')':'')+'.'
     +(U.irr!==null&&U.refAmt>0?' שימו לב: ה-'+T('irr','IRR')+' ('+(U.irr*100).toFixed(1)+'%) גבוה מהאחוז הפשוט ('+(U.simpleA*100).toFixed(1)+'%), כי הקרן חוזרת מוקדם ופנויה לעבוד במקום אחר. זה היתרון האמיתי של הריפייננס.':'');
+  // פירוק העסקה
+  const distT=U.dist1+U.dist2;
+  $('usBreak').innerHTML='<tbody>'+
+    usRow('תקבול המכירה',usMoney(U.salePay))+
+    (U.taxAmt>0?usRow('פחות מס על רווח של '+usMoney(Math.max(0,U.gross-U.inv)),usMoney(U.taxAmt)):'')+
+    usMark('נטו ביד מהמכירה',usMoney(U.salePay-U.taxAmt))+
+    (distT>0?usRow('בתוספת תזרים שוטף מצטבר ('+((o.r1>0?o.y1*4:0)+(o.r2>0?o.y2*4:0))+' רבעונים)',usMoney(distT)):'')+
+    (U.refAmt>0?usRow('בתוספת הריפייננס בתום שנה '+o.y1,usMoney(U.refAmt)):'')+
+    usRow('פחות מה שהוזרם (השקעה'+(o.fees>0?' + עלויות כניסה':'')+')',usMoney(U.inv))+
+    usMark('רווח נטו',(U.profit<0?'-':'')+usMoney(Math.abs(U.profit)),U.profit>=0?'pos':'neg')+
+    '</tbody>';
   // טבלת שנים
   let rows='',cum=0;
   for(let y=1;y<=U.T;y++){
@@ -1605,6 +1647,10 @@ function usCalc(){
       +(Math.abs(fxDelta)>1?' תנועת השער '+(fxDelta>0?'מוסיפה':'גורעת')+' <b>'+ils(Math.abs(fxDelta))+'</b> לעומת שער יציב.':'')
       +' המט"ח הוא סיכון אמיתי בעסקת חו"ל - בדקו גם תרחיש של שער נמוך יותר.';
   } else fxi.hidden=true;
+  const V=usLevRender(o,U);
+  if(V){ usVsLev(o,U,V); return; }
+  $('usVsTitle').textContent='⚖️ העסקה מול פשוט להשקיע במדד';
+  $('usVsNote').innerHTML='אותו סכום, מושקע במדד לאותן שנים. ההשוואה ההוגנת היא '+T('irr','IRR')+' מול המדד: בעסקה חלק מהכסף חוזר מוקדם ופנוי לעבוד במקום אחר, וזה בדיוק מה ש-IRR יודע לשקלל.';
   // מול המדד
   const win=U.irr!==null&&U.irr>=o.alt;
   $('usVsBox').innerHTML=
@@ -1620,7 +1666,30 @@ function usCalc(){
         ? 'העסקה מקדימה את המדד ב-<b>'+(gap*100).toFixed(1)+'%</b> לשנה. זו הפרמיה על הסיכון: יזם אחד, נכס אחד, והבטחה שצריכה להתממש עד הסוף.'
         : 'המדד מקדים את העסקה ב-<b>'+(-gap*100).toFixed(1)+'%</b> לשנה, בלי תלות ביזם ועם נזילות מלאה. בהנחות האלה העסקה לא מפצה על הסיכון.');
   }
-  usLevRender(o,U);
+}
+function usVsLev(o,U,V){
+  const C=usLevVsMarket(V,o.alt,o.taxR);
+  $('usVsTitle').textContent='⚖️ העסקה עם ההלוואה מול אותו כסף במדד';
+  $('usVsNote').innerHTML='כל שקל שיצא מהכיס לעסקה - ההון העצמי וכל רבעון שבו ההחזר לבנק גבוה מהתזרים - מושקע במדד במקום, מאותו יום. הכל בשקלים, אחרי מס. ההשוואה ההוגנת היא '+T('irr','IRR')+' מול המדד.';
+  const pc=v=>v===null?'—':(v*100).toFixed(1)+'%';
+  const win=V.irr!==null?V.irr>=o.alt:C.profit>=C.altProfit;
+  $('usVsBox').innerHTML=
+    '<div class="v-col'+(win?' win':'')+'"><div class="h">🌎 העסקה עם ההלוואה</div><div class="n">'+pc(V.irr)+'</div><div class="s">'+T('irr','IRR')+' לשנה על הכסף שלכם<br>חוזר '+ils(C.back)+', רווח '+ils(C.profit)+'</div></div>'+
+    '<div class="v-col'+(!win?' win':'')+'"><div class="h">📈 אותו כסף במדד</div><div class="n">'+(o.alt*100).toFixed(1)+'%</div><div class="s">לשנה, '+T('comp','דריבית')+'<br>'+ils(C.inv)+' מהכיס הופכים ל-'+ils(C.altNet)+', רווח '+ils(C.altProfit)+' אחרי מס</div></div>';
+  const vi=$('usVsIns');
+  if(V.irr===null){
+    vi.className='insight soft';
+    vi.innerHTML='כמעט כל ההשקעה במימון, אז אחוזים לא אומרים כאן הרבה וההשוואה היא בשקלים: העסקה מרוויחה <b>'+ils(C.profit)+'</b>, ואותו כסף שיצא מהכיס ('+ils(C.inv)+') היה מרוויח <b>'+ils(C.altProfit)+'</b> במדד. '
+      +(C.profit>C.altProfit?'הפער הזה בא כולו מהחוב, וכך גם הסיכון: את ההלוואה מחזירים בכל מקרה.':'בהנחות האלה החוב לא מצדיק את עצמו.');
+    return;
+  }
+  const gap=V.irr-o.alt;
+  vi.className='insight'+(gap>=0?'':' soft');
+  vi.innerHTML=Math.abs(gap)<0.015
+    ? 'עם ההלוואה, העסקה והמדד נותנים כמעט אותו קצב שנתי. כשזה המצב, ההכרעה היא סיכון: במדד אין חוב והכסף נזיל, בעסקה יש הלוואה, יזם אחד והבטחה אחת.'
+    : (gap>0
+      ? 'עם ההלוואה, העסקה מקדימה את המדד ב-<b>'+(gap*100).toFixed(1)+'%</b> לשנה על הכסף שלכם. הפער הזה נבנה על חוב: אם העסקה לא עומדת בהבטחה, את ההלוואה מחזירים בכל מקרה.'
+      : 'גם עם ההלוואה, המדד מקדים את העסקה ב-<b>'+(-gap*100).toFixed(1)+'%</b> לשנה, בלי חוב, בלי תלות ביזם ועם נזילות מלאה.');
 }
 
 /* ═══ גרף ═══ */

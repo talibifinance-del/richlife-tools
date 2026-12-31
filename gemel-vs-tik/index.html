@@ -409,7 +409,7 @@ details.tt-wrap[open] .chev{transform:rotate(180deg)}
         <div class="tt-field"><label>תחלופה שנתית בתיק (%)</label><div class="tt-cell"><input id="tTurn" inputmode="decimal" aria-label="תחלופה שנתית"><span class="u suf">%</span></div></div>
       </div>
     </div>
-    <div class="cp-note"><b>מאיפה המספרים.</b> <b>דמי הניהול, העמלה והמינימום</b> כאן הם התעריף של מיטב טרייד: 15 ₪ בחודש, 0.07% מכל קנייה של קרן סל, ולפחות 4.65 ₪ לקנייה. אצלם דמי הניהול לא מתקזזים מול העמלות, אז לא מסמנים קיזוז. <b>הפטור:</b> בהטבת ההצטרפות דרך הקורס יש 3 שנים בלי דמי ניהול, כלומר 36 חודשים. פתחתם בלי הטבה? כותבים 0. בבית השקעות אחר, התעריף כתוב באתר שלו. <b>דמי הניהול של הקרן</b> כתובים בדף שלה באתר פאנדר (funder.co.il), מחפשים לפי מספר הנייר. <b>סוג הקרן:</b> בקורס קונים קרן סל ישראלית צוברת בשקלים, ושם מנוכה 25% מהדיבידנדים. <b>תחלופה</b> היא כמה מהתיק נמכר בכל שנה. מי שקונה כל חודש ולא מוכר, משאיר 0%.</div>
+    <div class="cp-note"><b>מאיפה המספרים.</b> <b>דמי הניהול, העמלה והמינימום</b> כאן הם התעריף של מיטב טרייד: 15 ₪ בחודש, 0.07% מכל קנייה של קרן סל, ולפחות 4.65 ₪ לקנייה. אצלם דמי הניהול לא מתקזזים מול העמלות, אז לא מסמנים קיזוז. <b>הפטור:</b> בהטבת ההצטרפות דרך הקורס יש 3 שנים בלי דמי ניהול, כלומר 36 חודשים. פתחתם בלי הטבה? כותבים 0. בבית השקעות אחר, התעריף כתוב באתר שלו. <b>דמי הניהול של הקרן</b> כתובים בדף שלה באתר פאנדר (funder.co.il), מחפשים לפי מספר הנייר. <b>סוג הקרן:</b> בקורס קונים קרן אירית צוברת על S&amp;P 500, ושם מנוכה רק 15% מהדיבידנדים (בגלל האמנה בין אירלנד לארה"ב). יש כאלה שנסחרות גם בתל אביב, למשל של iShares, עם דמי ניהול של 0.07%. <b>תחלופה</b> היא כמה מהתיק נמכר בכל שנה. מי שקונה כל חודש ולא מוכר, משאיר 0%.</div>
   </div>
 </div>
 
@@ -663,11 +663,11 @@ const fmt=new Intl.NumberFormat('he-IL',{maximumFractionDigits:0});
 const money=v=>fmt.format(Math.round(+v||0));
 const num=v=>{const n=parseFloat(String(v).replace(/[^\d.]/g,''));return isNaN(n)?0:n;};
 const grp=v=>{v=(''+v).replace(/[^\d]/g,'');return v===''?'':(+v).toLocaleString('en-US');};
-const SKEY='rl_gemel_vs_tik_v3';
+const SKEY='rl_gemel_vs_tik_v4';
 const DEF={
   baseDep:5000, baseGain:0, monthly:200, years:18, ret:9, mode:'lump',
   gAcc:0.6, gExp:0.1, gDep:0, gCash:3, gDivTax:25,
-  tFee:15, tFree:36, tComPct:0.07, tComMin:4.65, tTer:0.1, tOffset:false, tFund:'25il', tDivTax:25, tTurn:0,
+  tFee:15, tFree:36, tComPct:0.07, tComMin:4.65, tTer:0.07, tOffset:false, tFund:'15', tDivTax:15, tTurn:0,
   tax:25, inf:2.5, divY:1.2, coef:200, ceil:79000
 };
 let S=JSON.parse(JSON.stringify(DEF));

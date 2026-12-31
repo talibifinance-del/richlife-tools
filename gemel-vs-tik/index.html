@@ -336,7 +336,7 @@ details.tt-wrap[open] .chev{transform:rotate(180deg)}
     <div class="fields2">
       <div class="field">
         <label for="baseDep">סך ההפקדות שכבר בפנים</label>
-        <div class="input-shell"><span class="unit">₪</span><input id="baseDep" type="text" inputmode="numeric" value="0" placeholder="0" aria-label="סך ההפקדות הקיימות"></div>
+        <div class="input-shell"><span class="unit">₪</span><input id="baseDep" type="text" inputmode="numeric" value="5,000" placeholder="0" aria-label="סך ההפקדות הקיימות"></div>
         <div class="hint">הכסף שהפקדת עד היום, בלי הרווח. זה מה שלא ממוסה בסוף.</div>
       </div>
       <div class="field">
@@ -348,16 +348,16 @@ details.tt-wrap[open] .chev{transform:rotate(180deg)}
     <div class="fields2" style="margin-top:12px">
       <div class="field">
         <label for="monthly">הפקדה חודשית</label>
-        <div class="input-shell"><span class="unit">₪</span><input id="monthly" type="text" inputmode="numeric" value="2,000" placeholder="0" aria-label="הפקדה חודשית"></div>
+        <div class="input-shell"><span class="unit">₪</span><input id="monthly" type="text" inputmode="numeric" value="200" placeholder="0" aria-label="הפקדה חודשית"></div>
       </div>
       <div class="field">
         <label for="years">שנות השקעה עתידיות</label>
-        <div class="input-shell"><input id="years" type="text" inputmode="decimal" value="20" placeholder="0" aria-label="שנות השקעה"><span class="unit" style="padding-inline-start:0;padding-inline-end:13px">שנים</span></div>
+        <div class="input-shell"><input id="years" type="text" inputmode="decimal" value="18" placeholder="0" aria-label="שנות השקעה"><span class="unit" style="padding-inline-start:0;padding-inline-end:13px">שנים</span></div>
       </div>
     </div>
     <div class="field" style="margin-top:12px">
       <label for="ret">תשואה שנתית ממוצעת (ברוטו)</label>
-      <div class="input-shell"><input id="ret" type="text" inputmode="decimal" value="8" placeholder="0" aria-label="תשואה שנתית ממוצעת"><span class="unit" style="padding-inline-start:0;padding-inline-end:13px">%</span></div>
+      <div class="input-shell"><input id="ret" type="text" inputmode="decimal" value="9" placeholder="0" aria-label="תשואה שנתית ממוצעת"><span class="unit" style="padding-inline-start:0;padding-inline-end:13px">%</span></div>
       <div class="hint">לפני דמי ניהול, לפני מס דיבידנד ולפני מס רווחי הון, וזהה לשני המסלולים. ככה משווים תפוחים לתפוחים.</div>
     </div>
   </div>
@@ -371,7 +371,7 @@ details.tt-wrap[open] .chev{transform:rotate(180deg)}
       <div class="tt-field"><label>שמירת מזומנים בקופה (%)</label><div class="tt-cell"><input id="gCash" inputmode="decimal" aria-label="שיעור המזומן בקופה"><span class="u suf">%</span></div></div>
       <div class="tt-field"><label>מס דיבידנד בקופה (%)</label><div class="tt-cell"><input id="gDivTax" inputmode="decimal" aria-label="מס דיבידנד בקופה"><span class="u suf">%</span></div></div>
     </div>
-    <div class="cp-note">התקרה בחוק היא 1.05% מהצבירה ו-4% מההפקדה, ובשוק מקבלים הרבה פחות. <b>שמירת מזומנים</b> היא החלק בקופה שיושב בצד ולא מושקע, ולכן לא מרוויח את התשואה. <b>מס הדיבידנד</b> הוא המס שנגבה מהדיבידנדים בדרך, לפני שהכסף בכלל מגיע אליך, ובקופה מוסדית הוא גבוה משמעותית ממה שקרן אירית משלמת.</div>
+    <div class="cp-note"><b>מאיפה המספרים.</b> <b>דמי הניהול מהצבירה</b> כתובים בדוח השנתי של הקופה ובאתר של החברה. במסלולי S&amp;P 500 בגמל להשקעה הם היום בין 0.4% ל-0.7%, ובממוצע בערך 0.6% (גמל-נט, נובמבר 2026). <b>דמי ניהול מההפקדה</b> בגמל להשקעה הם בדרך כלל 0%. את <b>הוצאות ניהול ההשקעות, המזומן בצד ומס הדיבידנד</b> לא תמצאו באף דוח. המספרים שכתובים כאן נבדקו מול מה שמסלולי S&amp;P 500 בגמל הרוויחו בפועל, והם יוצאים קרוב לזה, אז אפשר להשאיר אותם. 25% מס דיבידנד זה מה שארה"ב מנכה מדיבידנד שיוצא לישראל.</div>
     <div class="guide-note">
       <span class="gt">מה מיוחד כאן</span>
       מעבר בין מסלולי השקעה או בין חברות <b>לא נחשב מכירה</b>, ולכן לא משלמים מס באמצע הדרך. ובעיקר: משיכה כקצבה מגיל 60 <b>פטורה ממס רווחי הון</b>, וזה המספר שמופיע בשורה השלישית בטבלה למטה.
@@ -383,6 +383,7 @@ details.tt-wrap[open] .chev{transform:rotate(180deg)}
     <span class="sec-lbl">📊 העלויות בחשבון מסחר עצמאי</span>
     <div class="tt-grid">
       <div class="tt-field"><label>דמי ניהול חודשיים (₪)</label><div class="tt-cell"><span class="u">₪</span><input id="tFee" inputmode="decimal" aria-label="דמי ניהול חודשיים לחשבון"></div></div>
+      <div class="tt-field"><label>חודשי פטור מדמי הניהול</label><div class="tt-cell"><input id="tFree" inputmode="numeric" aria-label="כמה חודשים בלי דמי ניהול חודשיים"><span class="u suf">חודשים</span></div></div>
       <div class="tt-field"><label>עמלת קנייה (%)</label><div class="tt-cell"><input id="tComPct" inputmode="decimal" aria-label="עמלת קנייה באחוזים"><span class="u suf">%</span></div></div>
       <div class="tt-field"><label>מינימום עמלת קנייה (₪)</label><div class="tt-cell"><span class="u">₪</span><input id="tComMin" inputmode="decimal" aria-label="מינימום עמלת קנייה"></div></div>
       <div class="tt-field"><label>דמי ניהול של הקרן (%)</label><div class="tt-cell"><input id="tTer" inputmode="decimal" aria-label="דמי ניהול של הקרן"><span class="u suf">%</span></div></div>
@@ -395,6 +396,7 @@ details.tt-wrap[open] .chev{transform:rotate(180deg)}
       <label for="tFund">סוג הקרן שאני קונה</label>
       <div class="selwrap">
         <select id="tFund" aria-label="סוג הקרן">
+          <option value="25il">קרן סל ישראלית בשקלים (מס דיבידנד 25%)</option>
           <option value="15">קרן אירית, עקיבה פיזית (מס דיבידנד 15%)</option>
           <option value="0">קרן אירית, עקיבה סינתטית (בלי מס דיבידנד)</option>
           <option value="25">קרן אמריקאית (מס דיבידנד 25%)</option>
@@ -407,7 +409,7 @@ details.tt-wrap[open] .chev{transform:rotate(180deg)}
         <div class="tt-field"><label>תחלופה שנתית בתיק (%)</label><div class="tt-cell"><input id="tTurn" inputmode="decimal" aria-label="תחלופה שנתית"><span class="u suf">%</span></div></div>
       </div>
     </div>
-    <div class="cp-note">קרן <b>צוברת</b> לא מחלקת דיבידנד אליך, אבל עדיין משלמת מס דיבידנד בפנים, וזה ההבדל הגדול בין קרן אירית פיזית לסינתטית. <b>תחלופה</b> היא כמה מהתיק נמכר בממוצע כל שנה: 0% זה קנייה והחזקה בלי לגעת, וכל מכירה מייצרת אירוע מס באמצע הדרך.</div>
+    <div class="cp-note"><b>מאיפה המספרים.</b> <b>דמי הניהול, העמלה והמינימום</b> כאן הם התעריף של מיטב טרייד: 15 ₪ בחודש, 0.07% מכל קנייה של קרן סל, ולפחות 4.65 ₪ לקנייה. אצלם דמי הניהול לא מתקזזים מול העמלות, אז לא מסמנים קיזוז. <b>הפטור:</b> בהטבת ההצטרפות דרך הקורס יש 3 שנים בלי דמי ניהול, כלומר 36 חודשים. פתחתם בלי הטבה? כותבים 0. בבית השקעות אחר, התעריף כתוב באתר שלו. <b>דמי הניהול של הקרן</b> כתובים בדף שלה באתר פאנדר (funder.co.il), מחפשים לפי מספר הנייר. <b>סוג הקרן:</b> בקורס קונים קרן סל ישראלית צוברת בשקלים, ושם מנוכה 25% מהדיבידנדים. <b>תחלופה</b> היא כמה מהתיק נמכר בכל שנה. מי שקונה כל חודש ולא מוכר, משאיר 0%.</div>
   </div>
 </div>
 
@@ -491,7 +493,7 @@ details.tt-wrap[open] .chev{transform:rotate(180deg)}
         <div class="tt-field"><label>מקדם קצבה מגיל 60</label><div class="tt-cell"><input id="aCoef" inputmode="decimal" aria-label="מקדם קצבה"></div></div>
         <div class="tt-field"><label>תקרת הפקדה שנתית לגמל (₪, לאמת)</label><div class="tt-cell"><span class="u">₪</span><input id="aCeil" inputmode="numeric" aria-label="תקרת הפקדה שנתית"></div></div>
       </div>
-      <div class="cp-note">תשואת הדיבידנד היא החלק מהתשואה שמגיע כדיבידנד, והוא זה שממוסה בדרך לפי סוג המכשיר. מקדם הקצבה הוא המחלק שקובע כמה קצבה חודשית מקבלים על כל שקל שנצבר.</div>
+      <div class="cp-note">תשואת הדיבידנד היא החלק מהתשואה שמגיע כדיבידנד, והוא זה שממוסה בדרך לפי סוג המכשיר. ב-S&amp;P 500 היא היום בערך 1.1% (דצמבר 2026), ולכן כתוב 1.2%. מקדם הקצבה הוא המחלק שקובע כמה קצבה חודשית מקבלים על כל שקל שנצבר.</div>
       <button class="tt-reset" id="asReset" type="button">↺ איפוס ההנחות</button>
     </div>
   </details>
@@ -661,12 +663,12 @@ const fmt=new Intl.NumberFormat('he-IL',{maximumFractionDigits:0});
 const money=v=>fmt.format(Math.round(+v||0));
 const num=v=>{const n=parseFloat(String(v).replace(/[^\d.]/g,''));return isNaN(n)?0:n;};
 const grp=v=>{v=(''+v).replace(/[^\d]/g,'');return v===''?'':(+v).toLocaleString('en-US');};
-const SKEY='rl_gemel_vs_tik_v2';
+const SKEY='rl_gemel_vs_tik_v3';
 const DEF={
-  baseDep:0, baseGain:0, monthly:2000, years:20, ret:8, mode:'lump',
-  gAcc:0.7, gExp:0.1, gDep:0, gCash:3, gDivTax:30,
-  tFee:0, tComPct:0.06, tComMin:2, tTer:0.07, tOffset:false, tFund:'15', tDivTax:15, tTurn:0,
-  tax:25, inf:2.5, divY:2, coef:200, ceil:79000
+  baseDep:5000, baseGain:0, monthly:200, years:18, ret:9, mode:'lump',
+  gAcc:0.6, gExp:0.1, gDep:0, gCash:3, gDivTax:25,
+  tFee:15, tFree:36, tComPct:0.07, tComMin:4.65, tTer:0.1, tOffset:false, tFund:'25il', tDivTax:25, tTurn:0,
+  tax:25, inf:2.5, divY:1.2, coef:200, ceil:79000
 };
 let S=JSON.parse(JSON.stringify(DEF));
 
@@ -701,7 +703,7 @@ function run(){
     tBal=tBal*(1+rt);
     tIdeal=tIdeal*(1+rGross)+S.monthly;
     let com=S.monthly>0?Math.max(S.monthly*S.tComPct/100,S.tComMin):0;
-    let fee=S.tOffset?Math.max(S.tFee-com,0):S.tFee;
+    let fee=i<(S.tFree||0)?0:(S.tOffset?Math.max(S.tFee-com,0):S.tFee);
     tCash+=com+fee;
     tBal+=S.monthly-com-fee;
     tBasis=tBasis*(1+im)+S.monthly;
@@ -831,7 +833,7 @@ function applyAll(){
   setVal('baseDep',grp(Math.round(S.baseDep))); setVal('baseGain',grp(Math.round(S.baseGain)));
   setVal('monthly',grp(Math.round(S.monthly))); setVal('years',S.years); setVal('ret',S.ret);
   setVal('gAcc',S.gAcc); setVal('gExp',S.gExp); setVal('gDep',S.gDep); setVal('gCash',S.gCash); setVal('gDivTax',S.gDivTax);
-  setVal('tFee',S.tFee); setVal('tComPct',S.tComPct); setVal('tComMin',S.tComMin); setVal('tTer',S.tTer);
+  setVal('tFee',S.tFee); setVal('tFree',S.tFree); setVal('tComPct',S.tComPct); setVal('tComMin',S.tComMin); setVal('tTer',S.tTer);
   setVal('tDivTax',S.tDivTax); setVal('tTurn',S.tTurn);
   document.getElementById('tOffset').checked=!!S.tOffset;
   document.getElementById('tFund').value=S.tFund;
@@ -845,7 +847,7 @@ function liveFormat(el){const s=el.selectionStart,old=el.value;el.value=grp(el.v
 const MONEYF=['baseDep','baseGain','monthly','aCeil'];
 [['baseDep','baseDep'],['baseGain','baseGain'],['monthly','monthly'],['years','years'],['ret','ret'],
  ['gAcc','gAcc'],['gExp','gExp'],['gDep','gDep'],['gCash','gCash'],['gDivTax','gDivTax'],
- ['tFee','tFee'],['tComPct','tComPct'],['tComMin','tComMin'],['tTer','tTer'],['tDivTax','tDivTax'],['tTurn','tTurn'],
+ ['tFee','tFee'],['tFree','tFree'],['tComPct','tComPct'],['tComMin','tComMin'],['tTer','tTer'],['tDivTax','tDivTax'],['tTurn','tTurn'],
  ['aTax','tax'],['aInf','inf'],['aDivY','divY'],['aCoef','coef'],['aCeil','ceil']].forEach(function(p){
   const el=document.getElementById(p[0]);if(!el)return;
   el.addEventListener('input',function(){
